@@ -1,0 +1,20 @@
+{
+  "app_concept": "Monitor dashboard readings.",
+  "primary_metaphor": "Eight segments form an open gauge on navy enamel.",
+  "composition_family": "floating-tool",
+  "supporting_motifs": [
+    "Tapered silver pointer",
+    "Brushed hub"
+  ],
+  "tone": [
+    "sculpted",
+    "precise"
+  ],
+  "palette_hints": [
+    "#012455",
+    "#00e8f1",
+    "#004ff7",
+    "#c7cfdf"
+  ],
+  "small_size_risk": "medium"
+}

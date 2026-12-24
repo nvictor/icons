@@ -1,0 +1,19 @@
+{
+  "app_concept": "Track elapsed time.",
+  "primary_metaphor": "A violet stopwatch with a raised ring and a one-third elapsed sector.",
+  "composition_family": "floating-tool",
+  "supporting_motifs": [
+    "Top crown",
+    "Angled pusher"
+  ],
+  "tone": [
+    "sculpted",
+    "precise"
+  ],
+  "palette_hints": [
+    "#490589",
+    "#d7a6ff",
+    "#cd7bfa"
+  ],
+  "small_size_risk": "medium"
+}
