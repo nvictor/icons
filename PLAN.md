@@ -30,12 +30,12 @@ These seven concepts are Reviewed. Their status records design review only.
 | 1 · Music | Bars | Reviewed | Four ascending colored bars. Check separation from generic charts and Hues. |
 | 2 · Instruments | Dashi | Reviewed | Segmented blue gauge and dimensional needle in a navy housing. |
 | 2 · Instruments | Toraku | Reviewed | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
-| 2 · Instruments | Framed | Awaiting review | Separate shadow refinement pending per Victor. Keep B unchanged. |
-| 3 · Objects | GrandReveal | Awaiting review | Physical projection screen, play mark and stand. Check thin supports. |
-| 3 · Objects | Maruko | Awaiting review | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
-| 3 · Objects | Trees | Awaiting review | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
-| 4 · Characters | Hai | Queued | Expressive blue face integrated into the tile. Preserve the approved expression. |
-| 4 · Characters | Jiraiya | Queued | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
+| 2 · Instruments | Framed | Reviewed | Victor confirmed alternative B. |
+| 3 · Objects | GrandReveal | Reviewed | Physical projection screen, play mark and stand. Check thin supports. |
+| 3 · Objects | Maruko | Reviewed | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
+| 3 · Objects | Trees | Reviewed | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
+| 4 · Characters | Hai | Awaiting review | Expressive blue face integrated into the tile. Preserve the approved expression. |
+| 4 · Characters | Jiraiya | Awaiting review | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
 
 ## Reconstruction
 
@@ -106,11 +106,20 @@ Append one short entry per decision with app, revision or reference checksum, ou
 
 - Framed · SVG SHA-256 `5b0dc6b2ed4d` · Victor clarified that the separate shadow refinement remains pending. Leave B untouched during Objects.
 
+- Framed · SVG SHA-256 `5b0dc6b2ed4d` · Reviewed. Victor confirmed the current B master. Artwork unchanged.
+
 At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Preserve native framing and revisit Toraku’s smaller footprint and Framed’s greater weight during final optical sizing.
 
 - GrandReveal · SVG SHA-256 `06bb90680771` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check rail contact and 16/32 px tripod separation. Victor to decide after independent review.
 - Maruko · SVG SHA-256 `f7019102efad` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check fold, page edges and bookmark shadow. Victor to decide after independent review.
 - Trees · SVG SHA-256 `32a3cc49b241` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check registered Commit Stack, lower contact and amber gap. Victor to decide after independent review.
+
+- GrandReveal · SVG SHA-256 `06bb90680771` · Reviewed. Victor accepted the revision in `673d7f9`. No revisions pending.
+- Maruko · SVG SHA-256 `f7019102efad` · Reviewed. Victor accepted the revision in `673d7f9`. No revisions pending.
+- Trees · SVG SHA-256 `32a3cc49b241` · Reviewed. Victor accepted the revision in `673d7f9`. No revisions pending.
+
+- Hai · SVG SHA-256 `8673cfdb6ef9` · Awaiting review. Verified [Characters ZIP](build/Sculpted/Characters/Characters-review.zip). Compare the socket shading, smile and tongue highlight. Victor to decide after independent review.
+- Jiraiya · SVG SHA-256 `8bc779ecebb2` · Awaiting review. Verified [Characters ZIP](build/Sculpted/Characters/Characters-review.zip). Check the closed eyes, temple curl, moustache, beard and garment crop alongside Kakashi. Victor to decide after independent review.
 
 ## Observability family
 
