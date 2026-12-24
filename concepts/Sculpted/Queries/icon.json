@@ -1,0 +1,9 @@
+{
+  "app_concept": "Inspect observability data with queries.",
+  "primary_metaphor": "A metal magnifying glass over three ivory query lines on stacked cards.",
+  "composition_family": "floating-tool",
+  "supporting_motifs": ["tilted amber back card", "charcoal front card", "blue translucent lens", "rounded amber grip"],
+  "tone": ["sculpted", "precise"],
+  "palette_hints": ["deep violet", "charcoal", "amber", "champagne silver", "ice blue", "ivory"],
+  "small_size_risk": "medium"
+}

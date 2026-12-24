@@ -26,8 +26,8 @@ The direction column guides reference selection. The approved standalone image g
 | App | Status | Direction or review focus |
 |---|---|---|
 | Logmap | Reviewed | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
-| Tracemap | Awaiting review | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
-| Queries | Queued | Mint signal on a recessed display. Distinguish its silhouette from Tracemap. |
+| Tracemap | Reviewed | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
+| Queries | Awaiting review | Queries-Lens supersedes earlier concepts and the mint display. Stacked charcoal and amber cards, metallic magnifier, translucent glass, three ivory lines and a sculpted amber handle. |
 | Grooves | Queued | Tactile four-pad drum machine with colored pads and a compact control strip. |
 | Hues | Queued | Confirm the musical symbol and spectrum treatment from the approved reference. |
 | Bars | Queued | Colored section bars. Check separation from generic charts and Hues. |
@@ -74,3 +74,11 @@ Append one short entry per decision with app, revision or reference checksum, ou
 
 - Logmap · SVG SHA-256 `993befca33f9` · Reviewed. Victor confirmed independent review passed. No revisions pending.
 - Tracemap · SVG SHA-256 `4258529f2d3c` · Awaiting review. Verified [review ZIP](build/Sculpted/Tracemap/Tracemap-review.zip). Check curve continuity, node shadows and four-map optical sizing. Victor to accept or request revisions.
+- Tracemap · SVG SHA-256 `4258529f2d3c` · Reviewed. Victor confirmed independent review passed. No revisions pending.
+- Queries · SVG SHA-256 `4a56fcdc1dd8` · Awaiting review. Queries-Lens was supplied as Amber magnifier on charcoal card.png (`1dcf0d24e8b0`). Verified [review ZIP](build/Sculpted/Queries/Queries-review.zip). Review glass, rim reflections, grip and contact shadows alongside all five icons. Victor to accept or request revisions.
+
+## Observability family
+
+[Five-icon comparison](build/Sculpted/Queries/family.png) · [Consolidated skill recommendations](concepts/Sculpted/Queries/README.md#consolidated-skill-recommendations)
+
+Queries retains its larger approved footprint. The diagonal magnifier separates its ivory lines from Logmap’s lime bars even in grayscale. For a future skill revision, distinguish connected coverage from noise, sample shadow recovery on each surface, check every arm of a junction, document paired glass and metal reflections and standardize the family sheet. Skill unchanged.
