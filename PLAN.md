@@ -2,69 +2,74 @@
 
 Work in ~/Developer/icons. Read applicable AGENTS.md instructions and use $macos-icon-creator from ~/Developer/skills. This plan tracks concept review. Shipping changes require separate authorization.
 
-## One icon per run
+## One approved batch per run
 
-1. Read the queue and inspect the working tree. Resume any active row first. Otherwise take the first queued row. Never skip a blocked row or start a second icon in the same run.
-2. If the row is awaiting review, stop unless Victor supplies review feedback or approval. For requested revisions, address the feedback on that icon and resubmit. On explicit approval, mark it Reviewed. Only start the next row if Victor also asks to continue.
-3. Use the approved standalone PNG supplied by Victor or already recorded for this row. Confirm its identity before opening older artwork. If absent or ambiguous, report which reference is needed and stop. The queue describes intent only. Never substitute a gallery thumbnail, legacy artwork or a sibling icon for the approved reference.
-4. Set the row to In progress. Work only in concepts/Sculpted/<App>/ and the corresponding ignored build/Sculpted/<App>/ directory. Update this plan for status and review notes. Preserve unrelated work and inspect existing files before writing.
-5. Follow the reconstruction and verification steps below. Set the row to Awaiting review only when the review package is ready. Report any limitations and stop. If blocked, leave it In progress with the next action recorded.
+1. Read the review log and inspect the working tree. Follow the batch order below. Resume the current batch only on Victor’s instruction. Never advance automatically, even if every item is blocked or Reviewed.
+2. Confirm Victor’s approval and the identity of each standalone PNG before opening older artwork. An explicitly approved PNG supersedes conflicting older briefs. Directions are proposals only. Never substitute a gallery thumbnail, legacy art or a sibling. List missing or ambiguous inputs by app and leave those rows Queued. If none are approved, stop.
+3. A batch can have partial approvals. Set only approved items being started to In progress. If work stalls, record the blocker and next action. Parallel reconstruction is allowed in separate per-app working directories. One coordinator alone updates PLAN.md, assembles shared proofs and owns the review ZIP.
+4. Leave Awaiting review items untouched pending Victor’s decision. For requested revisions reopen only the affected rows, address the feedback and repeat individual verification and handoff. Keep Reviewed siblings unchanged. Mark each accepted app Reviewed only on Victor’s approval after independent review.
 
 ## Reviewed studies
 
-Keep these as examples. Review status does not mean installed or promoted.
+These seven concepts are Reviewed. Their status records design review only.
 
 - [Alertmap](concepts/Sculpted/Alertmap/) covers raised tiles, recessed seams and cast shadows.
 - [Mermaido](concepts/Sculpted/Mermaido/) covers organic curves, translucency and overlapping waves.
 - [Kakashi](concepts/Sculpted/Kakashi/) covers facial expression, layered hair and fabric.
 - [Clustermap](concepts/Sculpted/Clustermap/) covers shared family styling, three-plane lighting and narrow ridges.
+- [Logmap](concepts/Sculpted/Logmap/) · Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap.
+- [Tracemap](concepts/Sculpted/Tracemap/) · Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes.
+- [Queries](concepts/Sculpted/Queries/) · Query Lens (Queries-Lens) supersedes earlier concepts and the mint display. Stacked charcoal and amber cards, metal-rimmed magnifying glass, translucent glass, three ivory lines and a sculpted amber handle.
 
-## Queue
+## Ordered batches
 
-The direction column guides reference selection. The approved standalone image governs reconstruction. Confirm design choices for apps without a dedicated mockup before drawing.
-
-| App | Status | Direction or review focus |
-|---|---|---|
-| Logmap | Reviewed | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
-| Tracemap | Reviewed | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
-| Queries | Awaiting review | Queries-Lens supersedes earlier concepts and the mint display. Stacked charcoal and amber cards, metallic magnifier, translucent glass, three ivory lines and a sculpted amber handle. |
-| Grooves | Queued | Tactile four-pad drum machine with colored pads and a compact control strip. |
-| Hues | Queued | Confirm the musical symbol and spectrum treatment from the approved reference. |
-| Bars | Queued | Colored section bars. Check separation from generic charts and Hues. |
-| Dashi | Queued | Segmented blue gauge and dimensional needle in a navy housing. |
-| Framed | Queued | Raised ivory crop tool on orange. Preserve crossings and rounded terminals. |
-| GrandReveal | Queued | Physical projection screen, play mark and stand. Check thin supports. |
-| Toraku | Queued | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
-| Hai | Queued | Expressive blue face integrated into the tile. Preserve the approved expression. |
-| Maruko | Queued | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
-| Jiraiya | Queued | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
-| Trees | Queued | Green Commit Stack with amber center. Inspect concepts/Trees/CommitStack/ after confirming the reference. Reuse faithful work in the new concept directory. Preserve the existing study. |
+| Batch | App | Status | Proposed direction or review focus |
+|---|---|---|---|
+| 1 · Music | Grooves | Queued | Four-pad drum machine with colored pads and a compact control strip. |
+| 1 · Music | Hues | Queued | Pearl-white musical glyph over a spectrum. Check contrast across the spectrum. |
+| 1 · Music | Bars | Queued | Four ascending colored bars. Check separation from generic charts and Hues. |
+| 2 · Instruments | Dashi | Queued | Segmented blue gauge and dimensional needle in a navy housing. |
+| 2 · Instruments | Toraku | Queued | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
+| 2 · Instruments | Framed | Queued | Raised ivory crop tool on orange. Preserve crossings and rounded terminals. |
+| 3 · Objects | GrandReveal | Queued | Physical projection screen, play mark and stand. Check thin supports. |
+| 3 · Objects | Maruko | Queued | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
+| 3 · Objects | Trees | Queued | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
+| 4 · Characters | Hai | Queued | Expressive blue face integrated into the tile. Preserve the approved expression. |
+| 4 · Characters | Jiraiya | Queued | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
 
 ## Reconstruction
 
+For each approved app keep `reference.png`, `icon.svg`, `icon.json`, `README.md` and `review.py` in `concepts/Sculpted/<App>/`. Inspect existing files first and preserve unrelated edits. Generate proofs only in ignored `build/Sculpted/<App>/`. Reserve `build/Sculpted/<Batch>/` for shared output, using the batch name such as `Music`.
+
 - Use Reconstruct mode. Preserve original bytes in reference.png and record the checksum, dimensions, alpha bounds and inferred geometry in README.md. Keep the original framing for comparisons.
 - Apply the skill's staged workflow. Read relevant material guidance and the nearest study. Match silhouette, overlap, lighting, color and material depth. Compare at each stage and correct visible departures.
-- Produce a self-contained editable icon.svg and matching icon.json. Validate the brief against the skill schema. Check for unresolved references, duplicate IDs, embedded images and clipping defects. Avoid bitmap tracing and raster substitutes.
+- Produce a self-contained editable icon.svg and matching icon.json. Validate the brief against the current `~/Developer/skills/macos-icon-creator/schema/icon-brief.schema.json`. Check for unresolved references, duplicate IDs, embedded images and clipping defects. Avoid bitmap tracing and raster substitutes.
 - Keep review.py and README.md consistent with the existing studies. Reuse shared tools where suitable. Never relax approved collection checks to accommodate a proposal.
 
-## Verification
+## Individual verification
 
-- Render at 16, 32, 64, 128, 256, 512 and 1024 px. Compare direct SVG renders with reductions from the original canvas and a fresh vector render at twice its dimensions. Use a single alpha-aware Lanczos reduction per target. Skip enlargement.
+- For each app render and individually inspect every applicable path at 16, 32, 64, 128, 256, 512 and 1024 px. Compare direct SVG renders with reductions from the original canvas and a fresh vector render at twice its dimensions. Use a single alpha-aware Lanczos reduction per target. Skip enlargement.
 - Inspect matching crops, full compositions, amplified differences on light and dark backgrounds, grayscale, actual-size strips and the simulated Dock. Compare against reviewed siblings. Check the intended macOS renderer where available and label unverified paths.
 - Check for stippling, hollow shadow bands, fading highlights and gaps at intersecting surfaces. Distinguish faint resampling fringes from clipped contours. Select the best rendering path from the evidence.
-- Include reproducible commands, inspected sizes, renderer versions, residual differences and skill observations in README.md. After Queries, summarize observability findings for Victor without editing the skill.
+- Include reproducible commands, inspected sizes, renderer versions, residual differences and skill observations in README.md. Record exact render paths, the recommended method and untested destinations per app. A batch sheet cannot replace individual inspection.
 
 ## Independent review handoff
 
-Create build/Sculpted/<App>/<App>-review.zip outside its own input list. Include reference.png, icon.svg, icon.json, README.md, review.py and a compact set of labeled comparison PNGs covering matched reference and reconstruction, small sizes, detail crops, difference maps and family context. Keep generated files out of tracked source. Verify the archive opens and contains the current revision.
+Create one `build/Sculpted/<Batch>/<Batch>-review.zip` per submission. Stage a fresh explicit file list outside the ZIP. Exclude stale output, earlier archives and blocked or already reviewed app folders.
 
-Report the app, archive path, recommended export method, outstanding issues and a concise handoff for Victor to send to ChatGPT. A local commit is unnecessary for ZIP review. If Victor independently pushes the concept, provide the GitHub path and revision instead.
+- For each completed app include one `<App>/` folder with all five study files and compact labeled PNG proofs of the matched reference and reconstruction, actual small sizes, detail crops and amplified differences.
+- At the root include a shared batch sheet, grayscale and simulated Dock comparisons in batch order. Include a manifest listing included apps and revisions, blocked apps with missing inputs or next actions, and any unchanged or pending siblings for context.
+- Reopen the ZIP, test integrity, check exact membership against the manifest and file list, and compare each member byte for byte with the current inputs. Only then set included rows to Awaiting review.
 
-ChatGPT reviews each reconstruction independently. Victor decides whether to accept it or request changes. Record the decision and any follow-up beside the relevant entry or in a short review log below.
+Report the verified archive path and a concise handoff for Victor to send to ChatGPT, including each app’s recommended render path, residual issues and limitations. ChatGPT reviews each reconstruction independently. Stop for Victor’s decision on each app. Record decisions and follow-up in the review log. Review implies no promotion.
+
+## Optical sizing after all 18 are Reviewed
+
+Run a collection-wide review on comparison copies only. Measure half-alpha solid bounds and margins. Compare perceived weight and alignment beside neighbors. Show matched before and after views at Dock sizes and report proposed scale and translation per app. Preserve master framing. Obtain Victor’s approval before applying any export transforms.
 
 ## Boundaries
 
-Do not change the skill, approved apps/ artwork, other concepts, shipping repositories or baselines. Do not commit, push or create branches without Victor's explicit approval. Once all 18 are reviewed, report readiness for a separate collection-wide review. Promotion and integration are separate tasks.
+During reconstruction leave the skill, approved `apps/` artwork, unrelated concepts, shipping repositories and baselines untouched. Do not commit, push or create branches without Victor’s explicit approval. Promotion and integration are separate tasks.
 
 ## Review log
 
@@ -76,9 +81,10 @@ Append one short entry per decision with app, revision or reference checksum, ou
 - Tracemap · SVG SHA-256 `4258529f2d3c` · Awaiting review. Verified [review ZIP](build/Sculpted/Tracemap/Tracemap-review.zip). Check curve continuity, node shadows and four-map optical sizing. Victor to accept or request revisions.
 - Tracemap · SVG SHA-256 `4258529f2d3c` · Reviewed. Victor confirmed independent review passed. No revisions pending.
 - Queries · SVG SHA-256 `4a56fcdc1dd8` · Awaiting review. Queries-Lens was supplied as Amber magnifier on charcoal card.png (`1dcf0d24e8b0`). Verified [review ZIP](build/Sculpted/Queries/Queries-review.zip). Review glass, rim reflections, grip and contact shadows alongside all five icons. Victor to accept or request revisions.
+- Queries · SVG SHA-256 `4a56fcdc1dd8` · Reviewed following independent review of Query Lens. Preserve the approved stacked cards and magnifying glass. No revisions pending.
 
 ## Observability family
 
 [Five-icon comparison](build/Sculpted/Queries/family.png) · [Consolidated skill recommendations](concepts/Sculpted/Queries/README.md#consolidated-skill-recommendations)
 
-Queries retains its larger approved footprint. The diagonal magnifier separates its ivory lines from Logmap’s lime bars even in grayscale. For a future skill revision, distinguish connected coverage from noise, sample shadow recovery on each surface, check every arm of a junction, document paired glass and metal reflections and standardize the family sheet. Skill unchanged.
+Queries retains its larger approved footprint. The diagonal magnifier separates its ivory lines from Logmap’s lime bars even in grayscale. The reusable findings are recorded in the skill references.
