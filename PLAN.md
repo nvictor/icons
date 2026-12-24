@@ -25,7 +25,7 @@ The direction column guides reference selection. The approved standalone image g
 
 | App | Status | Direction or review focus |
 |---|---|---|
-| Logmap | Queued | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
+| Logmap | Awaiting review | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
 | Tracemap | Queued | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
 | Queries | Queued | Mint signal on a recessed display. Distinguish its silhouette from Tracemap. |
 | Grooves | Queued | Tactile four-pad drum machine with colored pads and a compact control strip. |
@@ -69,3 +69,5 @@ Do not change the skill, approved apps/ artwork, other concepts, shipping reposi
 ## Review log
 
 Append one short entry per decision with app, revision or reference checksum, outcome and remaining actions.
+
+- Logmap · SVG SHA-256 `993befca33f9` · Awaiting review. Verified [review ZIP](build/Sculpted/Logmap/Logmap-review.zip). Compare tile relief, log highlights and small-size separation with the reference and Alertmap. Victor to accept or request revisions.

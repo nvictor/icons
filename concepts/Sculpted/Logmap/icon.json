@@ -1,0 +1,9 @@
+{
+  "app_concept": "Logmap visualizes log activity in a treemap.",
+  "primary_metaphor": "Three raised lime log entries share a left edge and shorten down an emerald treemap.",
+  "composition_family": "layered-plate",
+  "supporting_motifs": ["Stepped header", "Curved corner tiles", "Recessed channels"],
+  "tone": ["sculpted", "luminous"],
+  "palette_hints": ["yellow-green highlights", "lime", "emerald", "deep pine"],
+  "small_size_risk": "medium"
+}
