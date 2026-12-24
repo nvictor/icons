@@ -34,8 +34,8 @@ These seven concepts are Reviewed. Their status records design review only.
 | 3 · Objects | GrandReveal | Reviewed | Physical projection screen, play mark and stand. Check thin supports. |
 | 3 · Objects | Maruko | Reviewed | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
 | 3 · Objects | Trees | Reviewed | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
-| 4 · Characters | Hai | Awaiting review | Expressive blue face integrated into the tile. Preserve the approved expression. |
-| 4 · Characters | Jiraiya | Awaiting review | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
+| 4 · Characters | Hai | Reviewed | Expressive blue face integrated into the tile. Preserve the approved expression. |
+| 4 · Characters | Jiraiya | Reviewed | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
 
 ## Reconstruction
 
@@ -62,6 +62,10 @@ Create one `build/Sculpted/<Batch>/<Batch>-review.zip` per submission. Stage a f
 - Reopen the ZIP, test integrity, check exact membership against the manifest and file list, and compare each member byte for byte with the current inputs. Only then set included rows to Awaiting review.
 
 Report the verified archive path and a concise handoff for Victor to send to ChatGPT, including each app’s recommended render path, residual issues and limitations. ChatGPT reviews each reconstruction independently. Stop for Victor’s decision on each app. Record decisions and follow-up in the review log. Review implies no promotion.
+
+## Collection review
+
+**All 18 individual designs are Reviewed. Collection-wide review is pending.** Victor confirmed individual artistic approval for the entire set. The [audit report](build/Sculpted/CollectionAudit/Audit.md), [unadjusted sheet](build/Sculpted/CollectionAudit/light-256.png) and [review archive](build/Sculpted/CollectionAudit/Collection-review.zip) preserve native framing. Review the relative weight of Hai, Jiraiya and Trees first. No optical trials, artwork corrections or export transforms have been applied.
 
 ## Optical sizing after all 18 are Reviewed
 
@@ -120,6 +124,10 @@ At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Pr
 
 - Hai · SVG SHA-256 `8673cfdb6ef9` · Awaiting review. Verified [Characters ZIP](build/Sculpted/Characters/Characters-review.zip). Compare the socket shading, smile and tongue highlight. Victor to decide after independent review.
 - Jiraiya · SVG SHA-256 `8bc779ecebb2` · Awaiting review. Verified [Characters ZIP](build/Sculpted/Characters/Characters-review.zip). Check the closed eyes, temple curl, moustache, beard and garment crop alongside Kakashi. Victor to decide after independent review.
+
+- Hai · SVG SHA-256 `8673cfdb6ef9` · Reviewed. Victor confirmed individual artistic approval.
+- Jiraiya · SVG SHA-256 `8bc779ecebb2` · Reviewed. Victor confirmed individual artistic approval.
+- Collection · [18 accepted revisions](build/Sculpted/CollectionAudit/sources.json) at `04d821f` · Audit complete. Pending independent collection review and Victor’s decision on any proposed sizing tests. No promotion.
 
 ## Observability family
 
