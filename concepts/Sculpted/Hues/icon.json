@@ -1,0 +1,21 @@
+{
+  "app_concept": "Hear notes as color.",
+  "primary_metaphor": "Three luminous color swatches fanned around a silver pivot",
+  "composition_family": "inset-object-with-overlap",
+  "supporting_motifs": [
+    "Cool and warm wings",
+    "Yellow to turquoise center"
+  ],
+  "tone": [
+    "sculpted",
+    "luminous"
+  ],
+  "palette_hints": [
+    "#21194f",
+    "#6546fb",
+    "#ff3977",
+    "#bef940",
+    "#00d1cb"
+  ],
+  "small_size_risk": "medium"
+}

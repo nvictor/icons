@@ -1,0 +1,22 @@
+{
+  "app_concept": "Sketch grooves on a pad grid.",
+  "primary_metaphor": "Four raised pads on a compact drum machine",
+  "composition_family": "fused-with-base",
+  "supporting_motifs": [
+    "Red activity light",
+    "Two buttons",
+    "Dial with ivory pointer"
+  ],
+  "tone": [
+    "sculpted",
+    "luminous"
+  ],
+  "palette_hints": [
+    "#32394a",
+    "#fb4f56",
+    "#ffb505",
+    "#20d782",
+    "#9643fc"
+  ],
+  "small_size_risk": "medium"
+}

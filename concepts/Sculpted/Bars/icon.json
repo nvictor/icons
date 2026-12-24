@@ -1,0 +1,21 @@
+{
+  "app_concept": "Track your place in the music.",
+  "primary_metaphor": "Four ascending colored bars on a navy plate",
+  "composition_family": "centered-object-with-base",
+  "supporting_motifs": [
+    "Shared baseline",
+    "Rounded crowns"
+  ],
+  "tone": [
+    "sculpted",
+    "luminous"
+  ],
+  "palette_hints": [
+    "#181c34",
+    "#2994fc",
+    "#56d956",
+    "#ffca07",
+    "#fc3e6e"
+  ],
+  "small_size_risk": "high"
+}

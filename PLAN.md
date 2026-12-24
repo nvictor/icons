@@ -25,9 +25,9 @@ These seven concepts are Reviewed. Their status records design review only.
 
 | Batch | App | Status | Proposed direction or review focus |
 |---|---|---|---|
-| 1 · Music | Grooves | Queued | Four-pad drum machine with colored pads and a compact control strip. |
-| 1 · Music | Hues | Queued | Pearl-white musical glyph over a spectrum. Check contrast across the spectrum. |
-| 1 · Music | Bars | Queued | Four ascending colored bars. Check separation from generic charts and Hues. |
+| 1 · Music | Grooves | Awaiting review | Four-pad drum machine with colored pads and a compact control strip. |
+| 1 · Music | Hues | Awaiting review | Three luminous gradient swatches with a silver pivot. Approved Hues.png supersedes the musical glyph. |
+| 1 · Music | Bars | Awaiting review | Four ascending colored bars. Check separation from generic charts and Hues. |
 | 2 · Instruments | Dashi | Queued | Segmented blue gauge and dimensional needle in a navy housing. |
 | 2 · Instruments | Toraku | Queued | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
 | 2 · Instruments | Framed | Queued | Raised ivory crop tool on orange. Preserve crossings and rounded terminals. |
@@ -82,6 +82,10 @@ Append one short entry per decision with app, revision or reference checksum, ou
 - Tracemap · SVG SHA-256 `4258529f2d3c` · Reviewed. Victor confirmed independent review passed. No revisions pending.
 - Queries · SVG SHA-256 `4a56fcdc1dd8` · Awaiting review. Queries-Lens was supplied as Amber magnifier on charcoal card.png (`1dcf0d24e8b0`). Verified [review ZIP](build/Sculpted/Queries/Queries-review.zip). Review glass, rim reflections, grip and contact shadows alongside all five icons. Victor to accept or request revisions.
 - Queries · SVG SHA-256 `4a56fcdc1dd8` · Reviewed following independent review of Query Lens. Preserve the approved stacked cards and magnifying glass. No revisions pending.
+
+- Grooves · SVG SHA-256 `2df76b116c0b` · Awaiting review. Verified [Music ZIP](build/Sculpted/Music/Music-review.zip). Check pad channels, lamp glow and dial at small sizes. Victor to decide after independent review.
+- Hues · SVG SHA-256 `31caaf16e95e` · Awaiting review. Verified [Music ZIP](build/Sculpted/Music/Music-review.zip). Approved fan supersedes the note. Check swatch overlaps, glow and silver pivot. Victor to decide after independent review.
+- Bars · SVG SHA-256 `1c3bd8f47df2` · Awaiting review. Verified [Music ZIP](build/Sculpted/Music/Music-review.zip). Check crown glints and separation. The approved staircase reads as a generic chart at 16 and 32 px. Victor to decide after independent review.
 
 ## Observability family
 

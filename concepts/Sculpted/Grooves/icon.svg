@@ -1,0 +1,1507 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+<title>Grooves • Sculpted</title>
+<defs>
+<path d="M389 119H860C1010 119 1126 233 1126 386V879C1126 1032 1012 1144 858 1144H390C237 1144 123 1032 123 879V386C123 233 239 119 389 119Z" id="case"/>
+<clipPath id="case-clip"><path d="M389 119H860C1010 119 1126 233 1126 386V879C1126 1032 1012 1144 858 1144H390C237 1144 123 1032 123 879V386C123 233 239 119 389 119Z"/></clipPath>
+<linearGradient id="body" gradientUnits="userSpaceOnUse" x1="450" y1="110" x2="735" y2="1110">
+  <stop offset="0.0" stop-color="#32394a" stop-opacity="1"/>
+  <stop offset="0.3333" stop-color="#242936" stop-opacity="1"/>
+  <stop offset="0.6667" stop-color="#1e2330" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#141b28" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light3" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(213 122) rotate(0) scale(830 730)">
+  <stop offset="0.0" stop-color="#8797b7" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#8797b7" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#8797b7" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#8797b7" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="170" y1="110" x2="870" y2="1090">
+  <stop offset="0.0" stop-color="#b5cbff" stop-opacity="1"/>
+  <stop offset="0.3333" stop-color="#7188b0" stop-opacity="1"/>
+  <stop offset="0.6667" stop-color="#202837" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#030711" stop-opacity="1"/>
+</linearGradient>
+<linearGradient id="return" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="1110">
+  <stop offset="0.0" stop-color="#7288bf" stop-opacity="0"/>
+  <stop offset="0.5" stop-color="#7288bf" stop-opacity=".19"/>
+  <stop offset="1.0" stop-color="#6c7eb9" stop-opacity=".18"/>
+</linearGradient>
+<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="170" y1="125" x2="440" y2="410">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#b7caff" stop-opacity=".55"/>
+  <stop offset="1.0" stop-color="#838ee2" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light7" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(617 114) rotate(0) scale(615 112)">
+  <stop offset="0.0" stop-color="#748aff" stop-opacity="0.14"/>
+  <stop offset="0.39" stop-color="#748aff" stop-opacity="0.07"/>
+  <stop offset="0.73" stop-color="#748aff" stop-opacity="0.018"/>
+  <stop offset="1.0" stop-color="#748aff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light8" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(224 178) rotate(-36) scale(170 38)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light9" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(619 142) rotate(0) scale(520 14)">
+  <stop offset="0.0" stop-color="#adbcff" stop-opacity="0.32"/>
+  <stop offset="0.39" stop-color="#adbcff" stop-opacity="0.16"/>
+  <stop offset="0.73" stop-color="#adbcff" stop-opacity="0.042"/>
+  <stop offset="1.0" stop-color="#adbcff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light10" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(625 1108) rotate(0) scale(510 14)">
+  <stop offset="0.0" stop-color="#8896de" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#8896de" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#8896de" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#8896de" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light11" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(345 298) rotate(0) scale(95 96)">
+  <stop offset="0.0" stop-color="#ff0f01" stop-opacity="1"/>
+  <stop offset="0.39" stop-color="#ff0f01" stop-opacity="0.5"/>
+  <stop offset="0.73" stop-color="#ff0f01" stop-opacity="0.13"/>
+  <stop offset="1.0" stop-color="#ff0f01" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light12" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(345 298) rotate(0) scale(135 126)">
+  <stop offset="0.0" stop-color="#ff1409" stop-opacity="0.71"/>
+  <stop offset="0.39" stop-color="#ff1409" stop-opacity="0.355"/>
+  <stop offset="0.73" stop-color="#ff1409" stop-opacity="0.092"/>
+  <stop offset="1.0" stop-color="#ff1409" stop-opacity="0"/>
+</radialGradient>
+<rect x="295" y="248" width="99" height="99" rx="49.5" id="lamp"/>
+<clipPath id="lamp-clip"><rect x="295" y="248" width="99" height="99" rx="49.5"/></clipPath>
+<linearGradient id="lamp-tone" gradientUnits="userSpaceOnUse" x1="322.72" y1="248" x2="373.21000000000004" y2="347">
+  <stop offset="0.0" stop-color="#a40000" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#c20b05" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#ba1004" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light16" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(320 268) rotate(0) scale(87.12 79.2)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.0"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.0"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light17" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(394 307.4) rotate(0) scale(51.480000000000004 94.05)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="lamp-roll" gradientUnits="userSpaceOnUse" x1="295" y1="248" x2="309.85" y2="347">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="lamp-shine" gradientUnits="userSpaceOnUse" x1="295" y1="248" x2="332.62" y2="278.69">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light20" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(319.255 272.255) rotate(-43) scale(14.4 5.2)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="304" y="257" width="81" height="81" rx="40.5" id="led"/>
+<clipPath id="led-clip"><rect x="304" y="257" width="81" height="81" rx="40.5"/></clipPath>
+<linearGradient id="led-tone" gradientUnits="userSpaceOnUse" x1="326.68" y1="257" x2="367.99" y2="338">
+  <stop offset="0.0" stop-color="#ff9980" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ff643e" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#ff542e" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light24" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(329 277) rotate(0) scale(71.28 64.8)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.36"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.18"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.047"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light25" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(385 305.6) rotate(0) scale(42.120000000000005 76.95)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="led-roll" gradientUnits="userSpaceOnUse" x1="304" y1="257" x2="316.15" y2="338">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="led-shine" gradientUnits="userSpaceOnUse" x1="304" y1="257" x2="334.78" y2="282.11">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light28" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(323.845 276.845) rotate(-43) scale(13.68 4.94)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="450" y="259" width="78" height="79" rx="39" id="middle"/>
+<clipPath id="middle-clip"><rect x="450" y="259" width="78" height="79" rx="39"/></clipPath>
+<linearGradient id="middle-tone" gradientUnits="userSpaceOnUse" x1="471.84000000000003" y1="259" x2="511.62" y2="338">
+  <stop offset="0.0" stop-color="#858eac" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#596178" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#43495e" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light32" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(475 279) rotate(0) scale(68.64 63.2)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.15"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.075"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.019"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light33" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(528 306.4) rotate(0) scale(40.56 75.05)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="middle-roll" gradientUnits="userSpaceOnUse" x1="450" y1="259" x2="461.7" y2="338">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="middle-shine" gradientUnits="userSpaceOnUse" x1="450" y1="259" x2="479.64" y2="283.49">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light36" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(469.11 278.11) rotate(-43) scale(13.68 4.94)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="584" y="259" width="78" height="79" rx="39" id="right"/>
+<clipPath id="right-clip"><rect x="584" y="259" width="78" height="79" rx="39"/></clipPath>
+<linearGradient id="right-tone" gradientUnits="userSpaceOnUse" x1="605.84" y1="259" x2="645.62" y2="338">
+  <stop offset="0.0" stop-color="#858eac" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#596178" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#43495e" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light40" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(609 279) rotate(0) scale(68.64 63.2)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.15"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.075"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.019"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light41" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(662 306.4) rotate(0) scale(40.56 75.05)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="right-roll" gradientUnits="userSpaceOnUse" x1="584" y1="259" x2="595.7" y2="338">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="right-shine" gradientUnits="userSpaceOnUse" x1="584" y1="259" x2="613.64" y2="283.49">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light44" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(603.11 278.11) rotate(-43) scale(13.68 4.94)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="783" y="194" width="203" height="206" rx="102" id="dial"/>
+<clipPath id="dial-clip"><rect x="783" y="194" width="203" height="206" rx="102"/></clipPath>
+<linearGradient id="dial-tone" gradientUnits="userSpaceOnUse" x1="839.84" y1="194" x2="943.37" y2="400">
+  <stop offset="0.0" stop-color="#525e76" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#39414f" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#353c48" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light48" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(808 214) rotate(0) scale(178.64000000000001 164.8)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light49" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(986 317.6) rotate(0) scale(105.56 195.7)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="dial-roll" gradientUnits="userSpaceOnUse" x1="783" y1="194" x2="813.45" y2="400">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="dial-shine" gradientUnits="userSpaceOnUse" x1="783" y1="194" x2="860.14" y2="257.86">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light52" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(832.98 243.98) rotate(-43) scale(33.839999999999996 12.219999999999999)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light53" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(794.28 282.58) rotate(0) scale(12.219999999999999 111.24000000000001)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="896" y="205" width="28" height="116" rx="14" id="pointer"/>
+<clipPath id="pointer-clip"><rect x="896" y="205" width="28" height="116" rx="14"/></clipPath>
+<linearGradient id="pointer-tone" gradientUnits="userSpaceOnUse" x1="903.84" y1="205" x2="918.12" y2="321">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#f8f6f4" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#ece7e5" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light57" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(921 225) rotate(0) scale(24.64 92.80000000000001)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.2"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.1"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.026"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light58" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(924 274.6) rotate(0) scale(14.56 110.19999999999999)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="pointer-roll" gradientUnits="userSpaceOnUse" x1="896" y1="205" x2="900.2" y2="321">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="pointer-shine" gradientUnits="userSpaceOnUse" x1="896" y1="205" x2="906.64" y2="240.96">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light61" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(902.86 211.86) rotate(-43) scale(7.56 2.73)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<rect x="252" y="428" width="360" height="282" rx="77" id="coral"/>
+<clipPath id="coral-clip"><rect x="252" y="428" width="360" height="282" rx="77"/></clipPath>
+<linearGradient id="coral-tone" gradientUnits="userSpaceOnUse" x1="352.8" y1="428" x2="536.4000000000001" y2="710">
+  <stop offset="0.0" stop-color="#ff7177" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#fb4f56" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#f4353f" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light65" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(277 448) rotate(0) scale(316.8 225.60000000000002)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light66" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(612 597.2) rotate(0) scale(187.20000000000002 267.9)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="coral-roll" gradientUnits="userSpaceOnUse" x1="252" y1="428" x2="306.0" y2="710">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="coral-foot" gradientUnits="userSpaceOnUse" x1="0" y1="688.72" x2="0" y2="710">
+  <stop offset="0.0" stop-color="#420006" stop-opacity="0"/>
+  <stop offset="0.25" stop-color="#420006" stop-opacity=".12"/>
+  <stop offset="0.5" stop-color="#360012" stop-opacity=".24"/>
+  <stop offset="0.75" stop-color="#360012" stop-opacity=".29"/>
+  <stop offset="1.0" stop-color="#360012" stop-opacity=".34"/>
+</linearGradient>
+<linearGradient id="coral-shine" gradientUnits="userSpaceOnUse" x1="252" y1="428" x2="388.8" y2="515.42">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light70" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(289.73 465.73) rotate(-43) scale(40.32000000000001 14.560000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light71" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(265.44 549.26) rotate(0) scale(14.560000000000002 152.28)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light72" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(428.4 442.56) rotate(0) scale(212.39999999999998 13.440000000000001)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.37"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.185"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.048"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light73" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(432.0 708) rotate(0) scale(208.79999999999998 4)">
+  <stop offset="0.0" stop-color="#ffcc88" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#ffcc88" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#ffcc88" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#ffcc88" stop-opacity="0"/>
+</radialGradient>
+<rect x="639" y="428" width="358" height="282" rx="77" id="gold"/>
+<clipPath id="gold-clip"><rect x="639" y="428" width="358" height="282" rx="77"/></clipPath>
+<linearGradient id="gold-tone" gradientUnits="userSpaceOnUse" x1="739.24" y1="428" x2="921.8199999999999" y2="710">
+  <stop offset="0.0" stop-color="#ffd72b" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffb505" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#ff9e02" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light77" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(664 448) rotate(0) scale(315.04 225.60000000000002)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light78" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(997 597.2) rotate(0) scale(186.16 267.9)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="gold-roll" gradientUnits="userSpaceOnUse" x1="639" y1="428" x2="692.7" y2="710">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="gold-foot" gradientUnits="userSpaceOnUse" x1="0" y1="688.72" x2="0" y2="710">
+  <stop offset="0.0" stop-color="#420006" stop-opacity="0"/>
+  <stop offset="0.25" stop-color="#420006" stop-opacity=".12"/>
+  <stop offset="0.5" stop-color="#360012" stop-opacity=".24"/>
+  <stop offset="0.75" stop-color="#360012" stop-opacity=".29"/>
+  <stop offset="1.0" stop-color="#360012" stop-opacity=".34"/>
+</linearGradient>
+<linearGradient id="gold-shine" gradientUnits="userSpaceOnUse" x1="639" y1="428" x2="775.04" y2="515.42">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light82" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(676.73 465.73) rotate(-43) scale(40.32000000000001 14.560000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light83" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(652.44 549.26) rotate(0) scale(14.560000000000002 152.28)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light84" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(814.42 442.56) rotate(0) scale(211.22 13.440000000000001)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.37"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.185"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.048"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light85" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(818.0 708) rotate(0) scale(207.64 4)">
+  <stop offset="0.0" stop-color="#ffcc88" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#ffcc88" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#ffcc88" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#ffcc88" stop-opacity="0"/>
+</radialGradient>
+<rect x="252" y="729" width="361" height="287" rx="71" id="mint"/>
+<clipPath id="mint-clip"><rect x="252" y="729" width="361" height="287" rx="71"/></clipPath>
+<linearGradient id="mint-tone" gradientUnits="userSpaceOnUse" x1="353.08000000000004" y1="729" x2="537.19" y2="1016">
+  <stop offset="0.0" stop-color="#4af69e" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#20d782" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#0aba76" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light89" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(277 749) rotate(0) scale(317.68 229.60000000000002)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light90" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(613 901.2) rotate(0) scale(187.72 272.65)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="mint-roll" gradientUnits="userSpaceOnUse" x1="252" y1="729" x2="306.15" y2="1016">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="mint-foot" gradientUnits="userSpaceOnUse" x1="0" y1="994.72" x2="0" y2="1016">
+  <stop offset="0.0" stop-color="#420006" stop-opacity="0"/>
+  <stop offset="0.25" stop-color="#420006" stop-opacity=".12"/>
+  <stop offset="0.5" stop-color="#360012" stop-opacity=".24"/>
+  <stop offset="0.75" stop-color="#360012" stop-opacity=".29"/>
+  <stop offset="1.0" stop-color="#360012" stop-opacity=".34"/>
+</linearGradient>
+<linearGradient id="mint-shine" gradientUnits="userSpaceOnUse" x1="252" y1="729" x2="389.18" y2="817.97">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light94" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(286.79 763.79) rotate(-43) scale(40.32000000000001 14.560000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light95" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(265.44 852.41) rotate(0) scale(14.560000000000002 154.98000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light96" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(428.89 743.56) rotate(0) scale(212.98999999999998 13.440000000000001)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.37"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.185"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.048"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light97" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(432.5 1014) rotate(0) scale(209.38 4)">
+  <stop offset="0.0" stop-color="#ffcc88" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#ffcc88" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#ffcc88" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#ffcc88" stop-opacity="0"/>
+</radialGradient>
+<rect x="639" y="729" width="358" height="287" rx="71" id="violet"/>
+<clipPath id="violet-clip"><rect x="639" y="729" width="358" height="287" rx="71"/></clipPath>
+<linearGradient id="violet-tone" gradientUnits="userSpaceOnUse" x1="739.24" y1="729" x2="921.8199999999999" y2="1016">
+  <stop offset="0.0" stop-color="#bd58ff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#9643fc" stop-opacity="1"/>
+  <stop offset="1.0" stop-color="#702dec" stop-opacity="1"/>
+</linearGradient>
+<radialGradient id="light101" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(664 749) rotate(0) scale(315.04 229.60000000000002)">
+  <stop offset="0.0" stop-color="#ffffef" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#ffffef" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#ffffef" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#ffffef" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light102" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(997 901.2) rotate(0) scale(186.16 272.65)">
+  <stop offset="0.0" stop-color="#20001a" stop-opacity="0.08"/>
+  <stop offset="0.39" stop-color="#20001a" stop-opacity="0.04"/>
+  <stop offset="0.73" stop-color="#20001a" stop-opacity="0.01"/>
+  <stop offset="1.0" stop-color="#20001a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="violet-roll" gradientUnits="userSpaceOnUse" x1="639" y1="729" x2="692.7" y2="1016">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity=".23"/>
+  <stop offset="0.24" stop-color="#ffffff" stop-opacity=".055"/>
+  <stop offset="0.65" stop-color="#210017" stop-opacity=".06"/>
+  <stop offset="1.0" stop-color="#19000c" stop-opacity=".44"/>
+</linearGradient>
+<linearGradient id="violet-foot" gradientUnits="userSpaceOnUse" x1="0" y1="994.72" x2="0" y2="1016">
+  <stop offset="0.0" stop-color="#420006" stop-opacity="0"/>
+  <stop offset="0.25" stop-color="#420006" stop-opacity=".12"/>
+  <stop offset="0.5" stop-color="#360012" stop-opacity=".24"/>
+  <stop offset="0.75" stop-color="#360012" stop-opacity=".29"/>
+  <stop offset="1.0" stop-color="#360012" stop-opacity=".34"/>
+</linearGradient>
+<linearGradient id="violet-shine" gradientUnits="userSpaceOnUse" x1="639" y1="729" x2="775.04" y2="817.97">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="1"/>
+  <stop offset="0.5" stop-color="#ffffff" stop-opacity=".43"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<radialGradient id="light106" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(673.79 763.79) rotate(-43) scale(40.32000000000001 14.560000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.54"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.27"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.07"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light107" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(652.44 852.41) rotate(0) scale(14.560000000000002 154.98000000000002)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.17"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.085"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.022"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light108" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(814.42 743.56) rotate(0) scale(211.22 13.440000000000001)">
+  <stop offset="0.0" stop-color="#ffffff" stop-opacity="0.37"/>
+  <stop offset="0.39" stop-color="#ffffff" stop-opacity="0.185"/>
+  <stop offset="0.73" stop-color="#ffffff" stop-opacity="0.048"/>
+  <stop offset="1.0" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="light109" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(818.0 1014) rotate(0) scale(207.64 4)">
+  <stop offset="0.0" stop-color="#ffcc88" stop-opacity="0.23"/>
+  <stop offset="0.39" stop-color="#ffcc88" stop-opacity="0.115"/>
+  <stop offset="0.73" stop-color="#ffcc88" stop-opacity="0.03"/>
+  <stop offset="1.0" stop-color="#ffcc88" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<use xlink:href="#case" fill="url(#body)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#case-clip)">
+<rect width="1254" height="1254" fill="url(#light3)"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="2" opacity="0.0044" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="6" opacity="0.0059" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="10" opacity="0.0077" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="14" opacity="0.0098" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="18" opacity="0.0123" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="22" opacity="0.015" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="26" opacity="0.0178" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="30" opacity="0.0207" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="34" opacity="0.0234" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="38" opacity="0.0258" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="42" opacity="0.0278" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="46" opacity="0.0292" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="50" opacity="0.0299" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="54" opacity="0.0299" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="58" opacity="0.0292" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="62" opacity="0.0278" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="66" opacity="0.0258" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="70" opacity="0.0234" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="74" opacity="0.0207" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="78" opacity="0.0178" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="82" opacity="0.015" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="86" opacity="0.0123" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="90" opacity="0.0098" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="94" opacity="0.0077" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="98" opacity="0.0059" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="102" opacity="0.0044" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="106" opacity="0.0032" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="110" opacity="0.0022" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="114" opacity="0.0015" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="118" opacity="0.001" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="122" opacity="0.0007" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#rim)" stroke-width="126" opacity="0.0004" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#return)" stroke-width="100" opacity="0.07" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#return)" stroke-width="83" opacity="0.11" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#return)" stroke-width="75" opacity="0.18" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#return)" stroke-width="69" opacity="0.15" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="url(#return)" stroke-width="62" opacity="0.09" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="54" opacity="0.05" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="47" opacity="0.06" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="39" opacity="0.09" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="32" opacity="0.11" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="26" opacity="0.12" x="0" y="0"/>
+<use xlink:href="#case" fill="none" stroke="#030414" stroke-width="16" opacity="0.09" x="0" y="0"/>
+<path d="M389.47 120.01H859.53C1009.23 120.01 1125.0 233.78 1125.0 386.48V878.49C1125.0 1031.19 1011.23 1142.97 857.54 1142.97H390.47C237.77 1142.97 124.0 1031.19 124.0 878.49V386.48C124.0 233.78 239.77 120.01 389.47 120.01Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0"/>
+<path d="M389.94 121.02H859.06C1008.47 121.02 1124.0 234.56 1124.0 386.95V877.99C1124.0 1030.38 1010.46 1141.93 857.07 1141.93H390.94C238.55 1141.93 125.0 1030.38 125.0 877.99V386.95C125.0 234.56 240.54 121.02 389.94 121.02Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0001"/>
+<path d="M390.41 122.02H858.6C1007.7 122.02 1123.01 235.34 1123.01 387.43V877.48C1123.01 1029.57 1009.69 1140.9 856.61 1140.9H391.4C239.32 1140.9 126.0 1029.57 126.0 877.48V387.43C126.0 235.34 241.31 122.02 390.41 122.02Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0002"/>
+<path d="M390.88 123.03H858.13C1006.93 123.03 1122.01 236.12 1122.01 387.9V876.98C1122.01 1028.76 1008.92 1139.86 856.14 1139.86H391.87C240.09 1139.86 127.0 1028.76 127.0 876.98V387.9C127.0 236.12 242.08 123.03 390.88 123.03Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0004"/>
+<path d="M391.35 124.04H857.66C1006.17 124.04 1121.01 236.9 1121.01 388.38V876.47C1121.01 1027.95 1008.15 1138.83 855.68 1138.83H392.34C240.86 1138.83 128.0 1027.95 128.0 876.47V388.38C128.0 236.9 242.84 124.04 391.35 124.04Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0007"/>
+<path d="M391.82 125.05H857.19C1005.4 125.05 1120.01 237.69 1120.01 388.86V875.96C1120.01 1027.14 1007.37 1137.8 855.22 1137.8H392.81C241.64 1137.8 129.0 1027.14 129.0 875.96V388.86C129.0 237.69 243.61 125.05 391.82 125.05Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0012"/>
+<path d="M392.29 126.06H856.72C1004.63 126.06 1119.01 238.47 1119.01 389.33V875.46C1119.01 1026.32 1006.6 1136.76 854.75 1136.76H393.28C242.41 1136.76 130.0 1026.32 130.0 875.46V389.33C130.0 238.47 244.38 126.06 392.29 126.06Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0021"/>
+<path d="M392.76 127.06H856.25C1003.86 127.06 1118.02 239.25 1118.02 389.81V874.95C1118.02 1025.51 1005.83 1135.73 854.29 1135.73H393.75C243.18 1135.73 131.0 1025.51 131.0 874.95V389.81C131.0 239.25 245.15 127.06 392.76 127.06Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0035"/>
+<path d="M393.23 128.07H855.79C1003.1 128.07 1117.02 240.03 1117.02 390.28V874.45C1117.02 1024.7 1005.06 1134.7 853.82 1134.7H394.21C243.96 1134.7 132.0 1024.7 132.0 874.45V390.28C132.0 240.03 245.92 128.07 393.23 128.07Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0056"/>
+<path d="M393.7 129.08H855.32C1002.33 129.08 1116.02 240.81 1116.02 390.76V873.94C1116.02 1023.89 1004.29 1133.66 853.36 1133.66H394.68C244.73 1133.66 133.0 1023.89 133.0 873.94V390.76C133.0 240.81 246.69 129.08 393.7 129.08Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0089"/>
+<path d="M394.17 130.09H854.85C1001.56 130.09 1115.02 241.59 1115.02 391.24V873.43C1115.02 1023.08 1003.52 1132.63 852.89 1132.63H395.15C245.5 1132.63 134.0 1023.08 134.0 873.43V391.24C134.0 241.59 247.46 130.09 394.17 130.09Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0136"/>
+<path d="M394.64 131.1H854.38C1000.8 131.1 1114.02 242.37 1114.02 391.71V872.93C1114.02 1022.27 1002.75 1131.59 852.43 1131.59H395.62C246.27 1131.59 135.0 1022.27 135.0 872.93V391.71C135.0 242.37 248.23 131.1 394.64 131.1Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.02"/>
+<path d="M395.11 132.1H853.91C1000.03 132.1 1113.03 243.15 1113.03 392.19V872.42C1113.03 1021.46 1001.98 1130.56 851.97 1130.56H396.09C247.05 1130.56 136.0 1021.46 136.0 872.42V392.19C136.0 243.15 249.0 132.1 395.11 132.1Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0287"/>
+<path d="M395.58 133.11H853.45C999.26 133.11 1112.03 243.93 1112.03 392.67V871.92C1112.03 1020.65 1001.21 1129.53 851.5 1129.53H396.55C247.82 1129.53 137.0 1020.65 137.0 871.92V392.67C137.0 243.93 249.76 133.11 395.58 133.11Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0398"/>
+<path d="M396.05 134.12H852.98C998.5 134.12 1111.03 244.71 1111.03 393.14V871.41C1111.03 1019.84 1000.44 1128.49 851.04 1128.49H397.02C248.59 1128.49 138.0 1019.84 138.0 871.41V393.14C138.0 244.71 250.53 134.12 396.05 134.12Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0536"/>
+<path d="M396.52 135.13H852.51C997.73 135.13 1110.03 245.49 1110.03 393.62V870.9C1110.03 1019.03 999.67 1127.46 850.57 1127.46H397.49C249.37 1127.46 139.0 1019.03 139.0 870.9V393.62C139.0 245.49 251.3 135.13 396.52 135.13Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0699"/>
+<path d="M396.99 136.14H852.04C996.96 136.14 1109.03 246.27 1109.03 394.09V870.4C1109.03 1018.22 998.89 1126.42 850.11 1126.42H397.96C250.14 1126.42 140.0 1018.22 140.0 870.4V394.09C140.0 246.27 252.07 136.14 396.99 136.14Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0884"/>
+<path d="M397.46 137.14H851.57C996.2 137.14 1108.04 247.06 1108.04 394.57V869.89C1108.04 1017.41 998.12 1125.39 849.65 1125.39H398.43C250.91 1125.39 141.0 1017.41 141.0 869.89V394.57C141.0 247.06 252.84 137.14 397.46 137.14Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1083"/>
+<path d="M397.93 138.15H851.11C995.43 138.15 1107.04 247.84 1107.04 395.05V869.39C1107.04 1016.6 997.35 1124.36 849.18 1124.36H398.89C251.69 1124.36 142.0 1016.6 142.0 869.39V395.05C142.0 247.84 253.61 138.15 397.93 138.15Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1286"/>
+<path d="M398.4 139.16H850.64C994.66 139.16 1106.04 248.62 1106.04 395.52V868.88C1106.04 1015.78 996.58 1123.32 848.72 1123.32H399.36C252.46 1123.32 143.0 1015.78 143.0 868.88V395.52C143.0 248.62 254.38 139.16 398.4 139.16Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.148"/>
+<path d="M398.87 140.17H850.17C993.89 140.17 1105.04 249.4 1105.04 396.0V868.37C1105.04 1014.97 995.81 1122.29 848.25 1122.29H399.83C253.23 1122.29 144.0 1014.97 144.0 868.37V396.0C144.0 249.4 255.15 140.17 398.87 140.17Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1651"/>
+<path d="M399.34 141.18H849.7C993.13 141.18 1104.04 250.18 1104.04 396.47V867.87C1104.04 1014.16 995.04 1121.25 847.79 1121.25H400.3C254.0 1121.25 145.0 1014.16 145.0 867.87V396.47C145.0 250.18 255.92 141.18 399.34 141.18Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1785"/>
+<path d="M399.81 142.18H849.23C992.36 142.18 1103.05 250.96 1103.05 396.95V867.36C1103.05 1013.35 994.27 1120.22 847.32 1120.22H400.77C254.78 1120.22 146.0 1013.35 146.0 867.36V396.95C146.0 250.96 256.69 142.18 399.81 142.18Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1871"/>
+<path d="M400.28 143.19H848.76C991.59 143.19 1102.05 251.74 1102.05 397.43V866.86C1102.05 1012.54 993.5 1119.19 846.86 1119.19H401.24C255.55 1119.19 147.0 1012.54 147.0 866.86V397.43C147.0 251.74 257.45 143.19 400.28 143.19Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.19"/>
+<path d="M400.75 144.2H848.3C990.83 144.2 1101.05 252.52 1101.05 397.9V866.35C1101.05 1011.73 992.73 1118.15 846.4 1118.15H401.7C256.32 1118.15 148.0 1011.73 148.0 866.35V397.9C148.0 252.52 258.22 144.2 400.75 144.2Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1871"/>
+<path d="M401.22 145.21H847.83C990.06 145.21 1100.05 253.3 1100.05 398.38V865.84C1100.05 1010.92 991.96 1117.12 845.93 1117.12H402.17C257.1 1117.12 149.0 1010.92 149.0 865.84V398.38C149.0 253.3 258.99 145.21 401.22 145.21Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1785"/>
+<path d="M401.69 146.22H847.36C989.29 146.22 1099.05 254.08 1099.05 398.85V865.34C1099.05 1010.11 991.19 1116.09 845.47 1116.09H402.64C257.87 1116.09 150.0 1010.11 150.0 865.34V398.85C150.0 254.08 259.76 146.22 401.69 146.22Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1651"/>
+<path d="M402.16 147.22H846.89C988.53 147.22 1098.06 254.86 1098.06 399.33V864.83C1098.06 1009.3 990.41 1115.05 845.0 1115.05H403.11C258.64 1115.05 151.0 1009.3 151.0 864.83V399.33C151.0 254.86 260.53 147.22 402.16 147.22Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.148"/>
+<path d="M402.63 148.23H846.42C987.76 148.23 1097.06 255.65 1097.06 399.81V864.33C1097.06 1008.49 989.64 1114.02 844.54 1114.02H403.58C259.41 1114.02 152.0 1008.49 152.0 864.33V399.81C152.0 255.65 261.3 148.23 402.63 148.23Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1286"/>
+<path d="M403.1 149.24H845.96C986.99 149.24 1096.06 256.43 1096.06 400.28V863.82C1096.06 1007.68 988.87 1112.98 844.08 1112.98H404.04C260.19 1112.98 153.0 1007.68 153.0 863.82V400.28C153.0 256.43 262.07 149.24 403.1 149.24Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.1083"/>
+<path d="M403.57 150.25H845.49C986.23 150.25 1095.06 257.21 1095.06 400.76V863.31C1095.06 1006.87 988.1 1111.95 843.61 1111.95H404.51C260.96 1111.95 154.0 1006.87 154.0 863.31V400.76C154.0 257.21 262.84 150.25 403.57 150.25Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0884"/>
+<path d="M404.04 151.25H845.02C985.46 151.25 1094.06 257.99 1094.06 401.24V862.81C1094.06 1006.06 987.33 1110.92 843.15 1110.92H404.98C261.73 1110.92 155.0 1006.06 155.0 862.81V401.24C155.0 257.99 263.61 151.25 404.04 151.25Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0699"/>
+<path d="M404.51 152.26H844.55C984.69 152.26 1093.07 258.77 1093.07 401.71V862.3C1093.07 1005.25 986.56 1109.88 842.68 1109.88H405.45C262.51 1109.88 156.0 1005.25 156.0 862.3V401.71C156.0 258.77 264.37 152.26 404.51 152.26Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0536"/>
+<path d="M404.98 153.27H844.08C983.92 153.27 1092.07 259.55 1092.07 402.19V861.8C1092.07 1004.43 985.79 1108.85 842.22 1108.85H405.92C263.28 1108.85 157.0 1004.43 157.0 861.8V402.19C157.0 259.55 265.14 153.27 404.98 153.27Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0398"/>
+<path d="M405.45 154.28H843.62C983.16 154.28 1091.07 260.33 1091.07 402.66V861.29C1091.07 1003.62 985.02 1107.81 841.75 1107.81H406.38C264.05 1107.81 158.0 1003.62 158.0 861.29V402.66C158.0 260.33 265.91 154.28 405.45 154.28Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0287"/>
+<path d="M405.92 155.29H843.15C982.39 155.29 1090.07 261.11 1090.07 403.14V860.78C1090.07 1002.81 984.25 1106.78 841.29 1106.78H406.85C264.82 1106.78 159.0 1002.81 159.0 860.78V403.14C159.0 261.11 266.68 155.29 405.92 155.29Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.02"/>
+<path d="M406.39 156.29H842.68C981.62 156.29 1089.07 261.89 1089.07 403.62V860.28C1089.07 1002.0 983.48 1105.75 840.83 1105.75H407.32C265.6 1105.75 160.0 1002.0 160.0 860.28V403.62C160.0 261.89 267.45 156.29 406.39 156.29Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0136"/>
+<path d="M406.86 157.3H842.21C980.86 157.3 1088.08 262.67 1088.08 404.09V859.77C1088.08 1001.19 982.71 1104.71 840.36 1104.71H407.79C266.37 1104.71 161.0 1001.19 161.0 859.77V404.09C161.0 262.67 268.22 157.3 406.86 157.3Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0089"/>
+<path d="M407.33 158.31H841.74C980.09 158.31 1087.08 263.45 1087.08 404.57V859.27C1087.08 1000.38 981.93 1103.68 839.9 1103.68H408.26C267.14 1103.68 162.0 1000.38 162.0 859.27V404.57C162.0 263.45 268.99 158.31 407.33 158.31Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0056"/>
+<path d="M407.8 159.32H841.27C979.32 159.32 1086.08 264.24 1086.08 405.04V858.76C1086.08 999.57 981.16 1102.65 839.43 1102.65H408.73C267.92 1102.65 163.0 999.57 163.0 858.76V405.04C163.0 264.24 269.76 159.32 407.8 159.32Z" fill="none" stroke="url(#edge)" stroke-width="3.5" opacity="0.0035"/>
+<rect width="1254" height="1254" fill="url(#light7)"/>
+<rect width="1254" height="1254" fill="url(#light8)"/>
+<rect width="1254" height="1254" fill="url(#light9)"/>
+<rect width="1254" height="1254" fill="url(#light10)"/>
+<rect width="1254" height="1254" fill="url(#light11)"/>
+<rect width="1254" height="1254" fill="url(#light12)"/>
+<g id="lamp-volume">
+<use xlink:href="#lamp" fill="url(#lamp-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#lamp-clip)">
+<rect width="1254" height="1254" fill="url(#light16)"/>
+<rect width="1254" height="1254" fill="url(#light17)"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="0.8" opacity="0.02" x="-0.03" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="1.6" opacity="0.023" x="-0.07" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="2.4" opacity="0.029" x="-0.1" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="3.2" opacity="0.037" x="-0.14" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="4.0" opacity="0.049" x="-0.17" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="4.8" opacity="0.063" x="-0.2" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="5.6" opacity="0.079" x="-0.24" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="6.4" opacity="0.093" x="-0.27" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="7.2" opacity="0.102" x="-0.31" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="8.0" opacity="0.106" x="-0.34" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="8.8" opacity="0.102" x="-0.37" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="9.6" opacity="0.093" x="-0.41" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="10.4" opacity="0.079" x="-0.44" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="11.2" opacity="0.063" x="-0.48" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="12.0" opacity="0.049" x="-0.51" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="12.8" opacity="0.037" x="-0.54" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="13.6" opacity="0.029" x="-0.58" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="14.4" opacity="0.023" x="-0.61" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="url(#lamp-roll)" stroke-width="15.2" opacity="0.02" x="-0.65" y="0"/>
+<use xlink:href="#lamp" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="296.20" y="249.20" width="96.60" height="96.60" rx="48.30" fill="none" stroke="url(#lamp-shine)" opacity="0.003" stroke-width="1.00"/>
+<rect x="296.60" y="249.60" width="95.80" height="95.80" rx="47.90" fill="none" stroke="url(#lamp-shine)" opacity="0.006" stroke-width="1.00"/>
+<rect x="297.00" y="250.00" width="95.00" height="95.00" rx="47.50" fill="none" stroke="url(#lamp-shine)" opacity="0.01" stroke-width="1.00"/>
+<rect x="297.40" y="250.40" width="94.20" height="94.20" rx="47.10" fill="none" stroke="url(#lamp-shine)" opacity="0.017" stroke-width="1.00"/>
+<rect x="297.80" y="250.80" width="93.40" height="93.40" rx="46.70" fill="none" stroke="url(#lamp-shine)" opacity="0.027" stroke-width="1.00"/>
+<rect x="298.20" y="251.20" width="92.60" height="92.60" rx="46.30" fill="none" stroke="url(#lamp-shine)" opacity="0.038" stroke-width="1.00"/>
+<rect x="298.60" y="251.60" width="91.80" height="91.80" rx="45.90" fill="none" stroke="url(#lamp-shine)" opacity="0.051" stroke-width="1.00"/>
+<rect x="299.00" y="252.00" width="91.00" height="91.00" rx="45.50" fill="none" stroke="url(#lamp-shine)" opacity="0.062" stroke-width="1.00"/>
+<rect x="299.40" y="252.40" width="90.20" height="90.20" rx="45.10" fill="none" stroke="url(#lamp-shine)" opacity="0.07" stroke-width="1.00"/>
+<rect x="299.80" y="252.80" width="89.40" height="89.40" rx="44.70" fill="none" stroke="url(#lamp-shine)" opacity="0.073" stroke-width="1.00"/>
+<rect x="300.20" y="253.20" width="88.60" height="88.60" rx="44.30" fill="none" stroke="url(#lamp-shine)" opacity="0.07" stroke-width="1.00"/>
+<rect x="300.60" y="253.60" width="87.80" height="87.80" rx="43.90" fill="none" stroke="url(#lamp-shine)" opacity="0.062" stroke-width="1.00"/>
+<rect x="301.00" y="254.00" width="87.00" height="87.00" rx="43.50" fill="none" stroke="url(#lamp-shine)" opacity="0.051" stroke-width="1.00"/>
+<rect x="301.40" y="254.40" width="86.20" height="86.20" rx="43.10" fill="none" stroke="url(#lamp-shine)" opacity="0.038" stroke-width="1.00"/>
+<rect x="301.80" y="254.80" width="85.40" height="85.40" rx="42.70" fill="none" stroke="url(#lamp-shine)" opacity="0.027" stroke-width="1.00"/>
+<rect x="302.20" y="255.20" width="84.60" height="84.60" rx="42.30" fill="none" stroke="url(#lamp-shine)" opacity="0.017" stroke-width="1.00"/>
+<rect x="302.60" y="255.60" width="83.80" height="83.80" rx="41.90" fill="none" stroke="url(#lamp-shine)" opacity="0.01" stroke-width="1.00"/>
+<rect x="303.00" y="256.00" width="83.00" height="83.00" rx="41.50" fill="none" stroke="url(#lamp-shine)" opacity="0.006" stroke-width="1.00"/>
+<rect x="303.40" y="256.40" width="82.20" height="82.20" rx="41.10" fill="none" stroke="url(#lamp-shine)" opacity="0.003" stroke-width="1.00"/>
+<rect x="303.80" y="256.80" width="81.40" height="81.40" rx="40.70" fill="none" stroke="url(#lamp-shine)" opacity="0.001" stroke-width="1.00"/>
+<rect x="304.20" y="257.20" width="80.60" height="80.60" rx="40.30" fill="none" stroke="url(#lamp-shine)" opacity="0.001" stroke-width="1.00"/>
+<rect width="1254" height="1254" fill="url(#light20)"/>
+</g>
+</g>
+<g id="led-volume">
+<use xlink:href="#led" fill="url(#led-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#led-clip)">
+<rect width="1254" height="1254" fill="url(#light24)"/>
+<rect width="1254" height="1254" fill="url(#light25)"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="0.76" opacity="0.02" x="-0.03" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="1.52" opacity="0.023" x="-0.06" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="2.28" opacity="0.029" x="-0.1" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="3.04" opacity="0.037" x="-0.13" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="3.8" opacity="0.049" x="-0.16" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="4.56" opacity="0.063" x="-0.19" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="5.32" opacity="0.079" x="-0.23" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="6.08" opacity="0.093" x="-0.26" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="6.84" opacity="0.102" x="-0.29" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="7.6" opacity="0.106" x="-0.32" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="8.36" opacity="0.102" x="-0.36" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="9.12" opacity="0.093" x="-0.39" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="9.88" opacity="0.079" x="-0.42" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="10.64" opacity="0.063" x="-0.45" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="11.4" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="12.16" opacity="0.037" x="-0.52" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="12.92" opacity="0.029" x="-0.55" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="13.68" opacity="0.023" x="-0.58" y="0"/>
+<use xlink:href="#led" fill="none" stroke="url(#led-roll)" stroke-width="14.44" opacity="0.02" x="-0.61" y="0"/>
+<use xlink:href="#led" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="305.14" y="258.14" width="78.72" height="78.72" rx="39.36" fill="none" stroke="url(#led-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="305.52" y="258.52" width="77.96" height="77.96" rx="38.98" fill="none" stroke="url(#led-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="305.90" y="258.90" width="77.20" height="77.20" rx="38.60" fill="none" stroke="url(#led-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="306.28" y="259.28" width="76.44" height="76.44" rx="38.22" fill="none" stroke="url(#led-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="306.66" y="259.66" width="75.68" height="75.68" rx="37.84" fill="none" stroke="url(#led-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="307.04" y="260.04" width="74.92" height="74.92" rx="37.46" fill="none" stroke="url(#led-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="307.42" y="260.42" width="74.16" height="74.16" rx="37.08" fill="none" stroke="url(#led-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="307.80" y="260.80" width="73.40" height="73.40" rx="36.70" fill="none" stroke="url(#led-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="308.18" y="261.18" width="72.64" height="72.64" rx="36.32" fill="none" stroke="url(#led-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="308.56" y="261.56" width="71.88" height="71.88" rx="35.94" fill="none" stroke="url(#led-shine)" opacity="0.073" stroke-width="0.95"/>
+<rect x="308.94" y="261.94" width="71.12" height="71.12" rx="35.56" fill="none" stroke="url(#led-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="309.32" y="262.32" width="70.36" height="70.36" rx="35.18" fill="none" stroke="url(#led-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="309.70" y="262.70" width="69.60" height="69.60" rx="34.80" fill="none" stroke="url(#led-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="310.08" y="263.08" width="68.84" height="68.84" rx="34.42" fill="none" stroke="url(#led-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="310.46" y="263.46" width="68.08" height="68.08" rx="34.04" fill="none" stroke="url(#led-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="310.84" y="263.84" width="67.32" height="67.32" rx="33.66" fill="none" stroke="url(#led-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="311.22" y="264.22" width="66.56" height="66.56" rx="33.28" fill="none" stroke="url(#led-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="311.60" y="264.60" width="65.80" height="65.80" rx="32.90" fill="none" stroke="url(#led-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="311.98" y="264.98" width="65.04" height="65.04" rx="32.52" fill="none" stroke="url(#led-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="312.36" y="265.36" width="64.28" height="64.28" rx="32.14" fill="none" stroke="url(#led-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect x="312.74" y="265.74" width="63.52" height="63.52" rx="31.76" fill="none" stroke="url(#led-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect width="1254" height="1254" fill="url(#light28)"/>
+</g>
+</g>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="1.08" opacity="0.0671" x="0.04" y="0.32"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="2.17" opacity="0.0642" x="0.08" y="0.63"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="3.25" opacity="0.0614" x="0.11" y="0.95"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="4.33" opacity="0.0587" x="0.15" y="1.26"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="5.42" opacity="0.056" x="0.19" y="1.58"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="6.5" opacity="0.0534" x="0.23" y="1.89"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="7.58" opacity="0.0509" x="0.27" y="2.21"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="8.66" opacity="0.0484" x="0.3" y="2.52"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="9.75" opacity="0.046" x="0.34" y="2.84"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="10.83" opacity="0.0436" x="0.38" y="3.15"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="11.91" opacity="0.0414" x="0.42" y="3.47"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="13.0" opacity="0.0391" x="0.46" y="3.78"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="14.08" opacity="0.037" x="0.49" y="4.1"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="15.16" opacity="0.0349" x="0.53" y="4.42"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="16.25" opacity="0.0329" x="0.57" y="4.73"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="17.33" opacity="0.0309" x="0.61" y="5.05"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="18.41" opacity="0.029" x="0.65" y="5.36"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="19.49" opacity="0.0272" x="0.68" y="5.68"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="20.58" opacity="0.0254" x="0.72" y="5.99"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="21.66" opacity="0.0237" x="0.76" y="6.31"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="22.74" opacity="0.0221" x="0.8" y="6.62"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="23.83" opacity="0.0205" x="0.84" y="6.94"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="24.91" opacity="0.019" x="0.87" y="7.25"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="25.99" opacity="0.0176" x="0.91" y="7.57"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="27.07" opacity="0.0162" x="0.95" y="7.88"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="28.16" opacity="0.0149" x="0.99" y="8.2"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="29.24" opacity="0.0136" x="1.03" y="8.52"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="30.32" opacity="0.0124" x="1.06" y="8.83"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="31.41" opacity="0.0113" x="1.1" y="9.15"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="32.49" opacity="0.0102" x="1.14" y="9.46"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="33.57" opacity="0.0092" x="1.18" y="9.78"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="34.66" opacity="0.0083" x="1.22" y="10.09"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="35.74" opacity="0.0074" x="1.25" y="10.41"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="36.82" opacity="0.0066" x="1.29" y="10.72"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="37.91" opacity="0.0059" x="1.33" y="11.04"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="38.99" opacity="0.0052" x="1.37" y="11.35"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="40.07" opacity="0.0046" x="1.41" y="11.67"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="41.15" opacity="0.0041" x="1.44" y="11.99"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="42.24" opacity="0.0036" x="1.48" y="12.3"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="43.32" opacity="0.0032" x="1.52" y="12.62"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="44.4" opacity="0.0028" x="1.56" y="12.93"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="45.49" opacity="0.0025" x="1.6" y="13.25"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="46.57" opacity="0.0023" x="1.63" y="13.56"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="47.65" opacity="0.0021" x="1.67" y="13.88"/>
+<use xlink:href="#middle" fill="none" stroke="#01020a" stroke-width="48.73" opacity="0.002" x="1.71" y="14.19"/>
+<use xlink:href="#middle" fill="#030514" opacity="0.14" x="0" y="1.14"/>
+<g id="middle-volume">
+<use xlink:href="#middle" fill="url(#middle-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#middle-clip)">
+<rect width="1254" height="1254" fill="url(#light32)"/>
+<rect width="1254" height="1254" fill="url(#light33)"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="0.76" opacity="0.02" x="-0.03" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="1.52" opacity="0.023" x="-0.06" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="2.28" opacity="0.029" x="-0.1" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="3.04" opacity="0.037" x="-0.13" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="3.8" opacity="0.049" x="-0.16" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="4.56" opacity="0.063" x="-0.19" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="5.32" opacity="0.079" x="-0.23" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="6.08" opacity="0.093" x="-0.26" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="6.84" opacity="0.102" x="-0.29" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="7.6" opacity="0.106" x="-0.32" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="8.36" opacity="0.102" x="-0.36" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="9.12" opacity="0.093" x="-0.39" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="9.88" opacity="0.079" x="-0.42" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="10.64" opacity="0.063" x="-0.45" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="11.4" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="12.16" opacity="0.037" x="-0.52" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="12.92" opacity="0.029" x="-0.55" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="13.68" opacity="0.023" x="-0.58" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="url(#middle-roll)" stroke-width="14.44" opacity="0.02" x="-0.61" y="0"/>
+<use xlink:href="#middle" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="451.14" y="260.14" width="75.72" height="76.72" rx="37.86" fill="none" stroke="url(#middle-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="451.52" y="260.52" width="74.96" height="75.96" rx="37.48" fill="none" stroke="url(#middle-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="451.90" y="260.90" width="74.20" height="75.20" rx="37.10" fill="none" stroke="url(#middle-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="452.28" y="261.28" width="73.44" height="74.44" rx="36.72" fill="none" stroke="url(#middle-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="452.66" y="261.66" width="72.68" height="73.68" rx="36.34" fill="none" stroke="url(#middle-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="453.04" y="262.04" width="71.92" height="72.92" rx="35.96" fill="none" stroke="url(#middle-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="453.42" y="262.42" width="71.16" height="72.16" rx="35.58" fill="none" stroke="url(#middle-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="453.80" y="262.80" width="70.40" height="71.40" rx="35.20" fill="none" stroke="url(#middle-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="454.18" y="263.18" width="69.64" height="70.64" rx="34.82" fill="none" stroke="url(#middle-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="454.56" y="263.56" width="68.88" height="69.88" rx="34.44" fill="none" stroke="url(#middle-shine)" opacity="0.073" stroke-width="0.95"/>
+<rect x="454.94" y="263.94" width="68.12" height="69.12" rx="34.06" fill="none" stroke="url(#middle-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="455.32" y="264.32" width="67.36" height="68.36" rx="33.68" fill="none" stroke="url(#middle-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="455.70" y="264.70" width="66.60" height="67.60" rx="33.30" fill="none" stroke="url(#middle-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="456.08" y="265.08" width="65.84" height="66.84" rx="32.92" fill="none" stroke="url(#middle-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="456.46" y="265.46" width="65.08" height="66.08" rx="32.54" fill="none" stroke="url(#middle-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="456.84" y="265.84" width="64.32" height="65.32" rx="32.16" fill="none" stroke="url(#middle-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="457.22" y="266.22" width="63.56" height="64.56" rx="31.78" fill="none" stroke="url(#middle-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="457.60" y="266.60" width="62.80" height="63.80" rx="31.40" fill="none" stroke="url(#middle-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="457.98" y="266.98" width="62.04" height="63.04" rx="31.02" fill="none" stroke="url(#middle-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="458.36" y="267.36" width="61.28" height="62.28" rx="30.64" fill="none" stroke="url(#middle-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect x="458.74" y="267.74" width="60.52" height="61.52" rx="30.26" fill="none" stroke="url(#middle-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect width="1254" height="1254" fill="url(#light36)"/>
+</g>
+</g>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="1.08" opacity="0.0671" x="0.04" y="0.32"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="2.17" opacity="0.0642" x="0.08" y="0.63"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="3.25" opacity="0.0614" x="0.11" y="0.95"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="4.33" opacity="0.0587" x="0.15" y="1.26"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="5.42" opacity="0.056" x="0.19" y="1.58"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="6.5" opacity="0.0534" x="0.23" y="1.89"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="7.58" opacity="0.0509" x="0.27" y="2.21"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="8.66" opacity="0.0484" x="0.3" y="2.52"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="9.75" opacity="0.046" x="0.34" y="2.84"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="10.83" opacity="0.0436" x="0.38" y="3.15"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="11.91" opacity="0.0414" x="0.42" y="3.47"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="13.0" opacity="0.0391" x="0.46" y="3.78"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="14.08" opacity="0.037" x="0.49" y="4.1"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="15.16" opacity="0.0349" x="0.53" y="4.42"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="16.25" opacity="0.0329" x="0.57" y="4.73"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="17.33" opacity="0.0309" x="0.61" y="5.05"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="18.41" opacity="0.029" x="0.65" y="5.36"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="19.49" opacity="0.0272" x="0.68" y="5.68"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="20.58" opacity="0.0254" x="0.72" y="5.99"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="21.66" opacity="0.0237" x="0.76" y="6.31"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="22.74" opacity="0.0221" x="0.8" y="6.62"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="23.83" opacity="0.0205" x="0.84" y="6.94"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="24.91" opacity="0.019" x="0.87" y="7.25"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="25.99" opacity="0.0176" x="0.91" y="7.57"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="27.07" opacity="0.0162" x="0.95" y="7.88"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="28.16" opacity="0.0149" x="0.99" y="8.2"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="29.24" opacity="0.0136" x="1.03" y="8.52"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="30.32" opacity="0.0124" x="1.06" y="8.83"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="31.41" opacity="0.0113" x="1.1" y="9.15"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="32.49" opacity="0.0102" x="1.14" y="9.46"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="33.57" opacity="0.0092" x="1.18" y="9.78"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="34.66" opacity="0.0083" x="1.22" y="10.09"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="35.74" opacity="0.0074" x="1.25" y="10.41"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="36.82" opacity="0.0066" x="1.29" y="10.72"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="37.91" opacity="0.0059" x="1.33" y="11.04"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="38.99" opacity="0.0052" x="1.37" y="11.35"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="40.07" opacity="0.0046" x="1.41" y="11.67"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="41.15" opacity="0.0041" x="1.44" y="11.99"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="42.24" opacity="0.0036" x="1.48" y="12.3"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="43.32" opacity="0.0032" x="1.52" y="12.62"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="44.4" opacity="0.0028" x="1.56" y="12.93"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="45.49" opacity="0.0025" x="1.6" y="13.25"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="46.57" opacity="0.0023" x="1.63" y="13.56"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="47.65" opacity="0.0021" x="1.67" y="13.88"/>
+<use xlink:href="#right" fill="none" stroke="#01020a" stroke-width="48.73" opacity="0.002" x="1.71" y="14.19"/>
+<use xlink:href="#right" fill="#030514" opacity="0.14" x="0" y="1.14"/>
+<g id="right-volume">
+<use xlink:href="#right" fill="url(#right-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#right-clip)">
+<rect width="1254" height="1254" fill="url(#light40)"/>
+<rect width="1254" height="1254" fill="url(#light41)"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="0.76" opacity="0.02" x="-0.03" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="1.52" opacity="0.023" x="-0.06" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="2.28" opacity="0.029" x="-0.1" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="3.04" opacity="0.037" x="-0.13" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="3.8" opacity="0.049" x="-0.16" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="4.56" opacity="0.063" x="-0.19" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="5.32" opacity="0.079" x="-0.23" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="6.08" opacity="0.093" x="-0.26" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="6.84" opacity="0.102" x="-0.29" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="7.6" opacity="0.106" x="-0.32" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="8.36" opacity="0.102" x="-0.36" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="9.12" opacity="0.093" x="-0.39" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="9.88" opacity="0.079" x="-0.42" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="10.64" opacity="0.063" x="-0.45" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="11.4" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="12.16" opacity="0.037" x="-0.52" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="12.92" opacity="0.029" x="-0.55" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="13.68" opacity="0.023" x="-0.58" y="0"/>
+<use xlink:href="#right" fill="none" stroke="url(#right-roll)" stroke-width="14.44" opacity="0.02" x="-0.61" y="0"/>
+<use xlink:href="#right" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="585.14" y="260.14" width="75.72" height="76.72" rx="37.86" fill="none" stroke="url(#right-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="585.52" y="260.52" width="74.96" height="75.96" rx="37.48" fill="none" stroke="url(#right-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="585.90" y="260.90" width="74.20" height="75.20" rx="37.10" fill="none" stroke="url(#right-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="586.28" y="261.28" width="73.44" height="74.44" rx="36.72" fill="none" stroke="url(#right-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="586.66" y="261.66" width="72.68" height="73.68" rx="36.34" fill="none" stroke="url(#right-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="587.04" y="262.04" width="71.92" height="72.92" rx="35.96" fill="none" stroke="url(#right-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="587.42" y="262.42" width="71.16" height="72.16" rx="35.58" fill="none" stroke="url(#right-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="587.80" y="262.80" width="70.40" height="71.40" rx="35.20" fill="none" stroke="url(#right-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="588.18" y="263.18" width="69.64" height="70.64" rx="34.82" fill="none" stroke="url(#right-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="588.56" y="263.56" width="68.88" height="69.88" rx="34.44" fill="none" stroke="url(#right-shine)" opacity="0.073" stroke-width="0.95"/>
+<rect x="588.94" y="263.94" width="68.12" height="69.12" rx="34.06" fill="none" stroke="url(#right-shine)" opacity="0.07" stroke-width="0.95"/>
+<rect x="589.32" y="264.32" width="67.36" height="68.36" rx="33.68" fill="none" stroke="url(#right-shine)" opacity="0.062" stroke-width="0.95"/>
+<rect x="589.70" y="264.70" width="66.60" height="67.60" rx="33.30" fill="none" stroke="url(#right-shine)" opacity="0.051" stroke-width="0.95"/>
+<rect x="590.08" y="265.08" width="65.84" height="66.84" rx="32.92" fill="none" stroke="url(#right-shine)" opacity="0.038" stroke-width="0.95"/>
+<rect x="590.46" y="265.46" width="65.08" height="66.08" rx="32.54" fill="none" stroke="url(#right-shine)" opacity="0.027" stroke-width="0.95"/>
+<rect x="590.84" y="265.84" width="64.32" height="65.32" rx="32.16" fill="none" stroke="url(#right-shine)" opacity="0.017" stroke-width="0.95"/>
+<rect x="591.22" y="266.22" width="63.56" height="64.56" rx="31.78" fill="none" stroke="url(#right-shine)" opacity="0.01" stroke-width="0.95"/>
+<rect x="591.60" y="266.60" width="62.80" height="63.80" rx="31.40" fill="none" stroke="url(#right-shine)" opacity="0.006" stroke-width="0.95"/>
+<rect x="591.98" y="266.98" width="62.04" height="63.04" rx="31.02" fill="none" stroke="url(#right-shine)" opacity="0.003" stroke-width="0.95"/>
+<rect x="592.36" y="267.36" width="61.28" height="62.28" rx="30.64" fill="none" stroke="url(#right-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect x="592.74" y="267.74" width="60.52" height="61.52" rx="30.26" fill="none" stroke="url(#right-shine)" opacity="0.001" stroke-width="0.95"/>
+<rect width="1254" height="1254" fill="url(#light44)"/>
+</g>
+</g>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="2.68" opacity="0.0671" x="0.09" y="0.78"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="5.36" opacity="0.0642" x="0.19" y="1.56"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="8.04" opacity="0.0614" x="0.28" y="2.34"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="10.72" opacity="0.0587" x="0.38" y="3.12"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="13.39" opacity="0.056" x="0.47" y="3.9"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="16.07" opacity="0.0534" x="0.56" y="4.68"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="18.75" opacity="0.0509" x="0.66" y="5.46"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="21.43" opacity="0.0484" x="0.75" y="6.24"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="24.11" opacity="0.046" x="0.85" y="7.02"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="26.79" opacity="0.0436" x="0.94" y="7.8"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="29.47" opacity="0.0414" x="1.03" y="8.58"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="32.15" opacity="0.0391" x="1.13" y="9.36"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="34.83" opacity="0.037" x="1.22" y="10.14"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="37.51" opacity="0.0349" x="1.32" y="10.92"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="40.18" opacity="0.0329" x="1.41" y="11.7"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="42.86" opacity="0.0309" x="1.5" y="12.48"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="45.54" opacity="0.029" x="1.6" y="13.26"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="48.22" opacity="0.0272" x="1.69" y="14.04"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="50.9" opacity="0.0254" x="1.79" y="14.82"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="53.58" opacity="0.0237" x="1.88" y="15.6"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="56.26" opacity="0.0221" x="1.97" y="16.38"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="58.94" opacity="0.0205" x="2.07" y="17.16"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="61.62" opacity="0.019" x="2.16" y="17.94"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="64.3" opacity="0.0176" x="2.26" y="18.72"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="66.97" opacity="0.0162" x="2.35" y="19.5"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="69.65" opacity="0.0149" x="2.44" y="20.29"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="72.33" opacity="0.0136" x="2.54" y="21.07"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="75.01" opacity="0.0124" x="2.63" y="21.85"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="77.69" opacity="0.0113" x="2.73" y="22.63"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="80.37" opacity="0.0102" x="2.82" y="23.41"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="83.05" opacity="0.0092" x="2.91" y="24.19"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="85.73" opacity="0.0083" x="3.01" y="24.97"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="88.41" opacity="0.0074" x="3.1" y="25.75"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="91.09" opacity="0.0066" x="3.2" y="26.53"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="93.77" opacity="0.0059" x="3.29" y="27.31"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="96.44" opacity="0.0052" x="3.38" y="28.09"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="99.12" opacity="0.0046" x="3.48" y="28.87"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="101.8" opacity="0.0041" x="3.57" y="29.65"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="104.48" opacity="0.0036" x="3.67" y="30.43"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="107.16" opacity="0.0032" x="3.76" y="31.21"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="109.84" opacity="0.0028" x="3.85" y="31.99"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="112.52" opacity="0.0025" x="3.95" y="32.77"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="115.2" opacity="0.0023" x="4.04" y="33.55"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="117.88" opacity="0.0021" x="4.14" y="34.33"/>
+<use xlink:href="#dial" fill="none" stroke="#01020a" stroke-width="120.55" opacity="0.002" x="4.23" y="35.11"/>
+<use xlink:href="#dial" fill="#030514" opacity="0.14" x="0" y="2.82"/>
+<g id="dial-volume">
+<use xlink:href="#dial" fill="url(#dial-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#dial-clip)">
+<rect width="1254" height="1254" fill="url(#light48)"/>
+<rect width="1254" height="1254" fill="url(#light49)"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="1.88" opacity="0.02" x="-0.08" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="3.76" opacity="0.023" x="-0.16" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="5.64" opacity="0.029" x="-0.24" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="7.52" opacity="0.037" x="-0.32" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="9.4" opacity="0.049" x="-0.4" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="11.28" opacity="0.063" x="-0.48" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="13.16" opacity="0.079" x="-0.56" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="15.04" opacity="0.093" x="-0.64" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="16.92" opacity="0.102" x="-0.72" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="18.8" opacity="0.106" x="-0.8" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="20.68" opacity="0.102" x="-0.88" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="22.56" opacity="0.093" x="-0.96" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="24.44" opacity="0.079" x="-1.04" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="26.32" opacity="0.063" x="-1.12" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="28.2" opacity="0.049" x="-1.2" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="30.08" opacity="0.037" x="-1.28" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="31.96" opacity="0.029" x="-1.36" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="33.84" opacity="0.023" x="-1.44" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="url(#dial-roll)" stroke-width="35.72" opacity="0.02" x="-1.52" y="0"/>
+<use xlink:href="#dial" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="785.82" y="196.82" width="197.36" height="200.36" rx="99.18" fill="none" stroke="url(#dial-shine)" opacity="0.003" stroke-width="2.35"/>
+<rect x="786.76" y="197.76" width="195.48" height="198.48" rx="98.24" fill="none" stroke="url(#dial-shine)" opacity="0.006" stroke-width="2.35"/>
+<rect x="787.70" y="198.70" width="193.60" height="196.60" rx="97.30" fill="none" stroke="url(#dial-shine)" opacity="0.01" stroke-width="2.35"/>
+<rect x="788.64" y="199.64" width="191.72" height="194.72" rx="96.36" fill="none" stroke="url(#dial-shine)" opacity="0.017" stroke-width="2.35"/>
+<rect x="789.58" y="200.58" width="189.84" height="192.84" rx="95.42" fill="none" stroke="url(#dial-shine)" opacity="0.027" stroke-width="2.35"/>
+<rect x="790.52" y="201.52" width="187.96" height="190.96" rx="94.48" fill="none" stroke="url(#dial-shine)" opacity="0.038" stroke-width="2.35"/>
+<rect x="791.46" y="202.46" width="186.08" height="189.08" rx="93.54" fill="none" stroke="url(#dial-shine)" opacity="0.051" stroke-width="2.35"/>
+<rect x="792.40" y="203.40" width="184.20" height="187.20" rx="92.60" fill="none" stroke="url(#dial-shine)" opacity="0.062" stroke-width="2.35"/>
+<rect x="793.34" y="204.34" width="182.32" height="185.32" rx="91.66" fill="none" stroke="url(#dial-shine)" opacity="0.07" stroke-width="2.35"/>
+<rect x="794.28" y="205.28" width="180.44" height="183.44" rx="90.72" fill="none" stroke="url(#dial-shine)" opacity="0.073" stroke-width="2.35"/>
+<rect x="795.22" y="206.22" width="178.56" height="181.56" rx="89.78" fill="none" stroke="url(#dial-shine)" opacity="0.07" stroke-width="2.35"/>
+<rect x="796.16" y="207.16" width="176.68" height="179.68" rx="88.84" fill="none" stroke="url(#dial-shine)" opacity="0.062" stroke-width="2.35"/>
+<rect x="797.10" y="208.10" width="174.80" height="177.80" rx="87.90" fill="none" stroke="url(#dial-shine)" opacity="0.051" stroke-width="2.35"/>
+<rect x="798.04" y="209.04" width="172.92" height="175.92" rx="86.96" fill="none" stroke="url(#dial-shine)" opacity="0.038" stroke-width="2.35"/>
+<rect x="798.98" y="209.98" width="171.04" height="174.04" rx="86.02" fill="none" stroke="url(#dial-shine)" opacity="0.027" stroke-width="2.35"/>
+<rect x="799.92" y="210.92" width="169.16" height="172.16" rx="85.08" fill="none" stroke="url(#dial-shine)" opacity="0.017" stroke-width="2.35"/>
+<rect x="800.86" y="211.86" width="167.28" height="170.28" rx="84.14" fill="none" stroke="url(#dial-shine)" opacity="0.01" stroke-width="2.35"/>
+<rect x="801.80" y="212.80" width="165.40" height="168.40" rx="83.20" fill="none" stroke="url(#dial-shine)" opacity="0.006" stroke-width="2.35"/>
+<rect x="802.74" y="213.74" width="163.52" height="166.52" rx="82.26" fill="none" stroke="url(#dial-shine)" opacity="0.003" stroke-width="2.35"/>
+<rect x="803.68" y="214.68" width="161.64" height="164.64" rx="81.32" fill="none" stroke="url(#dial-shine)" opacity="0.001" stroke-width="2.35"/>
+<rect x="804.62" y="215.62" width="159.76" height="162.76" rx="80.38" fill="none" stroke="url(#dial-shine)" opacity="0.001" stroke-width="2.35"/>
+<rect width="1254" height="1254" fill="url(#light52)"/>
+<rect width="1254" height="1254" fill="url(#light53)"/>
+</g>
+</g>
+<g transform="rotate(40 910 263)">
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="0.6" opacity="0.0671" x="0.02" y="0.17"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="1.2" opacity="0.0642" x="0.04" y="0.35"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="1.8" opacity="0.0614" x="0.06" y="0.52"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="2.39" opacity="0.0587" x="0.08" y="0.7"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="2.99" opacity="0.056" x="0.11" y="0.87"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="3.59" opacity="0.0534" x="0.13" y="1.05"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="4.19" opacity="0.0509" x="0.15" y="1.22"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="4.79" opacity="0.0484" x="0.17" y="1.39"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="5.39" opacity="0.046" x="0.19" y="1.57"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="5.98" opacity="0.0436" x="0.21" y="1.74"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="6.58" opacity="0.0414" x="0.23" y="1.92"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="7.18" opacity="0.0391" x="0.25" y="2.09"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="7.78" opacity="0.037" x="0.27" y="2.27"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="8.38" opacity="0.0349" x="0.29" y="2.44"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="8.98" opacity="0.0329" x="0.32" y="2.61"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="9.58" opacity="0.0309" x="0.34" y="2.79"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="10.17" opacity="0.029" x="0.36" y="2.96"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="10.77" opacity="0.0272" x="0.38" y="3.14"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="11.37" opacity="0.0254" x="0.4" y="3.31"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="11.97" opacity="0.0237" x="0.42" y="3.49"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="12.57" opacity="0.0221" x="0.44" y="3.66"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="13.17" opacity="0.0205" x="0.46" y="3.83"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="13.77" opacity="0.019" x="0.48" y="4.01"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="14.36" opacity="0.0176" x="0.5" y="4.18"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="14.96" opacity="0.0162" x="0.53" y="4.36"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="15.56" opacity="0.0149" x="0.55" y="4.53"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="16.16" opacity="0.0136" x="0.57" y="4.71"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="16.76" opacity="0.0124" x="0.59" y="4.88"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="17.36" opacity="0.0113" x="0.61" y="5.05"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="17.95" opacity="0.0102" x="0.63" y="5.23"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="18.55" opacity="0.0092" x="0.65" y="5.4"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="19.15" opacity="0.0083" x="0.67" y="5.58"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="19.75" opacity="0.0074" x="0.69" y="5.75"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="20.35" opacity="0.0066" x="0.71" y="5.93"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="20.95" opacity="0.0059" x="0.73" y="6.1"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="21.55" opacity="0.0052" x="0.76" y="6.27"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="22.14" opacity="0.0046" x="0.78" y="6.45"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="22.74" opacity="0.0041" x="0.8" y="6.62"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="23.34" opacity="0.0036" x="0.82" y="6.8"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="23.94" opacity="0.0032" x="0.84" y="6.97"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="24.54" opacity="0.0028" x="0.86" y="7.15"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="25.14" opacity="0.0025" x="0.88" y="7.32"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="25.74" opacity="0.0023" x="0.9" y="7.49"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="26.33" opacity="0.0021" x="0.92" y="7.67"/>
+<use xlink:href="#pointer" fill="none" stroke="#01020a" stroke-width="26.93" opacity="0.002" x="0.94" y="7.84"/>
+<use xlink:href="#pointer" fill="#030514" opacity="0.14" x="0" y="0.63"/>
+<g id="pointer-volume">
+<use xlink:href="#pointer" fill="url(#pointer-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#pointer-clip)">
+<rect width="1254" height="1254" fill="url(#light57)"/>
+<rect width="1254" height="1254" fill="url(#light58)"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="0.42" opacity="0.02" x="-0.02" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="0.84" opacity="0.023" x="-0.04" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="1.26" opacity="0.029" x="-0.05" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="1.68" opacity="0.037" x="-0.07" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="2.1" opacity="0.049" x="-0.09" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="2.52" opacity="0.063" x="-0.11" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="2.94" opacity="0.079" x="-0.12" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="3.36" opacity="0.093" x="-0.14" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="3.78" opacity="0.102" x="-0.16" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="4.2" opacity="0.106" x="-0.18" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="4.62" opacity="0.102" x="-0.2" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="5.04" opacity="0.093" x="-0.21" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="5.46" opacity="0.079" x="-0.23" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="5.88" opacity="0.063" x="-0.25" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="6.3" opacity="0.049" x="-0.27" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="6.72" opacity="0.037" x="-0.29" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="7.14" opacity="0.029" x="-0.3" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="7.56" opacity="0.023" x="-0.32" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="url(#pointer-roll)" stroke-width="7.98" opacity="0.02" x="-0.34" y="0"/>
+<use xlink:href="#pointer" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="896.63" y="205.63" width="26.74" height="114.74" rx="13.37" fill="none" stroke="url(#pointer-shine)" opacity="0.003" stroke-width="0.53"/>
+<rect x="896.84" y="205.84" width="26.32" height="114.32" rx="13.16" fill="none" stroke="url(#pointer-shine)" opacity="0.006" stroke-width="0.53"/>
+<rect x="897.05" y="206.05" width="25.90" height="113.90" rx="12.95" fill="none" stroke="url(#pointer-shine)" opacity="0.01" stroke-width="0.53"/>
+<rect x="897.26" y="206.26" width="25.48" height="113.48" rx="12.74" fill="none" stroke="url(#pointer-shine)" opacity="0.017" stroke-width="0.53"/>
+<rect x="897.47" y="206.47" width="25.06" height="113.06" rx="12.53" fill="none" stroke="url(#pointer-shine)" opacity="0.027" stroke-width="0.53"/>
+<rect x="897.68" y="206.68" width="24.64" height="112.64" rx="12.32" fill="none" stroke="url(#pointer-shine)" opacity="0.038" stroke-width="0.53"/>
+<rect x="897.89" y="206.89" width="24.22" height="112.22" rx="12.11" fill="none" stroke="url(#pointer-shine)" opacity="0.051" stroke-width="0.53"/>
+<rect x="898.10" y="207.10" width="23.80" height="111.80" rx="11.90" fill="none" stroke="url(#pointer-shine)" opacity="0.062" stroke-width="0.53"/>
+<rect x="898.31" y="207.31" width="23.38" height="111.38" rx="11.69" fill="none" stroke="url(#pointer-shine)" opacity="0.07" stroke-width="0.53"/>
+<rect x="898.52" y="207.52" width="22.96" height="110.96" rx="11.48" fill="none" stroke="url(#pointer-shine)" opacity="0.073" stroke-width="0.53"/>
+<rect x="898.73" y="207.73" width="22.54" height="110.54" rx="11.27" fill="none" stroke="url(#pointer-shine)" opacity="0.07" stroke-width="0.53"/>
+<rect x="898.94" y="207.94" width="22.12" height="110.12" rx="11.06" fill="none" stroke="url(#pointer-shine)" opacity="0.062" stroke-width="0.53"/>
+<rect x="899.15" y="208.15" width="21.70" height="109.70" rx="10.85" fill="none" stroke="url(#pointer-shine)" opacity="0.051" stroke-width="0.53"/>
+<rect x="899.36" y="208.36" width="21.28" height="109.28" rx="10.64" fill="none" stroke="url(#pointer-shine)" opacity="0.038" stroke-width="0.53"/>
+<rect x="899.57" y="208.57" width="20.86" height="108.86" rx="10.43" fill="none" stroke="url(#pointer-shine)" opacity="0.027" stroke-width="0.53"/>
+<rect x="899.78" y="208.78" width="20.44" height="108.44" rx="10.22" fill="none" stroke="url(#pointer-shine)" opacity="0.017" stroke-width="0.53"/>
+<rect x="899.99" y="208.99" width="20.02" height="108.02" rx="10.01" fill="none" stroke="url(#pointer-shine)" opacity="0.01" stroke-width="0.53"/>
+<rect x="900.20" y="209.20" width="19.60" height="107.60" rx="9.80" fill="none" stroke="url(#pointer-shine)" opacity="0.006" stroke-width="0.53"/>
+<rect x="900.41" y="209.41" width="19.18" height="107.18" rx="9.59" fill="none" stroke="url(#pointer-shine)" opacity="0.003" stroke-width="0.53"/>
+<rect x="900.62" y="209.62" width="18.76" height="106.76" rx="9.38" fill="none" stroke="url(#pointer-shine)" opacity="0.001" stroke-width="0.53"/>
+<rect x="900.83" y="209.83" width="18.34" height="106.34" rx="9.17" fill="none" stroke="url(#pointer-shine)" opacity="0.001" stroke-width="0.53"/>
+<rect width="1254" height="1254" fill="url(#light61)"/>
+</g>
+</g>
+</g>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="3.19" opacity="0.0671" x="0.11" y="0.93"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="6.38" opacity="0.0642" x="0.22" y="1.86"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="9.58" opacity="0.0614" x="0.34" y="2.79"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="12.77" opacity="0.0587" x="0.45" y="3.72"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="15.96" opacity="0.056" x="0.56" y="4.65"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="19.15" opacity="0.0534" x="0.67" y="5.58"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="22.34" opacity="0.0509" x="0.78" y="6.51"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="25.54" opacity="0.0484" x="0.9" y="7.44"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="28.73" opacity="0.046" x="1.01" y="8.37"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="31.92" opacity="0.0436" x="1.12" y="9.3"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="35.11" opacity="0.0414" x="1.23" y="10.23"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="38.3" opacity="0.0391" x="1.34" y="11.16"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="41.5" opacity="0.037" x="1.46" y="12.08"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="44.69" opacity="0.0349" x="1.57" y="13.01"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="47.88" opacity="0.0329" x="1.68" y="13.94"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="51.07" opacity="0.0309" x="1.79" y="14.87"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="54.26" opacity="0.029" x="1.9" y="15.8"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="57.46" opacity="0.0272" x="2.02" y="16.73"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="60.65" opacity="0.0254" x="2.13" y="17.66"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="63.84" opacity="0.0237" x="2.24" y="18.59"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="67.03" opacity="0.0221" x="2.35" y="19.52"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="70.22" opacity="0.0205" x="2.46" y="20.45"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="73.42" opacity="0.019" x="2.58" y="21.38"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="76.61" opacity="0.0176" x="2.69" y="22.31"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="79.8" opacity="0.0162" x="2.8" y="23.24"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="82.99" opacity="0.0149" x="2.91" y="24.17"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="86.18" opacity="0.0136" x="3.02" y="25.1"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="89.38" opacity="0.0124" x="3.14" y="26.03"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="92.57" opacity="0.0113" x="3.25" y="26.96"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="95.76" opacity="0.0102" x="3.36" y="27.89"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="98.95" opacity="0.0092" x="3.47" y="28.82"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="102.14" opacity="0.0083" x="3.58" y="29.75"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="105.34" opacity="0.0074" x="3.7" y="30.68"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="108.53" opacity="0.0066" x="3.81" y="31.61"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="111.72" opacity="0.0059" x="3.92" y="32.54"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="114.91" opacity="0.0052" x="4.03" y="33.47"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="118.1" opacity="0.0046" x="4.14" y="34.4"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="121.3" opacity="0.0041" x="4.26" y="35.32"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="124.49" opacity="0.0036" x="4.37" y="36.25"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="127.68" opacity="0.0032" x="4.48" y="37.18"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="130.87" opacity="0.0028" x="4.59" y="38.11"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="134.06" opacity="0.0025" x="4.7" y="39.04"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="137.26" opacity="0.0023" x="4.82" y="39.97"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="140.45" opacity="0.0021" x="4.93" y="40.9"/>
+<use xlink:href="#violet" fill="none" stroke="#01020a" stroke-width="143.64" opacity="0.002" x="5.04" y="41.83"/>
+<use xlink:href="#violet" fill="#030514" opacity="0.14" x="0" y="3.36"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="3.19" opacity="0.0671" x="0.11" y="0.93"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="6.38" opacity="0.0642" x="0.22" y="1.86"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="9.58" opacity="0.0614" x="0.34" y="2.79"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="12.77" opacity="0.0587" x="0.45" y="3.72"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="15.96" opacity="0.056" x="0.56" y="4.65"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="19.15" opacity="0.0534" x="0.67" y="5.58"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="22.34" opacity="0.0509" x="0.78" y="6.51"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="25.54" opacity="0.0484" x="0.9" y="7.44"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="28.73" opacity="0.046" x="1.01" y="8.37"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="31.92" opacity="0.0436" x="1.12" y="9.3"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="35.11" opacity="0.0414" x="1.23" y="10.23"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="38.3" opacity="0.0391" x="1.34" y="11.16"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="41.5" opacity="0.037" x="1.46" y="12.08"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="44.69" opacity="0.0349" x="1.57" y="13.01"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="47.88" opacity="0.0329" x="1.68" y="13.94"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="51.07" opacity="0.0309" x="1.79" y="14.87"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="54.26" opacity="0.029" x="1.9" y="15.8"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="57.46" opacity="0.0272" x="2.02" y="16.73"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="60.65" opacity="0.0254" x="2.13" y="17.66"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="63.84" opacity="0.0237" x="2.24" y="18.59"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="67.03" opacity="0.0221" x="2.35" y="19.52"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="70.22" opacity="0.0205" x="2.46" y="20.45"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="73.42" opacity="0.019" x="2.58" y="21.38"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="76.61" opacity="0.0176" x="2.69" y="22.31"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="79.8" opacity="0.0162" x="2.8" y="23.24"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="82.99" opacity="0.0149" x="2.91" y="24.17"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="86.18" opacity="0.0136" x="3.02" y="25.1"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="89.38" opacity="0.0124" x="3.14" y="26.03"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="92.57" opacity="0.0113" x="3.25" y="26.96"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="95.76" opacity="0.0102" x="3.36" y="27.89"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="98.95" opacity="0.0092" x="3.47" y="28.82"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="102.14" opacity="0.0083" x="3.58" y="29.75"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="105.34" opacity="0.0074" x="3.7" y="30.68"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="108.53" opacity="0.0066" x="3.81" y="31.61"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="111.72" opacity="0.0059" x="3.92" y="32.54"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="114.91" opacity="0.0052" x="4.03" y="33.47"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="118.1" opacity="0.0046" x="4.14" y="34.4"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="121.3" opacity="0.0041" x="4.26" y="35.32"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="124.49" opacity="0.0036" x="4.37" y="36.25"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="127.68" opacity="0.0032" x="4.48" y="37.18"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="130.87" opacity="0.0028" x="4.59" y="38.11"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="134.06" opacity="0.0025" x="4.7" y="39.04"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="137.26" opacity="0.0023" x="4.82" y="39.97"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="140.45" opacity="0.0021" x="4.93" y="40.9"/>
+<use xlink:href="#mint" fill="none" stroke="#01020a" stroke-width="143.64" opacity="0.002" x="5.04" y="41.83"/>
+<use xlink:href="#mint" fill="#030514" opacity="0.14" x="0" y="3.36"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="3.19" opacity="0.0671" x="0.11" y="0.93"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="6.38" opacity="0.0642" x="0.22" y="1.86"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="9.58" opacity="0.0614" x="0.34" y="2.79"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="12.77" opacity="0.0587" x="0.45" y="3.72"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="15.96" opacity="0.056" x="0.56" y="4.65"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="19.15" opacity="0.0534" x="0.67" y="5.58"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="22.34" opacity="0.0509" x="0.78" y="6.51"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="25.54" opacity="0.0484" x="0.9" y="7.44"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="28.73" opacity="0.046" x="1.01" y="8.37"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="31.92" opacity="0.0436" x="1.12" y="9.3"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="35.11" opacity="0.0414" x="1.23" y="10.23"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="38.3" opacity="0.0391" x="1.34" y="11.16"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="41.5" opacity="0.037" x="1.46" y="12.08"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="44.69" opacity="0.0349" x="1.57" y="13.01"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="47.88" opacity="0.0329" x="1.68" y="13.94"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="51.07" opacity="0.0309" x="1.79" y="14.87"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="54.26" opacity="0.029" x="1.9" y="15.8"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="57.46" opacity="0.0272" x="2.02" y="16.73"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="60.65" opacity="0.0254" x="2.13" y="17.66"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="63.84" opacity="0.0237" x="2.24" y="18.59"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="67.03" opacity="0.0221" x="2.35" y="19.52"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="70.22" opacity="0.0205" x="2.46" y="20.45"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="73.42" opacity="0.019" x="2.58" y="21.38"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="76.61" opacity="0.0176" x="2.69" y="22.31"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="79.8" opacity="0.0162" x="2.8" y="23.24"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="82.99" opacity="0.0149" x="2.91" y="24.17"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="86.18" opacity="0.0136" x="3.02" y="25.1"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="89.38" opacity="0.0124" x="3.14" y="26.03"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="92.57" opacity="0.0113" x="3.25" y="26.96"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="95.76" opacity="0.0102" x="3.36" y="27.89"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="98.95" opacity="0.0092" x="3.47" y="28.82"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="102.14" opacity="0.0083" x="3.58" y="29.75"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="105.34" opacity="0.0074" x="3.7" y="30.68"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="108.53" opacity="0.0066" x="3.81" y="31.61"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="111.72" opacity="0.0059" x="3.92" y="32.54"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="114.91" opacity="0.0052" x="4.03" y="33.47"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="118.1" opacity="0.0046" x="4.14" y="34.4"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="121.3" opacity="0.0041" x="4.26" y="35.32"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="124.49" opacity="0.0036" x="4.37" y="36.25"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="127.68" opacity="0.0032" x="4.48" y="37.18"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="130.87" opacity="0.0028" x="4.59" y="38.11"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="134.06" opacity="0.0025" x="4.7" y="39.04"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="137.26" opacity="0.0023" x="4.82" y="39.97"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="140.45" opacity="0.0021" x="4.93" y="40.9"/>
+<use xlink:href="#gold" fill="none" stroke="#01020a" stroke-width="143.64" opacity="0.002" x="5.04" y="41.83"/>
+<use xlink:href="#gold" fill="#030514" opacity="0.14" x="0" y="3.36"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="3.19" opacity="0.0671" x="0.11" y="0.93"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="6.38" opacity="0.0642" x="0.22" y="1.86"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="9.58" opacity="0.0614" x="0.34" y="2.79"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="12.77" opacity="0.0587" x="0.45" y="3.72"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="15.96" opacity="0.056" x="0.56" y="4.65"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="19.15" opacity="0.0534" x="0.67" y="5.58"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="22.34" opacity="0.0509" x="0.78" y="6.51"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="25.54" opacity="0.0484" x="0.9" y="7.44"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="28.73" opacity="0.046" x="1.01" y="8.37"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="31.92" opacity="0.0436" x="1.12" y="9.3"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="35.11" opacity="0.0414" x="1.23" y="10.23"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="38.3" opacity="0.0391" x="1.34" y="11.16"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="41.5" opacity="0.037" x="1.46" y="12.08"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="44.69" opacity="0.0349" x="1.57" y="13.01"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="47.88" opacity="0.0329" x="1.68" y="13.94"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="51.07" opacity="0.0309" x="1.79" y="14.87"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="54.26" opacity="0.029" x="1.9" y="15.8"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="57.46" opacity="0.0272" x="2.02" y="16.73"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="60.65" opacity="0.0254" x="2.13" y="17.66"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="63.84" opacity="0.0237" x="2.24" y="18.59"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="67.03" opacity="0.0221" x="2.35" y="19.52"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="70.22" opacity="0.0205" x="2.46" y="20.45"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="73.42" opacity="0.019" x="2.58" y="21.38"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="76.61" opacity="0.0176" x="2.69" y="22.31"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="79.8" opacity="0.0162" x="2.8" y="23.24"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="82.99" opacity="0.0149" x="2.91" y="24.17"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="86.18" opacity="0.0136" x="3.02" y="25.1"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="89.38" opacity="0.0124" x="3.14" y="26.03"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="92.57" opacity="0.0113" x="3.25" y="26.96"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="95.76" opacity="0.0102" x="3.36" y="27.89"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="98.95" opacity="0.0092" x="3.47" y="28.82"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="102.14" opacity="0.0083" x="3.58" y="29.75"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="105.34" opacity="0.0074" x="3.7" y="30.68"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="108.53" opacity="0.0066" x="3.81" y="31.61"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="111.72" opacity="0.0059" x="3.92" y="32.54"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="114.91" opacity="0.0052" x="4.03" y="33.47"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="118.1" opacity="0.0046" x="4.14" y="34.4"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="121.3" opacity="0.0041" x="4.26" y="35.32"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="124.49" opacity="0.0036" x="4.37" y="36.25"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="127.68" opacity="0.0032" x="4.48" y="37.18"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="130.87" opacity="0.0028" x="4.59" y="38.11"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="134.06" opacity="0.0025" x="4.7" y="39.04"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="137.26" opacity="0.0023" x="4.82" y="39.97"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="140.45" opacity="0.0021" x="4.93" y="40.9"/>
+<use xlink:href="#coral" fill="none" stroke="#01020a" stroke-width="143.64" opacity="0.002" x="5.04" y="41.83"/>
+<use xlink:href="#coral" fill="#030514" opacity="0.14" x="0" y="3.36"/>
+<g id="coral-volume">
+<use xlink:href="#coral" fill="url(#coral-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#coral-clip)">
+<rect width="1254" height="1254" fill="url(#light65)"/>
+<rect width="1254" height="1254" fill="url(#light66)"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="2.24" opacity="0.02" x="-0.1" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="4.48" opacity="0.023" x="-0.19" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="6.72" opacity="0.029" x="-0.29" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="8.96" opacity="0.037" x="-0.38" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="11.2" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="13.44" opacity="0.063" x="-0.57" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="15.68" opacity="0.079" x="-0.67" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="17.92" opacity="0.093" x="-0.76" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="20.16" opacity="0.102" x="-0.86" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="22.4" opacity="0.106" x="-0.95" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="24.64" opacity="0.102" x="-1.05" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="26.88" opacity="0.093" x="-1.14" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="29.12" opacity="0.079" x="-1.24" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="31.36" opacity="0.063" x="-1.33" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="33.6" opacity="0.049" x="-1.43" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="35.84" opacity="0.037" x="-1.52" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="38.08" opacity="0.029" x="-1.62" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="40.32" opacity="0.023" x="-1.71" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="url(#coral-roll)" stroke-width="42.56" opacity="0.02" x="-1.81" y="0"/>
+<use xlink:href="#coral" fill="url(#coral-foot)" opacity="1" x="0" y="0"/>
+<use xlink:href="#coral" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="255.36" y="431.36" width="353.28" height="275.28" rx="73.64" fill="none" stroke="url(#coral-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="256.48" y="432.48" width="351.04" height="273.04" rx="72.52" fill="none" stroke="url(#coral-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="257.60" y="433.60" width="348.80" height="270.80" rx="71.40" fill="none" stroke="url(#coral-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="258.72" y="434.72" width="346.56" height="268.56" rx="70.28" fill="none" stroke="url(#coral-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="259.84" y="435.84" width="344.32" height="266.32" rx="69.16" fill="none" stroke="url(#coral-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="260.96" y="436.96" width="342.08" height="264.08" rx="68.04" fill="none" stroke="url(#coral-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="262.08" y="438.08" width="339.84" height="261.84" rx="66.92" fill="none" stroke="url(#coral-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="263.20" y="439.20" width="337.60" height="259.60" rx="65.80" fill="none" stroke="url(#coral-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="264.32" y="440.32" width="335.36" height="257.36" rx="64.68" fill="none" stroke="url(#coral-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="265.44" y="441.44" width="333.12" height="255.12" rx="63.56" fill="none" stroke="url(#coral-shine)" opacity="0.073" stroke-width="2.80"/>
+<rect x="266.56" y="442.56" width="330.88" height="252.88" rx="62.44" fill="none" stroke="url(#coral-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="267.68" y="443.68" width="328.64" height="250.64" rx="61.32" fill="none" stroke="url(#coral-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="268.80" y="444.80" width="326.40" height="248.40" rx="60.20" fill="none" stroke="url(#coral-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="269.92" y="445.92" width="324.16" height="246.16" rx="59.08" fill="none" stroke="url(#coral-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="271.04" y="447.04" width="321.92" height="243.92" rx="57.96" fill="none" stroke="url(#coral-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="272.16" y="448.16" width="319.68" height="241.68" rx="56.84" fill="none" stroke="url(#coral-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="273.28" y="449.28" width="317.44" height="239.44" rx="55.72" fill="none" stroke="url(#coral-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="274.40" y="450.40" width="315.20" height="237.20" rx="54.60" fill="none" stroke="url(#coral-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="275.52" y="451.52" width="312.96" height="234.96" rx="53.48" fill="none" stroke="url(#coral-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="276.64" y="452.64" width="310.72" height="232.72" rx="52.36" fill="none" stroke="url(#coral-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect x="277.76" y="453.76" width="308.48" height="230.48" rx="51.24" fill="none" stroke="url(#coral-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect width="1254" height="1254" fill="url(#light70)"/>
+<rect width="1254" height="1254" fill="url(#light71)"/>
+<rect width="1254" height="1254" fill="url(#light72)"/>
+<rect width="1254" height="1254" fill="url(#light73)"/>
+</g>
+</g>
+<g id="gold-volume">
+<use xlink:href="#gold" fill="url(#gold-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#gold-clip)">
+<rect width="1254" height="1254" fill="url(#light77)"/>
+<rect width="1254" height="1254" fill="url(#light78)"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="2.24" opacity="0.02" x="-0.1" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="4.48" opacity="0.023" x="-0.19" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="6.72" opacity="0.029" x="-0.29" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="8.96" opacity="0.037" x="-0.38" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="11.2" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="13.44" opacity="0.063" x="-0.57" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="15.68" opacity="0.079" x="-0.67" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="17.92" opacity="0.093" x="-0.76" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="20.16" opacity="0.102" x="-0.86" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="22.4" opacity="0.106" x="-0.95" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="24.64" opacity="0.102" x="-1.05" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="26.88" opacity="0.093" x="-1.14" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="29.12" opacity="0.079" x="-1.24" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="31.36" opacity="0.063" x="-1.33" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="33.6" opacity="0.049" x="-1.43" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="35.84" opacity="0.037" x="-1.52" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="38.08" opacity="0.029" x="-1.62" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="40.32" opacity="0.023" x="-1.71" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="url(#gold-roll)" stroke-width="42.56" opacity="0.02" x="-1.81" y="0"/>
+<use xlink:href="#gold" fill="url(#gold-foot)" opacity="1" x="0" y="0"/>
+<use xlink:href="#gold" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="642.36" y="431.36" width="351.28" height="275.28" rx="73.64" fill="none" stroke="url(#gold-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="643.48" y="432.48" width="349.04" height="273.04" rx="72.52" fill="none" stroke="url(#gold-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="644.60" y="433.60" width="346.80" height="270.80" rx="71.40" fill="none" stroke="url(#gold-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="645.72" y="434.72" width="344.56" height="268.56" rx="70.28" fill="none" stroke="url(#gold-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="646.84" y="435.84" width="342.32" height="266.32" rx="69.16" fill="none" stroke="url(#gold-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="647.96" y="436.96" width="340.08" height="264.08" rx="68.04" fill="none" stroke="url(#gold-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="649.08" y="438.08" width="337.84" height="261.84" rx="66.92" fill="none" stroke="url(#gold-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="650.20" y="439.20" width="335.60" height="259.60" rx="65.80" fill="none" stroke="url(#gold-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="651.32" y="440.32" width="333.36" height="257.36" rx="64.68" fill="none" stroke="url(#gold-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="652.44" y="441.44" width="331.12" height="255.12" rx="63.56" fill="none" stroke="url(#gold-shine)" opacity="0.073" stroke-width="2.80"/>
+<rect x="653.56" y="442.56" width="328.88" height="252.88" rx="62.44" fill="none" stroke="url(#gold-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="654.68" y="443.68" width="326.64" height="250.64" rx="61.32" fill="none" stroke="url(#gold-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="655.80" y="444.80" width="324.40" height="248.40" rx="60.20" fill="none" stroke="url(#gold-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="656.92" y="445.92" width="322.16" height="246.16" rx="59.08" fill="none" stroke="url(#gold-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="658.04" y="447.04" width="319.92" height="243.92" rx="57.96" fill="none" stroke="url(#gold-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="659.16" y="448.16" width="317.68" height="241.68" rx="56.84" fill="none" stroke="url(#gold-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="660.28" y="449.28" width="315.44" height="239.44" rx="55.72" fill="none" stroke="url(#gold-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="661.40" y="450.40" width="313.20" height="237.20" rx="54.60" fill="none" stroke="url(#gold-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="662.52" y="451.52" width="310.96" height="234.96" rx="53.48" fill="none" stroke="url(#gold-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="663.64" y="452.64" width="308.72" height="232.72" rx="52.36" fill="none" stroke="url(#gold-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect x="664.76" y="453.76" width="306.48" height="230.48" rx="51.24" fill="none" stroke="url(#gold-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect width="1254" height="1254" fill="url(#light82)"/>
+<rect width="1254" height="1254" fill="url(#light83)"/>
+<rect width="1254" height="1254" fill="url(#light84)"/>
+<rect width="1254" height="1254" fill="url(#light85)"/>
+</g>
+</g>
+<g id="mint-volume">
+<use xlink:href="#mint" fill="url(#mint-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#mint-clip)">
+<rect width="1254" height="1254" fill="url(#light89)"/>
+<rect width="1254" height="1254" fill="url(#light90)"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="2.24" opacity="0.02" x="-0.1" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="4.48" opacity="0.023" x="-0.19" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="6.72" opacity="0.029" x="-0.29" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="8.96" opacity="0.037" x="-0.38" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="11.2" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="13.44" opacity="0.063" x="-0.57" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="15.68" opacity="0.079" x="-0.67" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="17.92" opacity="0.093" x="-0.76" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="20.16" opacity="0.102" x="-0.86" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="22.4" opacity="0.106" x="-0.95" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="24.64" opacity="0.102" x="-1.05" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="26.88" opacity="0.093" x="-1.14" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="29.12" opacity="0.079" x="-1.24" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="31.36" opacity="0.063" x="-1.33" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="33.6" opacity="0.049" x="-1.43" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="35.84" opacity="0.037" x="-1.52" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="38.08" opacity="0.029" x="-1.62" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="40.32" opacity="0.023" x="-1.71" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="url(#mint-roll)" stroke-width="42.56" opacity="0.02" x="-1.81" y="0"/>
+<use xlink:href="#mint" fill="url(#mint-foot)" opacity="1" x="0" y="0"/>
+<use xlink:href="#mint" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="255.36" y="732.36" width="354.28" height="280.28" rx="67.64" fill="none" stroke="url(#mint-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="256.48" y="733.48" width="352.04" height="278.04" rx="66.52" fill="none" stroke="url(#mint-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="257.60" y="734.60" width="349.80" height="275.80" rx="65.40" fill="none" stroke="url(#mint-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="258.72" y="735.72" width="347.56" height="273.56" rx="64.28" fill="none" stroke="url(#mint-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="259.84" y="736.84" width="345.32" height="271.32" rx="63.16" fill="none" stroke="url(#mint-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="260.96" y="737.96" width="343.08" height="269.08" rx="62.04" fill="none" stroke="url(#mint-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="262.08" y="739.08" width="340.84" height="266.84" rx="60.92" fill="none" stroke="url(#mint-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="263.20" y="740.20" width="338.60" height="264.60" rx="59.80" fill="none" stroke="url(#mint-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="264.32" y="741.32" width="336.36" height="262.36" rx="58.68" fill="none" stroke="url(#mint-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="265.44" y="742.44" width="334.12" height="260.12" rx="57.56" fill="none" stroke="url(#mint-shine)" opacity="0.073" stroke-width="2.80"/>
+<rect x="266.56" y="743.56" width="331.88" height="257.88" rx="56.44" fill="none" stroke="url(#mint-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="267.68" y="744.68" width="329.64" height="255.64" rx="55.32" fill="none" stroke="url(#mint-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="268.80" y="745.80" width="327.40" height="253.40" rx="54.20" fill="none" stroke="url(#mint-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="269.92" y="746.92" width="325.16" height="251.16" rx="53.08" fill="none" stroke="url(#mint-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="271.04" y="748.04" width="322.92" height="248.92" rx="51.96" fill="none" stroke="url(#mint-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="272.16" y="749.16" width="320.68" height="246.68" rx="50.84" fill="none" stroke="url(#mint-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="273.28" y="750.28" width="318.44" height="244.44" rx="49.72" fill="none" stroke="url(#mint-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="274.40" y="751.40" width="316.20" height="242.20" rx="48.60" fill="none" stroke="url(#mint-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="275.52" y="752.52" width="313.96" height="239.96" rx="47.48" fill="none" stroke="url(#mint-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="276.64" y="753.64" width="311.72" height="237.72" rx="46.36" fill="none" stroke="url(#mint-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect x="277.76" y="754.76" width="309.48" height="235.48" rx="45.24" fill="none" stroke="url(#mint-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect width="1254" height="1254" fill="url(#light94)"/>
+<rect width="1254" height="1254" fill="url(#light95)"/>
+<rect width="1254" height="1254" fill="url(#light96)"/>
+<rect width="1254" height="1254" fill="url(#light97)"/>
+</g>
+</g>
+<g id="violet-volume">
+<use xlink:href="#violet" fill="url(#violet-tone)" opacity="1" x="0" y="0"/>
+<g clip-path="url(#violet-clip)">
+<rect width="1254" height="1254" fill="url(#light101)"/>
+<rect width="1254" height="1254" fill="url(#light102)"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="2.24" opacity="0.02" x="-0.1" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="4.48" opacity="0.023" x="-0.19" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="6.72" opacity="0.029" x="-0.29" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="8.96" opacity="0.037" x="-0.38" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="11.2" opacity="0.049" x="-0.48" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="13.44" opacity="0.063" x="-0.57" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="15.68" opacity="0.079" x="-0.67" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="17.92" opacity="0.093" x="-0.76" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="20.16" opacity="0.102" x="-0.86" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="22.4" opacity="0.106" x="-0.95" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="24.64" opacity="0.102" x="-1.05" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="26.88" opacity="0.093" x="-1.14" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="29.12" opacity="0.079" x="-1.24" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="31.36" opacity="0.063" x="-1.33" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="33.6" opacity="0.049" x="-1.43" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="35.84" opacity="0.037" x="-1.52" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="38.08" opacity="0.029" x="-1.62" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="40.32" opacity="0.023" x="-1.71" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="url(#violet-roll)" stroke-width="42.56" opacity="0.02" x="-1.81" y="0"/>
+<use xlink:href="#violet" fill="url(#violet-foot)" opacity="1" x="0" y="0"/>
+<use xlink:href="#violet" fill="none" stroke="#11001a" stroke-width="2" opacity="0.16" x="0" y="0"/>
+<rect x="642.36" y="732.36" width="351.28" height="280.28" rx="67.64" fill="none" stroke="url(#violet-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="643.48" y="733.48" width="349.04" height="278.04" rx="66.52" fill="none" stroke="url(#violet-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="644.60" y="734.60" width="346.80" height="275.80" rx="65.40" fill="none" stroke="url(#violet-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="645.72" y="735.72" width="344.56" height="273.56" rx="64.28" fill="none" stroke="url(#violet-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="646.84" y="736.84" width="342.32" height="271.32" rx="63.16" fill="none" stroke="url(#violet-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="647.96" y="737.96" width="340.08" height="269.08" rx="62.04" fill="none" stroke="url(#violet-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="649.08" y="739.08" width="337.84" height="266.84" rx="60.92" fill="none" stroke="url(#violet-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="650.20" y="740.20" width="335.60" height="264.60" rx="59.80" fill="none" stroke="url(#violet-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="651.32" y="741.32" width="333.36" height="262.36" rx="58.68" fill="none" stroke="url(#violet-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="652.44" y="742.44" width="331.12" height="260.12" rx="57.56" fill="none" stroke="url(#violet-shine)" opacity="0.073" stroke-width="2.80"/>
+<rect x="653.56" y="743.56" width="328.88" height="257.88" rx="56.44" fill="none" stroke="url(#violet-shine)" opacity="0.07" stroke-width="2.80"/>
+<rect x="654.68" y="744.68" width="326.64" height="255.64" rx="55.32" fill="none" stroke="url(#violet-shine)" opacity="0.062" stroke-width="2.80"/>
+<rect x="655.80" y="745.80" width="324.40" height="253.40" rx="54.20" fill="none" stroke="url(#violet-shine)" opacity="0.051" stroke-width="2.80"/>
+<rect x="656.92" y="746.92" width="322.16" height="251.16" rx="53.08" fill="none" stroke="url(#violet-shine)" opacity="0.038" stroke-width="2.80"/>
+<rect x="658.04" y="748.04" width="319.92" height="248.92" rx="51.96" fill="none" stroke="url(#violet-shine)" opacity="0.027" stroke-width="2.80"/>
+<rect x="659.16" y="749.16" width="317.68" height="246.68" rx="50.84" fill="none" stroke="url(#violet-shine)" opacity="0.017" stroke-width="2.80"/>
+<rect x="660.28" y="750.28" width="315.44" height="244.44" rx="49.72" fill="none" stroke="url(#violet-shine)" opacity="0.01" stroke-width="2.80"/>
+<rect x="661.40" y="751.40" width="313.20" height="242.20" rx="48.60" fill="none" stroke="url(#violet-shine)" opacity="0.006" stroke-width="2.80"/>
+<rect x="662.52" y="752.52" width="310.96" height="239.96" rx="47.48" fill="none" stroke="url(#violet-shine)" opacity="0.003" stroke-width="2.80"/>
+<rect x="663.64" y="753.64" width="308.72" height="237.72" rx="46.36" fill="none" stroke="url(#violet-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect x="664.76" y="754.76" width="306.48" height="235.48" rx="45.24" fill="none" stroke="url(#violet-shine)" opacity="0.001" stroke-width="2.80"/>
+<rect width="1254" height="1254" fill="url(#light106)"/>
+<rect width="1254" height="1254" fill="url(#light107)"/>
+<rect width="1254" height="1254" fill="url(#light108)"/>
+<rect width="1254" height="1254" fill="url(#light109)"/>
+</g>
+</g>
+</g>
+</svg>
