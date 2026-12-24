@@ -1,0 +1,9 @@
+{
+  "app_concept": "Kubernetes cluster health in a treemap",
+  "primary_metaphor": "A luminous cyan pod cube floating above a blue treemap",
+  "supporting_motifs": ["Eight rounded tiles", "Recessed navy channels", "White ice-blue ridge"],
+  "composition_family": "inset-object-with-overlap",
+  "tone": ["luminous", "sculpted"],
+  "palette_hints": ["#90f6fb", "#00d1fb", "#008ada", "#368abd", "#004fa3", "#001c48"],
+  "small_size_risk": "medium"
+}
