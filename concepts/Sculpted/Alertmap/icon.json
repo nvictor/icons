@@ -1,0 +1,9 @@
+{
+  "app_concept": "Monitor Alertmanager alerts and PagerDuty incidents grouped in a treemap.",
+  "primary_metaphor": "A sculpted coral alarm bell above a green treemap",
+  "supporting_motifs": ["Rounded raised tiles", "Recessed forest green seams"],
+  "composition_family": "inset-object-with-overlap",
+  "tone": ["tactile", "luminous"],
+  "palette_hints": ["#fac8b9", "#fb5049", "#850700", "#90d45e", "#108a53", "#08403c"],
+  "small_size_risk": "medium"
+}
