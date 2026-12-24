@@ -1,0 +1,9 @@
+{
+  "app_concept": "Tracemap visualizes spans in a distributed trace.",
+  "primary_metaphor": "A raised lavender trace with three pearl-like span nodes crosses a purple treemap.",
+  "composition_family": "edge-pressure-object",
+  "supporting_motifs": ["Eleven beveled tiles", "Recessed violet channels"],
+  "tone": ["sculpted", "luminous"],
+  "palette_hints": ["deep indigo", "orchid purple", "lavender", "pearl pink"],
+  "small_size_risk": "medium"
+}

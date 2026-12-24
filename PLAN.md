@@ -25,8 +25,8 @@ The direction column guides reference selection. The approved standalone image g
 
 | App | Status | Direction or review focus |
 |---|---|---|
-| Logmap | Awaiting review | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
-| Tracemap | Queued | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
+| Logmap | Reviewed | Three raised lime log lines of decreasing length on a deep green treemap. Compare with Alertmap. |
+| Tracemap | Awaiting review | Lavender trace crossing purple tiles with bright span nodes. Preserve the curve at small sizes. |
 | Queries | Queued | Mint signal on a recessed display. Distinguish its silhouette from Tracemap. |
 | Grooves | Queued | Tactile four-pad drum machine with colored pads and a compact control strip. |
 | Hues | Queued | Confirm the musical symbol and spectrum treatment from the approved reference. |
@@ -71,3 +71,6 @@ Do not change the skill, approved apps/ artwork, other concepts, shipping reposi
 Append one short entry per decision with app, revision or reference checksum, outcome and remaining actions.
 
 - Logmap · SVG SHA-256 `993befca33f9` · Awaiting review. Verified [review ZIP](build/Sculpted/Logmap/Logmap-review.zip). Compare tile relief, log highlights and small-size separation with the reference and Alertmap. Victor to accept or request revisions.
+
+- Logmap · SVG SHA-256 `993befca33f9` · Reviewed. Victor confirmed independent review passed. No revisions pending.
+- Tracemap · SVG SHA-256 `4258529f2d3c` · Awaiting review. Verified [review ZIP](build/Sculpted/Tracemap/Tracemap-review.zip). Check curve continuity, node shadows and four-map optical sizing. Victor to accept or request revisions.
