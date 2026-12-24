@@ -30,10 +30,10 @@ These seven concepts are Reviewed. Their status records design review only.
 | 1 · Music | Bars | Reviewed | Four ascending colored bars. Check separation from generic charts and Hues. |
 | 2 · Instruments | Dashi | Reviewed | Segmented blue gauge and dimensional needle in a navy housing. |
 | 2 · Instruments | Toraku | Reviewed | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
-| 2 · Instruments | Framed | Reviewed | Approved B with restrained contact shadow and lighter cast shadow. |
-| 3 · Objects | GrandReveal | Queued | Physical projection screen, play mark and stand. Check thin supports. |
-| 3 · Objects | Maruko | Queued | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
-| 3 · Objects | Trees | Queued | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
+| 2 · Instruments | Framed | Awaiting review | Separate shadow refinement pending per Victor. Keep B unchanged. |
+| 3 · Objects | GrandReveal | Awaiting review | Physical projection screen, play mark and stand. Check thin supports. |
+| 3 · Objects | Maruko | Awaiting review | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
+| 3 · Objects | Trees | Awaiting review | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
 | 4 · Characters | Hai | Queued | Expressive blue face integrated into the tile. Preserve the approved expression. |
 | 4 · Characters | Jiraiya | Queued | Sage portrait. Check expression, flowing white hair and garment crop alongside Kakashi. |
 
@@ -104,7 +104,13 @@ Append one short entry per decision with app, revision or reference checksum, ou
 
 - Framed · SVG SHA-256 `5b0dc6b2ed4d` · Reviewed. Victor approved [alternative B](build/Sculpted/Framed/shadow-review/Framed-shadows.zip) as the sculpted master. No revisions pending.
 
+- Framed · SVG SHA-256 `5b0dc6b2ed4d` · Victor clarified that the separate shadow refinement remains pending. Leave B untouched during Objects.
+
 At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Preserve native framing and revisit Toraku’s smaller footprint and Framed’s greater weight during final optical sizing.
+
+- GrandReveal · SVG SHA-256 `06bb90680771` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check rail contact and 16/32 px tripod separation. Victor to decide after independent review.
+- Maruko · SVG SHA-256 `f7019102efad` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check fold, page edges and bookmark shadow. Victor to decide after independent review.
+- Trees · SVG SHA-256 `32a3cc49b241` · Awaiting review. Verified [Objects ZIP](build/Sculpted/Objects/Objects-review.zip). Check registered Commit Stack, lower contact and amber gap. Victor to decide after independent review.
 
 ## Observability family
 

@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1254" height="1254" viewBox="0 0 1254 1254">
+  <title>GrandReveal</title>
+  <defs>
+    <path id="tile" d="M403 107 H847 C941 107 1004 132 1063 190 S1146 312 1146 402 V850 C1146 941 1120 1008 1061 1067 S939 1146 847 1146 H402 C309 1146 247 1125 188 1066 S104 942 104 850 V402 C104 312 129 248 188 189 S309 107 403 107Z"/>
+    <clipPath id="tileClip"><path d="M403 107 H847 C941 107 1004 132 1063 190 S1146 312 1146 402 V850 C1146 941 1120 1008 1061 1067 S939 1146 847 1146 H402 C309 1146 247 1125 188 1066 S104 942 104 850 V402 C104 312 129 248 188 189 S309 107 403 107Z"/></clipPath>
+    <linearGradient id="field" gradientUnits="userSpaceOnUse" x1="240" y1="107" x2="485" y2="1146">
+      <stop offset="0" stop-color="#295f9e"/>
+      <stop offset=".15" stop-color="#114075"/>
+      <stop offset=".38" stop-color="#0c3260"/>
+      <stop offset=".7" stop-color="#092b56"/>
+      <stop offset="1" stop-color="#06244e"/>
+    </linearGradient>
+    <radialGradient id="shade" gradientUnits="userSpaceOnUse" cx="1060" cy="490" r="860">
+      <stop offset="0" stop-color="#031937" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#031937" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="625" y1="107" x2="625" y2="1146">
+      <stop offset="0" stop-color="#103a72"/>
+      <stop offset=".15" stop-color="#0f3666"/>
+      <stop offset=".6" stop-color="#061f43"/>
+      <stop offset="1" stop-color="#01152f"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="625" y1="107" x2="625" y2="1146">
+      <stop offset="0" stop-color="#4b94db"/>
+      <stop offset=".12" stop-color="#305e97"/>
+      <stop offset=".35" stop-color="#194578"/>
+      <stop offset=".76" stop-color="#12396c"/>
+      <stop offset="1" stop-color="#19457c"/>
+    </linearGradient>
+    <radialGradient id="softbox" gradientUnits="userSpaceOnUse" cx="215" cy="172" r="430">
+      <stop offset="0" stop-color="#99dcff" stop-opacity=".95"/>
+      <stop offset=".38" stop-color="#76c6ff" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#76c6ff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="fabric" d="M264 330H986V777H264Z"/>
+    <clipPath id="fabricClip"><path d="M264 330H986V777H264Z"/></clipPath>
+    <path id="upper" d="M268 257H982C1041 257 1044 344 989 344H261C207 344 211 257 268 257Z"/>
+    <clipPath id="upperClip"><path d="M268 257H982C1041 257 1044 344 989 344H261C207 344 211 257 268 257Z"/></clipPath>
+    <path id="lower" d="M267 755H984C1042 755 1042 840 984 840H267C209 840 209 755 267 755Z"/>
+    <clipPath id="lowerClip"><path d="M267 755H984C1042 755 1042 840 984 840H267C209 840 209 755 267 755Z"/></clipPath>
+    <path id="play" d="M535.5 460C535 435 560 420 583 433L743 531C762 543 762 567 742 579L583 678C562 690 536 677 536 653Z"/>
+    <path id="feet" d="M588 823H664V848L803 989C826 1014 793 1046 768 1024L653 899V1014A26.5 26.5 0 0 1 600 1014V899L478 1024C454 1047 418 1014 442 988L588 848Z"/>
+    <clipPath id="feetClip"><path d="M588 823H664V848L803 989C826 1014 793 1046 768 1024L653 899V1014A26.5 26.5 0 0 1 600 1014V899L478 1024C454 1047 418 1014 442 988L588 848Z"/></clipPath>
+    <linearGradient id="stand" gradientUnits="userSpaceOnUse" x1="600" y1="0" x2="653" y2="0">
+      <stop offset="0" stop-color="#939bb3"/>
+      <stop offset=".26" stop-color="#dadced"/>
+      <stop offset=".53" stop-color="#c8cee4"/>
+      <stop offset="1" stop-color="#909bb7"/>
+    </linearGradient>
+    <path id="west" d="M600 825V908L452 1060L400 1000Z"/>
+    <linearGradient id="westLight" gradientUnits="userSpaceOnUse" x1="441" y1="989" x2="478" y2="1025">
+      <stop offset="0" stop-color="#d3d9ed"/>
+      <stop offset=".21" stop-color="#ffffff"/>
+      <stop offset=".5" stop-color="#d5daeb"/>
+      <stop offset="1" stop-color="#808ca8"/>
+    </linearGradient>
+    <path id="east" d="M653 825V908L790 1060L851 1000Z"/>
+    <linearGradient id="eastLight" gradientUnits="userSpaceOnUse" x1="803" y1="989" x2="767" y2="1024">
+      <stop offset="0" stop-color="#c0c8e0"/>
+      <stop offset=".32" stop-color="#dce0f1"/>
+      <stop offset="1" stop-color="#858fa9"/>
+    </linearGradient>
+    <linearGradient id="joint" gradientUnits="userSpaceOnUse" x1="0" y1="833" x2="0" y2="919">
+      <stop offset="0" stop-color="#212d44" stop-opacity=".49"/>
+      <stop offset=".47" stop-color="#34405b" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#34405b" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tips" gradientUnits="userSpaceOnUse" x1="0" y1="998" x2="0" y2="1040">
+      <stop offset="0" stop-color="#34405b" stop-opacity="0"/>
+      <stop offset="1" stop-color="#253755" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="264" y1="600" x2="986" y2="390">
+      <stop offset="0" stop-color="#1aa8ff"/>
+      <stop offset=".52" stop-color="#0b82fc"/>
+      <stop offset="1" stop-color="#0665f6"/>
+    </linearGradient>
+    <radialGradient id="bounce" gradientUnits="userSpaceOnUse" cx="990" cy="800" r="550">
+      <stop offset="0" stop-color="#60a4ff" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#60a4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sides" gradientUnits="userSpaceOnUse" x1="264" y1="0" x2="986" y2="0">
+      <stop offset="0" stop-color="#8ffaff" stop-opacity=".75"/>
+      <stop offset=".004" stop-color="#76eaff" stop-opacity=".35"/>
+      <stop offset=".06" stop-color="#76eaff" stop-opacity="0"/>
+      <stop offset=".94" stop-color="#94caff" stop-opacity="0"/>
+      <stop offset=".996" stop-color="#94caff" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#94caff" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="upperRoll" gradientUnits="userSpaceOnUse" x1="0" y1="257" x2="0" y2="343">
+      <stop offset="0" stop-color="#d4daee"/>
+      <stop offset=".08" stop-color="#e7e9f6"/>
+      <stop offset=".27" stop-color="#fafaff"/>
+      <stop offset=".4" stop-color="#edeffd"/>
+      <stop offset=".62" stop-color="#c4cce5"/>
+      <stop offset=".87" stop-color="#9daac9"/>
+      <stop offset=".96" stop-color="#aab6d1"/>
+      <stop offset="1" stop-color="#93a1be"/>
+    </linearGradient>
+    <radialGradient id="upperGlow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(256 280) rotate(0) scale(802 105)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset=".63" stop-color="#ffffff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="upperCap" gradientUnits="userSpaceOnUse" x1="222" y1="0" x2="1028" y2="0">
+      <stop offset="0" stop-color="#485878" stop-opacity=".42"/>
+      <stop offset=".024" stop-color="#485878" stop-opacity="0"/>
+      <stop offset=".966" stop-color="#485878" stop-opacity="0"/>
+      <stop offset="1" stop-color="#485878" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="lowerRoll" gradientUnits="userSpaceOnUse" x1="0" y1="755" x2="0" y2="841">
+      <stop offset="0" stop-color="#d4daee"/>
+      <stop offset=".08" stop-color="#e7e9f6"/>
+      <stop offset=".27" stop-color="#fafaff"/>
+      <stop offset=".4" stop-color="#edeffd"/>
+      <stop offset=".62" stop-color="#c4cce5"/>
+      <stop offset=".87" stop-color="#9daac9"/>
+      <stop offset=".96" stop-color="#aab6d1"/>
+      <stop offset="1" stop-color="#93a1be"/>
+    </linearGradient>
+    <radialGradient id="lowerGlow" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(256 778) rotate(0) scale(802 105)">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".98"/>
+      <stop offset=".63" stop-color="#ffffff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lowerCap" gradientUnits="userSpaceOnUse" x1="222" y1="0" x2="1028" y2="0">
+      <stop offset="0" stop-color="#485878" stop-opacity=".42"/>
+      <stop offset=".024" stop-color="#485878" stop-opacity="0"/>
+      <stop offset=".966" stop-color="#485878" stop-opacity="0"/>
+      <stop offset="1" stop-color="#485878" stop-opacity=".42"/>
+    </linearGradient>
+  </defs>
+  <g id="housing" clip-path="url(#tileClip)">
+  <use xlink:href="#tile" fill="url(#field)"/>
+  <use xlink:href="#tile" fill="url(#shade)"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="109.6" stroke-linejoin="round" opacity="0.0014"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="105.0" stroke-linejoin="round" opacity="0.0056"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="100.4" stroke-linejoin="round" opacity="0.0126"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="95.8" stroke-linejoin="round" opacity="0.0224"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="91.2" stroke-linejoin="round" opacity="0.0350"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="86.6" stroke-linejoin="round" opacity="0.0504"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="82.0" stroke-linejoin="round" opacity="0.0686"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="77.4" stroke-linejoin="round" opacity="0.0896"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="72.8" stroke-linejoin="round" opacity="0.1135"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="68.2" stroke-linejoin="round" opacity="0.1401"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="63.6" stroke-linejoin="round" opacity="0.1695"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="59.0" stroke-linejoin="round" opacity="0.2017"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="54.4" stroke-linejoin="round" opacity="0.2367"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="49.8" stroke-linejoin="round" opacity="0.2745"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="45.2" stroke-linejoin="round" opacity="0.3152"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#shine)" stroke-width="40.6" stroke-linejoin="round" opacity="0.3586"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="109.6" stroke-linejoin="round" opacity="0.0012"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="105.0" stroke-linejoin="round" opacity="0.0048"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="100.4" stroke-linejoin="round" opacity="0.0107"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="95.8" stroke-linejoin="round" opacity="0.0190"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="91.2" stroke-linejoin="round" opacity="0.0297"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="86.6" stroke-linejoin="round" opacity="0.0428"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="82.0" stroke-linejoin="round" opacity="0.0582"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="77.4" stroke-linejoin="round" opacity="0.0760"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="72.8" stroke-linejoin="round" opacity="0.0962"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="68.2" stroke-linejoin="round" opacity="0.1188"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="63.6" stroke-linejoin="round" opacity="0.1437"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="59.0" stroke-linejoin="round" opacity="0.1710"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="54.4" stroke-linejoin="round" opacity="0.2007"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="49.8" stroke-linejoin="round" opacity="0.2328"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="45.2" stroke-linejoin="round" opacity="0.2672"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#softbox)" stroke-width="40.6" stroke-linejoin="round" opacity="0.3040"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="50.0" stroke-linejoin="round" opacity="0.0014"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="47.5" stroke-linejoin="round" opacity="0.0058"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="45.0" stroke-linejoin="round" opacity="0.0130"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="42.5" stroke-linejoin="round" opacity="0.0231"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="40.0" stroke-linejoin="round" opacity="0.0362"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="37.5" stroke-linejoin="round" opacity="0.0521"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="35.0" stroke-linejoin="round" opacity="0.0709"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="32.5" stroke-linejoin="round" opacity="0.0926"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="30.0" stroke-linejoin="round" opacity="0.1172"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="27.5" stroke-linejoin="round" opacity="0.1446"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="25.0" stroke-linejoin="round" opacity="0.1750"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="22.5" stroke-linejoin="round" opacity="0.2083"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="20.0" stroke-linejoin="round" opacity="0.2444"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="17.5" stroke-linejoin="round" opacity="0.2835"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="15.0" stroke-linejoin="round" opacity="0.3254"/>
+  <use xlink:href="#tile" fill="none" stroke="url(#edge)" stroke-width="12.5" stroke-linejoin="round" opacity="0.3703"/>
+  </g>
+  <g id="tripod">
+  <g id="feetShade">
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="84.0" stroke-linejoin="round" opacity="0.0009" transform="translate(0.0 12.0)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="81.38" stroke-linejoin="round" opacity="0.0019" transform="translate(0.0 11.62)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="78.75" stroke-linejoin="round" opacity="0.0031" transform="translate(0.0 11.25)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="76.12" stroke-linejoin="round" opacity="0.0045" transform="translate(0.0 10.88)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="73.5" stroke-linejoin="round" opacity="0.0059" transform="translate(0.0 10.5)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="70.88" stroke-linejoin="round" opacity="0.0075" transform="translate(0.0 10.12)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="68.25" stroke-linejoin="round" opacity="0.0092" transform="translate(0.0 9.75)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="65.62" stroke-linejoin="round" opacity="0.0109" transform="translate(0.0 9.38)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="63.0" stroke-linejoin="round" opacity="0.0127" transform="translate(0.0 9.0)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="60.38" stroke-linejoin="round" opacity="0.0146" transform="translate(0.0 8.62)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="57.75" stroke-linejoin="round" opacity="0.0166" transform="translate(0.0 8.25)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="55.12" stroke-linejoin="round" opacity="0.0186" transform="translate(0.0 7.88)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="52.5" stroke-linejoin="round" opacity="0.0206" transform="translate(0.0 7.5)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="49.88" stroke-linejoin="round" opacity="0.0228" transform="translate(0.0 7.12)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="47.25" stroke-linejoin="round" opacity="0.0250" transform="translate(0.0 6.75)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="44.62" stroke-linejoin="round" opacity="0.0272" transform="translate(0.0 6.38)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="42.0" stroke-linejoin="round" opacity="0.0295" transform="translate(0.0 6.0)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="39.38" stroke-linejoin="round" opacity="0.0318" transform="translate(0.0 5.62)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="36.75" stroke-linejoin="round" opacity="0.0342" transform="translate(0.0 5.25)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="34.12" stroke-linejoin="round" opacity="0.0366" transform="translate(0.0 4.88)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="31.5" stroke-linejoin="round" opacity="0.0390" transform="translate(0.0 4.5)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="28.88" stroke-linejoin="round" opacity="0.0415" transform="translate(0.0 4.12)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="26.25" stroke-linejoin="round" opacity="0.0441" transform="translate(0.0 3.75)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="23.62" stroke-linejoin="round" opacity="0.0466" transform="translate(0.0 3.38)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="21.0" stroke-linejoin="round" opacity="0.0492" transform="translate(0.0 3.0)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="18.38" stroke-linejoin="round" opacity="0.0519" transform="translate(0.0 2.62)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="15.75" stroke-linejoin="round" opacity="0.0546" transform="translate(0.0 2.25)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="13.12" stroke-linejoin="round" opacity="0.0573" transform="translate(0.0 1.88)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="10.5" stroke-linejoin="round" opacity="0.0600" transform="translate(0.0 1.5)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="7.88" stroke-linejoin="round" opacity="0.0628" transform="translate(0.0 1.12)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="5.25" stroke-linejoin="round" opacity="0.0656" transform="translate(0.0 0.75)"/>
+  <use xlink:href="#feet" fill="#000817" stroke="#000817" stroke-width="2.62" stroke-linejoin="round" opacity="0.0685" transform="translate(0.0 0.38)"/>
+  </g>
+  <use xlink:href="#feet" fill="url(#stand)"/>
+  <g id="struts" clip-path="url(#feetClip)">
+  <use xlink:href="#west" fill="url(#westLight)"/>
+  <use xlink:href="#east" fill="url(#eastLight)"/>
+  <use xlink:href="#feet" fill="url(#joint)"/>
+  <use xlink:href="#feet" fill="url(#tips)"/>
+  </g>
+  </g>
+  <g id="screen">
+  <g id="fabricShade">
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="128.0" stroke-linejoin="round" opacity="0.0006" transform="translate(0.0 8.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="124.0" stroke-linejoin="round" opacity="0.0012" transform="translate(0.0 7.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="120.0" stroke-linejoin="round" opacity="0.0020" transform="translate(0.0 7.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="116.0" stroke-linejoin="round" opacity="0.0029" transform="translate(0.0 7.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="112.0" stroke-linejoin="round" opacity="0.0039" transform="translate(0.0 7.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="108.0" stroke-linejoin="round" opacity="0.0049" transform="translate(0.0 6.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="104.0" stroke-linejoin="round" opacity="0.0059" transform="translate(0.0 6.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="100.0" stroke-linejoin="round" opacity="0.0071" transform="translate(0.0 6.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="96.0" stroke-linejoin="round" opacity="0.0082" transform="translate(0.0 6.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="92.0" stroke-linejoin="round" opacity="0.0095" transform="translate(0.0 5.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="88.0" stroke-linejoin="round" opacity="0.0107" transform="translate(0.0 5.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="84.0" stroke-linejoin="round" opacity="0.0120" transform="translate(0.0 5.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="80.0" stroke-linejoin="round" opacity="0.0134" transform="translate(0.0 5.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="76.0" stroke-linejoin="round" opacity="0.0148" transform="translate(0.0 4.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="72.0" stroke-linejoin="round" opacity="0.0162" transform="translate(0.0 4.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="68.0" stroke-linejoin="round" opacity="0.0176" transform="translate(0.0 4.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="64.0" stroke-linejoin="round" opacity="0.0191" transform="translate(0.0 4.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="60.0" stroke-linejoin="round" opacity="0.0206" transform="translate(0.0 3.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="56.0" stroke-linejoin="round" opacity="0.0221" transform="translate(0.0 3.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="52.0" stroke-linejoin="round" opacity="0.0237" transform="translate(0.0 3.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="48.0" stroke-linejoin="round" opacity="0.0253" transform="translate(0.0 3.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="44.0" stroke-linejoin="round" opacity="0.0269" transform="translate(0.0 2.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="40.0" stroke-linejoin="round" opacity="0.0285" transform="translate(0.0 2.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="36.0" stroke-linejoin="round" opacity="0.0302" transform="translate(0.0 2.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="32.0" stroke-linejoin="round" opacity="0.0319" transform="translate(0.0 2.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="28.0" stroke-linejoin="round" opacity="0.0336" transform="translate(0.0 1.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="24.0" stroke-linejoin="round" opacity="0.0353" transform="translate(0.0 1.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="20.0" stroke-linejoin="round" opacity="0.0371" transform="translate(0.0 1.25)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="16.0" stroke-linejoin="round" opacity="0.0389" transform="translate(0.0 1.0)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="12.0" stroke-linejoin="round" opacity="0.0407" transform="translate(0.0 0.75)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="8.0" stroke-linejoin="round" opacity="0.0425" transform="translate(0.0 0.5)"/>
+  <use xlink:href="#fabric" fill="#00091f" stroke="#00091f" stroke-width="4.0" stroke-linejoin="round" opacity="0.0444" transform="translate(0.0 0.25)"/>
+  </g>
+  <use xlink:href="#fabric" fill="url(#blue)"/>
+  <use xlink:href="#fabric" fill="url(#bounce)"/>
+  <use xlink:href="#fabric" fill="url(#sides)"/>
+  <g id="playShade">
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="146.0" stroke-linejoin="round" opacity="0.0005" transform="translate(6.0 24.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="141.44" stroke-linejoin="round" opacity="0.0012" transform="translate(5.81 23.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="136.88" stroke-linejoin="round" opacity="0.0020" transform="translate(5.62 22.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="132.31" stroke-linejoin="round" opacity="0.0028" transform="translate(5.44 21.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="127.75" stroke-linejoin="round" opacity="0.0037" transform="translate(5.25 21.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="123.19" stroke-linejoin="round" opacity="0.0047" transform="translate(5.06 20.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="118.62" stroke-linejoin="round" opacity="0.0057" transform="translate(4.88 19.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="114.06" stroke-linejoin="round" opacity="0.0068" transform="translate(4.69 18.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="109.5" stroke-linejoin="round" opacity="0.0080" transform="translate(4.5 18.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="104.94" stroke-linejoin="round" opacity="0.0091" transform="translate(4.31 17.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="100.38" stroke-linejoin="round" opacity="0.0104" transform="translate(4.12 16.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="95.81" stroke-linejoin="round" opacity="0.0116" transform="translate(3.94 15.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="91.25" stroke-linejoin="round" opacity="0.0129" transform="translate(3.75 15.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="86.69" stroke-linejoin="round" opacity="0.0142" transform="translate(3.56 14.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="82.12" stroke-linejoin="round" opacity="0.0156" transform="translate(3.38 13.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="77.56" stroke-linejoin="round" opacity="0.0170" transform="translate(3.19 12.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="73.0" stroke-linejoin="round" opacity="0.0184" transform="translate(3.0 12.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="68.44" stroke-linejoin="round" opacity="0.0199" transform="translate(2.81 11.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="63.88" stroke-linejoin="round" opacity="0.0213" transform="translate(2.62 10.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="59.31" stroke-linejoin="round" opacity="0.0229" transform="translate(2.44 9.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="54.75" stroke-linejoin="round" opacity="0.0244" transform="translate(2.25 9.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="50.19" stroke-linejoin="round" opacity="0.0260" transform="translate(2.06 8.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="45.62" stroke-linejoin="round" opacity="0.0275" transform="translate(1.88 7.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="41.06" stroke-linejoin="round" opacity="0.0291" transform="translate(1.69 6.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="36.5" stroke-linejoin="round" opacity="0.0308" transform="translate(1.5 6.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="31.94" stroke-linejoin="round" opacity="0.0324" transform="translate(1.31 5.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="27.38" stroke-linejoin="round" opacity="0.0341" transform="translate(1.12 4.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="22.81" stroke-linejoin="round" opacity="0.0358" transform="translate(0.94 3.75)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="18.25" stroke-linejoin="round" opacity="0.0375" transform="translate(0.75 3.0)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="13.69" stroke-linejoin="round" opacity="0.0393" transform="translate(0.56 2.25)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="9.12" stroke-linejoin="round" opacity="0.0410" transform="translate(0.38 1.5)"/>
+  <use xlink:href="#play" fill="#0036c9" stroke="#0036c9" stroke-width="4.56" stroke-linejoin="round" opacity="0.0428" transform="translate(0.19 0.75)"/>
+  </g>
+  <use xlink:href="#play" fill="#fdfdfe"/>
+  </g>
+  <g id="rails">
+  <g id="upperShade">
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="94.0" stroke-linejoin="round" opacity="0.0007" transform="translate(0.0 17.0)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="91.06" stroke-linejoin="round" opacity="0.0015" transform="translate(0.0 16.47)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="88.12" stroke-linejoin="round" opacity="0.0025" transform="translate(0.0 15.94)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="85.19" stroke-linejoin="round" opacity="0.0036" transform="translate(0.0 15.41)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="82.25" stroke-linejoin="round" opacity="0.0047" transform="translate(0.0 14.88)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="79.31" stroke-linejoin="round" opacity="0.0060" transform="translate(0.0 14.34)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="76.38" stroke-linejoin="round" opacity="0.0073" transform="translate(0.0 13.81)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="73.44" stroke-linejoin="round" opacity="0.0087" transform="translate(0.0 13.28)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="70.5" stroke-linejoin="round" opacity="0.0101" transform="translate(0.0 12.75)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="67.56" stroke-linejoin="round" opacity="0.0116" transform="translate(0.0 12.22)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="64.62" stroke-linejoin="round" opacity="0.0132" transform="translate(0.0 11.69)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="61.69" stroke-linejoin="round" opacity="0.0148" transform="translate(0.0 11.16)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="58.75" stroke-linejoin="round" opacity="0.0164" transform="translate(0.0 10.62)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="55.81" stroke-linejoin="round" opacity="0.0181" transform="translate(0.0 10.09)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="52.88" stroke-linejoin="round" opacity="0.0199" transform="translate(0.0 9.56)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="49.94" stroke-linejoin="round" opacity="0.0216" transform="translate(0.0 9.03)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="47.0" stroke-linejoin="round" opacity="0.0234" transform="translate(0.0 8.5)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="44.06" stroke-linejoin="round" opacity="0.0253" transform="translate(0.0 7.97)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="41.12" stroke-linejoin="round" opacity="0.0272" transform="translate(0.0 7.44)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="38.19" stroke-linejoin="round" opacity="0.0291" transform="translate(0.0 6.91)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="35.25" stroke-linejoin="round" opacity="0.0310" transform="translate(0.0 6.38)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="32.31" stroke-linejoin="round" opacity="0.0330" transform="translate(0.0 5.84)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="29.38" stroke-linejoin="round" opacity="0.0350" transform="translate(0.0 5.31)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="26.44" stroke-linejoin="round" opacity="0.0371" transform="translate(0.0 4.78)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="23.5" stroke-linejoin="round" opacity="0.0392" transform="translate(0.0 4.25)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="20.56" stroke-linejoin="round" opacity="0.0413" transform="translate(0.0 3.72)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="17.62" stroke-linejoin="round" opacity="0.0434" transform="translate(0.0 3.19)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="14.69" stroke-linejoin="round" opacity="0.0456" transform="translate(0.0 2.66)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="11.75" stroke-linejoin="round" opacity="0.0478" transform="translate(0.0 2.12)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="8.81" stroke-linejoin="round" opacity="0.0500" transform="translate(0.0 1.59)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="5.88" stroke-linejoin="round" opacity="0.0522" transform="translate(0.0 1.06)"/>
+  <use xlink:href="#upper" fill="#00091b" stroke="#00091b" stroke-width="2.94" stroke-linejoin="round" opacity="0.0545" transform="translate(0.0 0.53)"/>
+  </g>
+  <g id="upperMetal" clip-path="url(#upperClip)">
+  <use xlink:href="#upper" fill="url(#upperRoll)"/>
+  <use xlink:href="#upper" fill="url(#upperGlow)"/>
+  <use xlink:href="#upper" fill="url(#upperCap)"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="24.0" stroke-linejoin="round" opacity="0.0054"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="22.0" stroke-linejoin="round" opacity="0.0099"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="20.0" stroke-linejoin="round" opacity="0.0144"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="18.0" stroke-linejoin="round" opacity="0.0189"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="16.0" stroke-linejoin="round" opacity="0.0234"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="14.0" stroke-linejoin="round" opacity="0.0279"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="12.0" stroke-linejoin="round" opacity="0.0324"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="10.0" stroke-linejoin="round" opacity="0.0369"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="8.0" stroke-linejoin="round" opacity="0.0414"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="6.0" stroke-linejoin="round" opacity="0.0459"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="4.0" stroke-linejoin="round" opacity="0.0504"/>
+  <use xlink:href="#upper" fill="none" stroke="#505b78" stroke-width="2.0" stroke-linejoin="round" opacity="0.0549"/>
+  <use xlink:href="#upper" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" opacity="0.5000"/>
+  </g>
+  <g id="lowerShade">
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="98.0" stroke-linejoin="round" opacity="0.0007" transform="translate(0.0 17.0)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="94.94" stroke-linejoin="round" opacity="0.0015" transform="translate(0.0 16.47)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="91.88" stroke-linejoin="round" opacity="0.0025" transform="translate(0.0 15.94)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="88.81" stroke-linejoin="round" opacity="0.0036" transform="translate(0.0 15.41)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="85.75" stroke-linejoin="round" opacity="0.0047" transform="translate(0.0 14.88)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="82.69" stroke-linejoin="round" opacity="0.0060" transform="translate(0.0 14.34)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="79.62" stroke-linejoin="round" opacity="0.0073" transform="translate(0.0 13.81)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="76.56" stroke-linejoin="round" opacity="0.0087" transform="translate(0.0 13.28)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="73.5" stroke-linejoin="round" opacity="0.0101" transform="translate(0.0 12.75)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="70.44" stroke-linejoin="round" opacity="0.0116" transform="translate(0.0 12.22)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="67.38" stroke-linejoin="round" opacity="0.0132" transform="translate(0.0 11.69)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="64.31" stroke-linejoin="round" opacity="0.0148" transform="translate(0.0 11.16)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="61.25" stroke-linejoin="round" opacity="0.0164" transform="translate(0.0 10.62)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="58.19" stroke-linejoin="round" opacity="0.0181" transform="translate(0.0 10.09)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="55.12" stroke-linejoin="round" opacity="0.0199" transform="translate(0.0 9.56)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="52.06" stroke-linejoin="round" opacity="0.0216" transform="translate(0.0 9.03)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="49.0" stroke-linejoin="round" opacity="0.0234" transform="translate(0.0 8.5)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="45.94" stroke-linejoin="round" opacity="0.0253" transform="translate(0.0 7.97)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="42.88" stroke-linejoin="round" opacity="0.0272" transform="translate(0.0 7.44)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="39.81" stroke-linejoin="round" opacity="0.0291" transform="translate(0.0 6.91)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="36.75" stroke-linejoin="round" opacity="0.0310" transform="translate(0.0 6.38)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="33.69" stroke-linejoin="round" opacity="0.0330" transform="translate(0.0 5.84)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="30.62" stroke-linejoin="round" opacity="0.0350" transform="translate(0.0 5.31)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="27.56" stroke-linejoin="round" opacity="0.0371" transform="translate(0.0 4.78)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="24.5" stroke-linejoin="round" opacity="0.0392" transform="translate(0.0 4.25)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="21.44" stroke-linejoin="round" opacity="0.0413" transform="translate(0.0 3.72)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="18.38" stroke-linejoin="round" opacity="0.0434" transform="translate(0.0 3.19)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="15.31" stroke-linejoin="round" opacity="0.0456" transform="translate(0.0 2.66)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="12.25" stroke-linejoin="round" opacity="0.0478" transform="translate(0.0 2.12)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="9.19" stroke-linejoin="round" opacity="0.0500" transform="translate(0.0 1.59)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="6.12" stroke-linejoin="round" opacity="0.0522" transform="translate(0.0 1.06)"/>
+  <use xlink:href="#lower" fill="#00091b" stroke="#00091b" stroke-width="3.06" stroke-linejoin="round" opacity="0.0545" transform="translate(0.0 0.53)"/>
+  </g>
+  <g id="lowerMetal" clip-path="url(#lowerClip)">
+  <use xlink:href="#lower" fill="url(#lowerRoll)"/>
+  <use xlink:href="#lower" fill="url(#lowerGlow)"/>
+  <use xlink:href="#lower" fill="url(#lowerCap)"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="24.0" stroke-linejoin="round" opacity="0.0054"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="22.0" stroke-linejoin="round" opacity="0.0099"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="20.0" stroke-linejoin="round" opacity="0.0144"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="18.0" stroke-linejoin="round" opacity="0.0189"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="16.0" stroke-linejoin="round" opacity="0.0234"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="14.0" stroke-linejoin="round" opacity="0.0279"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="12.0" stroke-linejoin="round" opacity="0.0324"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="10.0" stroke-linejoin="round" opacity="0.0369"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="8.0" stroke-linejoin="round" opacity="0.0414"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="6.0" stroke-linejoin="round" opacity="0.0459"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="4.0" stroke-linejoin="round" opacity="0.0504"/>
+  <use xlink:href="#lower" fill="none" stroke="#505b78" stroke-width="2.0" stroke-linejoin="round" opacity="0.0549"/>
+  <use xlink:href="#lower" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" opacity="0.5000"/>
+  </g>
+  </g>
+</svg>

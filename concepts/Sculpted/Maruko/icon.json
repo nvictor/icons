@@ -1,0 +1,17 @@
+{
+  "app_concept": "Read and bookmark pages.",
+  "primary_metaphor": "An open ivory book with a red ribbon over the right page.",
+  "composition_family": "centered-object-with-base",
+  "supporting_motifs": [
+    "Curved sheets",
+    "Central fold",
+    "V-shaped notch"
+  ],
+  "palette_hints": [
+    "#ac0c21",
+    "#fff6ea",
+    "#ca8864",
+    "#f81019"
+  ],
+  "small_size_risk": "medium"
+}

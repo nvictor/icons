@@ -1,0 +1,16 @@
+{
+  "app_concept": "Present media on a screen.",
+  "primary_metaphor": "A physical projection screen on three silver legs.",
+  "composition_family": "centered-object-with-base",
+  "supporting_motifs": [
+    "White play triangle",
+    "Rounded silver rollers"
+  ],
+  "palette_hints": [
+    "#072650",
+    "#1194ff",
+    "#c5cce2",
+    "#fdfdfd"
+  ],
+  "small_size_risk": "medium"
+}
