@@ -1,0 +1,10 @@
+{
+  "app_concept": "Kubernetes health",
+  "primary_metaphor": "Isometric pod cube on the largest treemap tile",
+  "composition_family": "fused-with-base",
+  "palette_hints": [
+    "#27354b",
+    "#101b2b",
+    "#060f20"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "app_concept": "Pitch and chord color visualizer",
+  "primary_metaphor": "A pivoting fan of three pitch swatches",
+  "composition_family": "floating-tool",
+  "palette_hints": [
+    "#27354b",
+    "#101b2b",
+    "#060f20"
+  ]
+}

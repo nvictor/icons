@@ -1,0 +1,10 @@
+{
+  "app_concept": "Log health",
+  "primary_metaphor": "Three ragged log lines on the largest treemap tile",
+  "composition_family": "fused-with-base",
+  "palette_hints": [
+    "#27354b",
+    "#101b2b",
+    "#060f20"
+  ]
+}

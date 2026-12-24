@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Kakashi</title>
+<defs><linearGradient id="ink" x2="0.24" y2="1"><stop offset="0" stop-color="#43536b"/><stop offset="0.5" stop-color="#202a40"/><stop offset="1" stop-color="#0c1223"/></linearGradient>
+<linearGradient id="white" x2="0.24" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f3f7ff"/><stop offset="1" stop-color="#c3d3ec"/></linearGradient>
+<linearGradient id="steel" x2="0.24" y2="1"><stop offset="0" stop-color="#a8c6dc"/><stop offset="0.5" stop-color="#637894"/><stop offset="1" stop-color="#35425d"/></linearGradient>
+<linearGradient id="sea" x2="0.24" y2="1"><stop offset="0" stop-color="#56e6dd"/><stop offset="0.5" stop-color="#008da5"/><stop offset="1" stop-color="#10366e"/></linearGradient>
+<linearGradient id="skin" x2="0.24" y2="1"><stop offset="0" stop-color="#ffe3b9"/><stop offset="0.5" stop-color="#ffa978"/><stop offset="1" stop-color="#e37b59"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient>
+<clipPath id="face"><rect x="8" y="7" width="112" height="112" rx="27"/></clipPath>
+</defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#sea)"/>
+<g id="face-shadow" transform="translate(0 4)" opacity="0.32">
+  <rect x="26" y="28" width="76" height="74" rx="33" fill="#070e27"/>
+</g>
+<g id="shoulders" clip-path="url(#face)">
+  <path d="M0 109C18 91 35 87 64 85C93 87 110 91 128 109V128H0Z" fill="url(#ink)"/>
+</g>
+<g id="rim" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<rect x="26" y="28" width="76" height="74" rx="33" fill="url(#skin)"/>
+<path d="M24 76Q62 57 104 76Q99 108 64 108Q29 108 24 76" fill="url(#ink)"/>
+<path d="M20 34L106 46 103 70 68 64 64 53 20 48Z" fill="url(#night)"/>
+<path d="M65 45L98 50 95 62 72 58Z" fill="url(#steel)"/>
+<path d="M37 57Q45 64 54 58" fill="none" stroke="#102038" stroke-width="4"/>
+<g transform="translate(0 4)" opacity="0.32">
+<path d="M16 50L26 29 23 20 47 23 58 10 66 19 93 13 87 24 112 27 96 42 72 50 82 37 48 53 55 39Z" fill="#070e27"/>
+</g>
+<path d="M16 50L26 29 23 20 47 23 58 10 66 19 93 13 87 24 112 27 96 42 72 50 82 37 48 53 55 39Z" fill="url(#white)"/></svg>

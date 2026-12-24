@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1024" height="1024" viewBox="-53 -36 1357 1357">
+  <title>Trees · Commit Stack</title>
+  <desc>Three repository cards. The active repository has a white commit with a golden center.</desc>
+  <defs>
+    <!-- Card contours are repeated in clip paths because AppKit ignores use inside clipPath. -->
+    <path id="shell" d="M363 39H892C987 39 1061 62 1119 120C1185 186 1219 260 1219 363V896C1219 999 1188 1071 1126 1133C1065 1194 991 1225 891 1225H362C261 1225 185 1194 124 1133C63 1072 32 998 32 896V362C32 261 66 187 133 120C193 60 266 39 363 39Z"/>
+    <path id="rear" d="M222 302L679 196C750 180 788 198 803 254L879 578Q899 667 810 688L332 798Q216 825 198 750L130 441C118 371 145 322 222 302Z"/>
+    <path id="middle" d="M388 357L929 281C998 271 1035 291 1045 361L1075 565Q1083 638 1005 650L430 731Q340 742 324 652L296 479C285 411 313 368 388 357Z"/>
+    <path id="front" d="M300 451H948C1036 451 1080 493 1080 570V919C1080 999 1030 1044 941 1044H313C222 1044 173 1000 173 919V570C173 492 216 451 300 451Z"/>
+    <clipPath id="rear-clip"><path d="M222 302L679 196C750 180 788 198 803 254L879 578Q899 667 810 688L332 798Q216 825 198 750L130 441C118 371 145 322 222 302Z"/></clipPath>
+    <clipPath id="middle-clip"><path d="M388 357L929 281C998 271 1035 291 1045 361L1075 565Q1083 638 1005 650L430 731Q340 742 324 652L296 479C285 411 313 368 388 357Z"/></clipPath>
+    <clipPath id="front-clip"><path d="M300 451H948C1036 451 1080 493 1080 570V919C1080 999 1030 1044 941 1044H313C222 1044 173 1000 173 919V570C173 492 216 451 300 451Z"/></clipPath>
+    <linearGradient id="forest" gradientUnits="userSpaceOnUse" x1="575" y1="52" x2="692" y2="1214">
+      <stop offset="0" stop-color="#023c19"/>
+      <stop offset=".14" stop-color="#013015"/>
+      <stop offset=".36" stop-color="#012a13"/>
+      <stop offset=".72" stop-color="#012511"/>
+      <stop offset="1" stop-color="#002411"/>
+    </linearGradient>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="625" y1="39" x2="625" y2="1225">
+      <stop offset="0" stop-color="#5ec27b"/>
+      <stop offset=".012" stop-color="#49b869"/>
+      <stop offset=".04" stop-color="#319957"/>
+      <stop offset=".105" stop-color="#0f582c"/>
+      <stop offset=".18" stop-color="#063f1f"/>
+      <stop offset=".48" stop-color="#002a14"/>
+      <stop offset=".90" stop-color="#00200f"/>
+      <stop offset="1" stop-color="#001307"/>
+    </linearGradient>
+    <radialGradient id="softbox" gradientUnits="userSpaceOnUse" cx="110" cy="36" r="335">
+      <stop stop-color="#a7ffb4" stop-opacity=".72"/>
+      <stop offset=".38" stop-color="#46b568" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#46b568" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rim-light" gradientUnits="userSpaceOnUse" cx="160" cy="85" r="315">
+      <stop stop-color="#aeffbd" stop-opacity=".78"/>
+      <stop offset=".52" stop-color="#84fa9a" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#6ffd8b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint" gradientUnits="userSpaceOnUse" x1="215" y1="302" x2="272" y2="555">
+      <stop offset="0" stop-color="#b5ffda"/>
+      <stop offset=".13" stop-color="#87f8b9"/>
+      <stop offset=".42" stop-color="#62e899"/>
+      <stop offset=".74" stop-color="#40cb78"/>
+      <stop offset="1" stop-color="#22a75a"/>
+    </linearGradient>
+    <linearGradient id="jade" gradientUnits="userSpaceOnUse" x1="378" y1="354" x2="419" y2="610">
+      <stop offset="0" stop-color="#32d96a"/>
+      <stop offset=".17" stop-color="#1fbe59"/>
+      <stop offset=".4" stop-color="#11ac4e"/>
+      <stop offset=".75" stop-color="#047e32"/>
+      <stop offset="1" stop-color="#036331"/>
+    </linearGradient>
+    <linearGradient id="emerald" gradientUnits="userSpaceOnUse" x1="175" y1="450" x2="307" y2="1100">
+      <stop offset="0" stop-color="#0aea64"/>
+      <stop offset=".1" stop-color="#03d854"/>
+      <stop offset=".26" stop-color="#01bd46"/>
+      <stop offset=".49" stop-color="#019435"/>
+      <stop offset=".75" stop-color="#01722a"/>
+      <stop offset="1" stop-color="#015020"/>
+    </linearGradient>
+    <linearGradient id="rear-rim" gradientUnits="userSpaceOnUse" x1="246" y1="296" x2="313" y2="583">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".15" stop-color="#ceffe2"/>
+      <stop offset=".65" stop-color="#84ffc2"/>
+      <stop offset="1" stop-color="#60fbac"/>
+    </linearGradient>
+    <linearGradient id="middle-rim" gradientUnits="userSpaceOnUse" x1="374" y1="357" x2="415" y2="584">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".09" stop-color="#ceffdc"/>
+      <stop offset=".30" stop-color="#4cf88a"/>
+      <stop offset=".65" stop-color="#10ae54"/>
+      <stop offset="1" stop-color="#0a8540"/>
+    </linearGradient>
+    <linearGradient id="front-rim" gradientUnits="userSpaceOnUse" x1="178" y1="451" x2="335" y2="1095">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".20" stop-color="#eafff0"/>
+      <stop offset=".31" stop-color="#61ff94"/>
+      <stop offset=".53" stop-color="#08fa63"/>
+      <stop offset=".82" stop-color="#008b2c"/>
+      <stop offset="1" stop-color="#007225"/>
+    </linearGradient>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="180" y1="452" x2="195" y2="562">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".3" stop-color="#caffdd"/>
+      <stop offset=".75" stop-color="#6cffad" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#6cffad" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="598" y1="682" x2="650" y2="829">
+      <stop offset="0" stop-color="#ffdf33"/>
+      <stop offset=".47" stop-color="#ffbe18"/>
+      <stop offset="1" stop-color="#ff9d00"/>
+    </linearGradient>
+  </defs>
+  <!-- Graduated vector offsets keep soft highlights and shadows in AppKit. -->
+  <g id="forest-tile">
+    <use xlink:href="#shell" fill="url(#bevel)"/>
+    <use xlink:href="#shell" fill="url(#rim-light)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="1" transform="translate(625 630) scale(0.9780 0.9710) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9795 0.9725) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9810 0.9740) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9825 0.9755) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9840 0.9770) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9855 0.9785) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#forest)" opacity="0.27" transform="translate(625 630) scale(0.9870 0.9800) translate(-625 -630)"/>
+    <use xlink:href="#shell" fill="url(#softbox)"/>
+  </g>
+  <g id="rear-shadow" fill="#000600" stroke="#000600">
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="130.00" opacity="0.0007"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="125.36" opacity="0.0017"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="120.71" opacity="0.0028"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="116.07" opacity="0.0041"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="111.43" opacity="0.0055"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="106.79" opacity="0.0070"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="102.14" opacity="0.0085"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="97.50" opacity="0.0102"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="92.86" opacity="0.0118"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="88.21" opacity="0.0136"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="83.57" opacity="0.0154"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="78.93" opacity="0.0172"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="74.29" opacity="0.0191"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="69.64" opacity="0.0210"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="65.00" opacity="0.0230"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="60.36" opacity="0.0250"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="55.71" opacity="0.0271"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="51.07" opacity="0.0291"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="46.43" opacity="0.0313"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="41.79" opacity="0.0334"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="37.14" opacity="0.0356"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="32.50" opacity="0.0378"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="27.86" opacity="0.0401"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="23.21" opacity="0.0424"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="18.57" opacity="0.0447"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="13.93" opacity="0.0470"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="9.29" opacity="0.0494"/>
+    <use xlink:href="#rear" transform="translate(0 14)" stroke-width="4.64" opacity="0.0518"/>
+  </g>
+  <g id="rear-card">
+    <use xlink:href="#rear" fill="url(#mint)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="40" opacity="0.035" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="30" opacity="0.055" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="22" opacity="0.08" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="16" opacity="0.11" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="12" opacity="0.16" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="9" opacity="0.23" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="6" opacity="0.42" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="4" opacity="0.62" clip-path="url(#rear-clip)"/>
+    <use xlink:href="#rear" fill="none" stroke="url(#rear-rim)" stroke-width="2" opacity="0.94" clip-path="url(#rear-clip)"/>
+  </g>
+  <g id="middle-shadow" fill="#000600" stroke="#000600">
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="102.00" opacity="0.0004"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="98.36" opacity="0.0009"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="94.71" opacity="0.0016"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="91.07" opacity="0.0023"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="87.43" opacity="0.0031"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="83.79" opacity="0.0039"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="80.14" opacity="0.0047"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="76.50" opacity="0.0056"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="72.86" opacity="0.0066"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="69.21" opacity="0.0075"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="65.57" opacity="0.0085"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="61.93" opacity="0.0095"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="58.29" opacity="0.0106"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="54.64" opacity="0.0116"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="51.00" opacity="0.0127"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="47.36" opacity="0.0138"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="43.71" opacity="0.0150"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="40.07" opacity="0.0161"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="36.43" opacity="0.0173"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="32.79" opacity="0.0185"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="29.14" opacity="0.0197"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="25.50" opacity="0.0209"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="21.86" opacity="0.0222"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="18.21" opacity="0.0235"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="14.57" opacity="0.0247"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="10.93" opacity="0.0260"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="7.29" opacity="0.0273"/>
+    <use xlink:href="#middle" transform="translate(0 13)" stroke-width="3.64" opacity="0.0287"/>
+  </g>
+  <g id="middle-card">
+    <use xlink:href="#middle" fill="url(#jade)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="40" opacity="0.035" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="30" opacity="0.055" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="22" opacity="0.08" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="16" opacity="0.11" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="12" opacity="0.16" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="9" opacity="0.23" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="6" opacity="0.42" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="4" opacity="0.62" clip-path="url(#middle-clip)"/>
+    <use xlink:href="#middle" fill="none" stroke="url(#middle-rim)" stroke-width="2" opacity="0.94" clip-path="url(#middle-clip)"/>
+  </g>
+  <g id="front-shadow" fill="#000600" stroke="#000600">
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="98.00" opacity="0.0007"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="94.50" opacity="0.0016"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="91.00" opacity="0.0027"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="87.50" opacity="0.0040"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="84.00" opacity="0.0053"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="80.50" opacity="0.0068"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="77.00" opacity="0.0083"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="73.50" opacity="0.0098"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="70.00" opacity="0.0115"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="66.50" opacity="0.0132"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="63.00" opacity="0.0149"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="59.50" opacity="0.0167"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="56.00" opacity="0.0185"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="52.50" opacity="0.0204"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="49.00" opacity="0.0223"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="45.50" opacity="0.0242"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="42.00" opacity="0.0262"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="38.50" opacity="0.0282"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="35.00" opacity="0.0303"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="31.50" opacity="0.0324"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="28.00" opacity="0.0345"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="24.50" opacity="0.0367"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="21.00" opacity="0.0388"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="17.50" opacity="0.0411"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="14.00" opacity="0.0433"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="10.50" opacity="0.0456"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="7.00" opacity="0.0478"/>
+    <use xlink:href="#front" transform="translate(0 21)" stroke-width="3.50" opacity="0.0502"/>
+  </g>
+  <g id="base-shadow" transform="translate(625 0) scale(.967 1) translate(-625 0)" fill="#000600" stroke="#000600">
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="118.00" opacity="0.0007"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="113.79" opacity="0.0017"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="109.57" opacity="0.0029"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="105.36" opacity="0.0042"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="101.14" opacity="0.0056"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="96.93" opacity="0.0071"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="92.71" opacity="0.0087"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="88.50" opacity="0.0103"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="84.29" opacity="0.0120"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="80.07" opacity="0.0138"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="75.86" opacity="0.0156"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="71.64" opacity="0.0175"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="67.43" opacity="0.0194"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="63.21" opacity="0.0213"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="59.00" opacity="0.0233"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="54.79" opacity="0.0254"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="50.57" opacity="0.0275"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="46.36" opacity="0.0296"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="42.14" opacity="0.0317"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="37.93" opacity="0.0339"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="33.71" opacity="0.0362"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="29.50" opacity="0.0384"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="25.29" opacity="0.0407"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="21.07" opacity="0.0430"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="16.86" opacity="0.0453"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="12.64" opacity="0.0477"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="8.43" opacity="0.0501"/>
+    <use xlink:href="#front" transform="translate(0 29)" stroke-width="4.21" opacity="0.0525"/>
+  </g>
+    <use xlink:href="#front" fill="#004619" transform="translate(0 9)"/>
+  <g id="front-card">
+    <use xlink:href="#front" fill="url(#emerald)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="40" opacity="0.035" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="30" opacity="0.055" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="22" opacity="0.08" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="16" opacity="0.11" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="12" opacity="0.16" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="9" opacity="0.23" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="6" opacity="0.42" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="4" opacity="0.62" clip-path="url(#front-clip)"/>
+    <use xlink:href="#front" fill="none" stroke="url(#front-rim)" stroke-width="2" opacity="0.94" clip-path="url(#front-clip)"/>
+  </g>
+    <use xlink:href="#front" fill="none" stroke="url(#glint)" stroke-width="17" opacity=".25" clip-path="url(#front-clip)"/>
+  <g id="top-edge" fill="none" stroke-linecap="round">
+    <path d="M173 570C173 492 216 451 300 451H948C1036 451 1080 493 1080 570" stroke="url(#glint)" stroke-width="4"/>
+  </g>
+  <g id="commit">
+    <path d="M298 751.5H491M755 751.5H946" fill="none" stroke="#ffffff" stroke-width="57" stroke-linecap="round"/>
+    <circle cx="623" cy="754" r="121.5" transform="translate(623 754) scale(.995 1.008) translate(-623 -754)" fill="none" stroke="#ffffff" stroke-width="49"/>
+    <g id="pending">
+      <circle cx="623" cy="754.5" r="74" fill="url(#gold)"/>
+      <path d="M550 745A74 74 0 0 1 690 724" fill="none" stroke="#fff7ab" stroke-width="2" opacity=".42"/>
+    </g>
+  </g>
+</svg>

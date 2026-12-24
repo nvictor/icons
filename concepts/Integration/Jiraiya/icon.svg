@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Jiraiya</title>
+<defs><linearGradient id="white" x2="0.24" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f3f7ff"/><stop offset="1" stop-color="#c3d3ec"/></linearGradient>
+<linearGradient id="red" x2="0.24" y2="1"><stop offset="0" stop-color="#ffaf83"/><stop offset="0.5" stop-color="#ff5159"/><stop offset="1" stop-color="#c01f48"/></linearGradient>
+<linearGradient id="skin" x2="0.24" y2="1"><stop offset="0" stop-color="#ffe3b9"/><stop offset="0.5" stop-color="#ffa978"/><stop offset="1" stop-color="#e37b59"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient>
+<clipPath id="face"><rect x="8" y="7" width="112" height="112" rx="27"/></clipPath>
+</defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#red)"/>
+<g id="face-shadow" transform="translate(0 4)" opacity="0.32">
+  <rect x="26" y="28" width="76" height="74" rx="33" fill="#070e27"/>
+</g>
+<g id="shoulders" clip-path="url(#face)">
+  <path d="M0 109C18 94 35 89 64 87C93 89 110 94 128 109V128H0Z" fill="#901832"/>
+</g>
+<g id="rim" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<rect x="26" y="28" width="76" height="74" rx="33" fill="url(#skin)"/>
+<path d="M38 69L34 84M90 69L94 84" fill="none" stroke="#ca2940" stroke-width="6"/>
+<path d="M36 64Q44 71 53 64M75 64Q84 71 92 64M55 83Q64 91 73 83" fill="none" stroke="#572432" stroke-width="4"/>
+<g transform="translate(0 4)" opacity="0.32">
+<path d="M13 75L19 37 39 18 58 21 74 12 98 23 111 48 115 84 96 78 91 46 80 59 68 41 55 60 45 43 32 64 30 86Z" fill="#070e27"/>
+</g>
+<path d="M13 75L19 37 39 18 58 21 74 12 98 23 111 48 115 84 96 78 91 46 80 59 68 41 55 60 45 43 32 64 30 86Z" fill="url(#white)"/></svg>

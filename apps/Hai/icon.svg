@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Hai</title>
+<defs><linearGradient id="blue" x2="0.24" y2="1"><stop offset="0" stop-color="#73edff"/><stop offset="0.5" stop-color="#268aff"/><stop offset="1" stop-color="#3046cd"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient></defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#blue)"/>
+<g transform="" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<path d="M27 59Q36 38 45 59M83 59Q92 38 101 59M49 76C51 95 77 95 79 76" fill="none" stroke="#102038" stroke-width="7"/>
+<path d="M21 71H32M96 71H107" fill="none" stroke="#ff95a8" stroke-width="7"/></svg>

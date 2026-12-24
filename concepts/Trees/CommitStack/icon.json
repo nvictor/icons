@@ -1,0 +1,8 @@
+{
+  "app_concept": "Trees monitors local Git repositories and surfaces those with changes to commit, pull, push or resolve.",
+  "primary_metaphor": "Three repository cards with a white Git commit across the active card and an amber center for pending work.",
+  "composition_family": "layered-plate",
+  "supporting_motifs": ["Two tilted cards behind a level emerald face", "A narrow green gap separates the amber center from the white ring"],
+  "palette_hints": ["forest green", "mint", "jade", "emerald", "white", "golden amber"],
+  "small_size_risk": "medium"
+}

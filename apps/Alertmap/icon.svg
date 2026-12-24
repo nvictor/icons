@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Alertmap</title>
+<defs><linearGradient id="white" x2="0.24" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f3f7ff"/><stop offset="1" stop-color="#c3d3ec"/></linearGradient>
+<linearGradient id="red" x2="0.24" y2="1"><stop offset="0" stop-color="#ffaf83"/><stop offset="0.5" stop-color="#ff5159"/><stop offset="1" stop-color="#c01f48"/></linearGradient>
+<linearGradient id="steel" x2="0.24" y2="1"><stop offset="0" stop-color="#a8c6dc"/><stop offset="0.5" stop-color="#637894"/><stop offset="1" stop-color="#35425d"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient></defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#night)"/>
+<g transform="" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="16" y="19" width="66" height="87" rx="14" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="17" y="20" width="64" height="85" rx="13" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="16" y="19" width="66" height="87" rx="14" fill="url(#red)"/>
+<g transform="" opacity="0.32">
+<rect x="17" y="20" width="64" height="85" rx="13" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="87" y="19" width="25" height="51" rx="9" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="20" width="23" height="49" rx="8" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="87" y="19" width="25" height="51" rx="9" fill="url(#steel)"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="20" width="23" height="49" rx="8" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="87" y="75" width="25" height="31" rx="9" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="76" width="23" height="29" rx="8" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="87" y="75" width="25" height="31" rx="9" fill="url(#red)"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="76" width="23" height="29" rx="8" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<path d="M25 74Q34 68 34 54Q34 41 45 38V34Q49 26 54 34V38Q65 42 65 54Q65 68 74 74Q76 79 70 79H29Q23 79 25 74" fill="url(#white)"/>
+<path d="M41 83Q49 99 58 83Z" fill="url(#white)"/></svg>

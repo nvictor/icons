@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Grooves</title>
+<defs><linearGradient id="ink" x2="0.24" y2="1"><stop offset="0" stop-color="#43536b"/><stop offset="0.5" stop-color="#202a40"/><stop offset="1" stop-color="#0c1223"/></linearGradient>
+<linearGradient id="sun" x2="0.24" y2="1"><stop offset="0" stop-color="#fff487"/><stop offset="0.5" stop-color="#ffad32"/><stop offset="1" stop-color="#f46014"/></linearGradient>
+<linearGradient id="steel" x2="0.24" y2="1"><stop offset="0" stop-color="#a8c6dc"/><stop offset="0.5" stop-color="#637894"/><stop offset="1" stop-color="#35425d"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient></defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#ink)"/>
+<g transform="" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<rect x="17" y="16" width="94" height="94" rx="20" fill="url(#night)"/>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="21" y="20" width="40" height="40" rx="11" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="22" y="21" width="38" height="38" rx="10" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="21" y="20" width="40" height="40" rx="11" fill="url(#sun)"/>
+<g transform="" opacity="0.32">
+<rect x="22" y="21" width="38" height="38" rx="10" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="67" y="20" width="40" height="40" rx="11" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="68" y="21" width="38" height="38" rx="10" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="67" y="20" width="40" height="40" rx="11" fill="url(#steel)"/>
+<g transform="" opacity="0.32">
+<rect x="68" y="21" width="38" height="38" rx="10" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="21" y="66" width="40" height="40" rx="11" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="22" y="67" width="38" height="38" rx="10" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="21" y="66" width="40" height="40" rx="11" fill="url(#steel)"/>
+<g transform="" opacity="0.32">
+<rect x="22" y="67" width="38" height="38" rx="10" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="67" y="66" width="40" height="40" rx="11" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="68" y="67" width="38" height="38" rx="10" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="67" y="66" width="40" height="40" rx="11" fill="url(#steel)"/>
+<g transform="" opacity="0.32">
+<rect x="68" y="67" width="38" height="38" rx="10" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<circle cx="41" cy="40" r="10" fill="#fff3ad"/></svg>

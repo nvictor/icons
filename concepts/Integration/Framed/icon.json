@@ -1,0 +1,13 @@
+{
+  "app_concept": "Window aspect ratio tool",
+  "primary_metaphor": "Opposing crop corners around a blue landscape aperture",
+  "composition_family": "enclosed-object",
+  "palette_hints": [
+    "#fff487",
+    "#ffad32",
+    "#f46014"
+  ],
+  "supporting_motifs": [
+    "White guides follow opposing corners of the recessed aperture."
+  ]
+}

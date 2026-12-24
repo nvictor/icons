@@ -1,0 +1,10 @@
+{
+  "app_concept": "Slide presenter",
+  "primary_metaphor": "Roll-down screen with a play key",
+  "composition_family": "centered-object",
+  "palette_hints": [
+    "#ffaf83",
+    "#ff5159",
+    "#c01f48"
+  ]
+}

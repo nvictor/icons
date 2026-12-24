@@ -1,0 +1,10 @@
+{
+  "app_concept": "Event timer",
+  "primary_metaphor": "Clock with a lavender countdown sector",
+  "composition_family": "centered-object",
+  "palette_hints": [
+    "#f0bcff",
+    "#a36bff",
+    "#6132df"
+  ]
+}

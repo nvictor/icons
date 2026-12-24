@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Hues</title>
+<defs><linearGradient id="white" x2="0.24" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="0.5" stop-color="#f3f7ff"/><stop offset="1" stop-color="#c3d3ec"/></linearGradient>
+<linearGradient id="blue" x2="0.24" y2="1"><stop offset="0" stop-color="#73edff"/><stop offset="0.5" stop-color="#268aff"/><stop offset="1" stop-color="#3046cd"/></linearGradient>
+<linearGradient id="red" x2="0.24" y2="1"><stop offset="0" stop-color="#ffaf83"/><stop offset="0.5" stop-color="#ff5159"/><stop offset="1" stop-color="#c01f48"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient>
+<linearGradient id="rain" x2="1" y2="1"><stop offset="0" stop-color="#ff5983"/><stop offset="0.2" stop-color="#ffaf37"/><stop offset="0.4" stop-color="#ffee68"/><stop offset="0.6" stop-color="#4cebd2"/><stop offset="0.8" stop-color="#577bff"/><stop offset="1" stop-color="#cd6bff"/></linearGradient></defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#night)"/>
+<g transform="" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<g transform="rotate(-34 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="#070e27"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="#070e27"/>
+</g>
+</g>
+<g transform="rotate(34 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="#070e27"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="#070e27"/>
+</g>
+</g>
+<g transform="rotate(0 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="#070e27"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="#070e27"/>
+</g>
+</g>
+<circle cx="64" cy="87" r="6" fill="#070e27"/>
+</g>
+<g transform="rotate(-34 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="url(#blue)"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="url(#white)"/>
+</g>
+</g>
+<g transform="rotate(34 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="url(#red)"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="url(#white)"/>
+</g>
+</g>
+<g transform="rotate(0 64 87)" opacity="1">
+<rect x="47" y="22" width="34" height="80" rx="12" fill="url(#rain)"/>
+<g transform="" opacity="0.45">
+<rect x="50" y="25" width="28" height="5" rx="2" fill="url(#white)"/>
+</g>
+</g>
+<circle cx="64" cy="87" r="6" fill="url(#white)"/></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Framed</title>
+<defs><linearGradient id="ink" x2="0.24" y2="1"><stop offset="0" stop-color="#43536b"/><stop offset="0.5" stop-color="#202a40"/><stop offset="1" stop-color="#0c1223"/></linearGradient>
+<linearGradient id="blue" x2="0.24" y2="1"><stop offset="0" stop-color="#73edff"/><stop offset="0.5" stop-color="#268aff"/><stop offset="1" stop-color="#3046cd"/></linearGradient>
+<linearGradient id="sun" x2="0.24" y2="1"><stop offset="0" stop-color="#fff487"/><stop offset="0.5" stop-color="#ffad32"/><stop offset="1" stop-color="#f46014"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient>
+<linearGradient id="well" x2="0" y2="1">
+  <stop stop-color="#081022"/><stop offset=".52" stop-color="#19263c"/><stop offset="1" stop-color="#43536b"/>
+</linearGradient>
+<linearGradient id="lip" x2="0" y2="1">
+  <stop stop-color="#ba5314"/><stop offset=".5" stop-color="#ec8221"/><stop offset="1" stop-color="#ffbf57"/>
+</linearGradient>
+</defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#sun)"/>
+<g id="rim" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<g id="recess">
+  <rect x="20" y="30" width="88" height="66" rx="14" fill="url(#lip)"/>
+  <rect x="21" y="32" width="86" height="62" rx="13" fill="url(#well)"/>
+  <rect x="32" y="43" width="64" height="40" rx="4" fill="url(#blue)"/>
+  <path d="M32 50V47A4 4 0 0 1 36 43H92A4 4 0 0 1 96 47V50A4 4 0 0 0 92 46H36A4 4 0 0 0 32 50Z" fill="#081022" opacity=".32"/>
+</g>
+<g id="guides" fill="none" stroke="white" stroke-width="9">
+  <path d="M25.5 56V45A8.5 8.5 0 0 1 34 36.5H48M80 89.5H94A8.5 8.5 0 0 0 102.5 81V70"/>
+</g>
+</svg>

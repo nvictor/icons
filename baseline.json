@@ -1,0 +1,172 @@
+{
+  "Alertmap": {
+    "icons/art/alertmap.svg": "acc4d2df54b6198d41c9a79436d7f35c47fb5a7b215e705ccbb6257ed547f3c7",
+    "icons/art/alertmap.json": "315911ffe945ca029802ee970d796e8417a4560556e841d2bf4d52cad49e6c13",
+    "icons/png/alertmap.png": "619bc8a28743a7a5f66ee50ce740a058f94bfa04d356c03ecbef768ea28d1663",
+    "proof/alertmap-16.png": "841ecb08fe44d0523620004ef1e9fd7d74311394062a158ba662593bb5b97230",
+    "proof/alertmap-32.png": "3d7097eab699ca4f1af963df294a428db8fc89e84e2fef55904660094859c2cf",
+    "proof/alertmap-64.png": "75887159a34ac71a4f7131bb223fbf047f77bf251e26d4500bec00b664255d31",
+    "proof/alertmap-128.png": "a9bf6e063052733952ab4ef556c287d8b32638d3d733573f852da8b6d5faabc9",
+    "proof/alertmap-256.png": "c5ef1196c8931b0429f8c1473a0c3c2724d942eca39a21785b72a376b4c9d608"
+  },
+  "Clustermap": {
+    "icons/art/clustermap.svg": "f6fda8822d1d7ab83086200da3b464b012c8306de3d16d6358407f3f9b95c694",
+    "icons/art/clustermap.json": "9dacf9f4cdd901631e26b23c8d08ee104162799cabd8144cc2e0ef1ea5e1d5b6",
+    "icons/png/clustermap.png": "c3b5b8abf703571b3f022f9bd10b889b68e38d61e5673f1bb868b54465e7b1a5",
+    "proof/clustermap-16.png": "72fd82e6f62c0bb8b8c04c1ae8af4bda31c706a8e54bac8d0df13c0dae68c141",
+    "proof/clustermap-32.png": "10cca19619793d49c985bfccf9f44e2406f59bc7312871552213d190c9beb84f",
+    "proof/clustermap-64.png": "1cc9bf5db69b7e3a8aeb2d4c215d211617ede413877506252d2df84792060c01",
+    "proof/clustermap-128.png": "ef1b55e53a785be9a81fe8385ad92f6508ffec4c6abd46fb771f5e7e622cae63",
+    "proof/clustermap-256.png": "e70ae375962bc81bd12cc30c418c17cacc6436071c880f982dcaad3758679cda"
+  },
+  "Logmap": {
+    "icons/art/logmap.svg": "f1e392315e9949b1a56fc09d7797087a0b6cd0fa63b6751eb5e76cf0f70067c0",
+    "icons/art/logmap.json": "70f7b062e1f318121b71adfdc44744f0e43c7a7a9bd16a112dbe707345c4a13f",
+    "icons/png/logmap.png": "313db68008b0d3b672f4feafec7fa9f0182d2fe727237525c87b013bb1d5d53c",
+    "proof/logmap-16.png": "55de2e77b0ffc8680afc7816b13ccfbddd8d662327088ad3ebcee325b91e4c71",
+    "proof/logmap-32.png": "338e3b35668b5cd4b2c42765b6ccf1d6d24d4affde18c332a23ad8580dc81444",
+    "proof/logmap-64.png": "cbbe1bb31ce0d15d99d6f4fe89b42a31fe954f43ece439d74f409243f966f28c",
+    "proof/logmap-128.png": "cfac09a883bf218458ceec57ee9933b3d0606c3601be0d2d7c616f4680f338dd",
+    "proof/logmap-256.png": "6e42cd36c234ea36d2962fc3f6a9f7cb541a34ede437f18a4acf0ff8e098715e"
+  },
+  "Tracemap": {
+    "icons/art/tracemap.svg": "cf9c6f5abcdd82a7628a1c3800697bb326e69f71d6acfd142ab523d2ae42a373",
+    "icons/art/tracemap.json": "04fac58d5cbfa1f98e87e86f0e2a369e926530b3b8a2d99898a38601701eb904",
+    "icons/png/tracemap.png": "e7a1ba7ecd3b11a20c5053bc2d55b16559243d92b5d0818f64b109e6fb834320",
+    "proof/tracemap-16.png": "7d2607123858024e1affd4e03423ef1f329dafb67c5d0617c2bfa83203b1aebd",
+    "proof/tracemap-32.png": "39729bd07c887bb4721fc767a71b94ff990e1371d17276b6c3f890d9e6b2bdbf",
+    "proof/tracemap-64.png": "6c9ae864d0a6707e146819e71081e5b3bdccfe6539bd0d9bb7b33c844ca9b20a",
+    "proof/tracemap-128.png": "9db62f3a672f215e5b68120635703998e7da3b3ce36831f14648e0501f241f24",
+    "proof/tracemap-256.png": "81e368e00c6f6ec7a737d381946ad83d05e4e2d0f126969a0bf98cddb674c84b"
+  },
+  "Queries": {
+    "icons/art/queries.svg": "d55d9fde81d053a0dc4d3bc44e4d01f1b0be163fc1d039ffee3f0f304dcae63a",
+    "icons/art/queries.json": "93df3334aba6dc9e72df56213018de51c393284cfd976c96cd306d0fafe1d4b9",
+    "icons/png/queries.png": "c14720eb6b6b2d0eda5726b5c370803d0a4b8c44663caedd65ebb49da5710a5d",
+    "proof/queries-16.png": "066f332d4b0e3457cc148ee922a725c809c7d617f1fb27c5836fad8cc8613cc7",
+    "proof/queries-32.png": "fa836fd3358ec75392fad23672a527cb4e2c81e906b84d9b8673464251f667b9",
+    "proof/queries-64.png": "81b67bcced41dc1901899336db2ca22166b61790a01d4fae414c5879b1b474f3",
+    "proof/queries-128.png": "79c2733e5d370485e8aba880db5cd909f8f1a732814ff5ca2c9325717a3ea803",
+    "proof/queries-256.png": "7eb43bb1bff98a977a6fd14d08096b0c4bbc7d43b4556ddc118d105c25c66653"
+  },
+  "Bars": {
+    "icons/art/bars.svg": "4f50ee3db83c04737605387166f3607a56a6617e61b137c6c545a4305ff0c0a3",
+    "icons/art/bars.json": "d870c80e1be6b7073fd67b728268a712e868ce1f4947da59ed2b8e3bbd71b2aa",
+    "icons/png/bars.png": "f9a335e3f092ba5cab5f6da5417a32ca186d3ea2010f37bab2d2e8650ce871e6",
+    "proof/bars-16.png": "9151283af764b8e1185fe1382d0368d98a66c2ea9b9f371c034ea5fd420082b9",
+    "proof/bars-32.png": "1a2ecea4ecd114b620e61edff18ba40859ab564d1da39661d22c2d7af8e4b24c",
+    "proof/bars-64.png": "d53c90a65b37a3018f5f259cf6a4c14694e9d9f55bf83c501b8cc9037cc12e5c",
+    "proof/bars-128.png": "5115964718bfc6dd5d1afe0133517b1f63d0b4d9eaf79e998de7278dd03ca573",
+    "proof/bars-256.png": "a06408bda7f259fbcd9d7bee640addb035171d2c4c000bd8a5376009027d5cf0"
+  },
+  "Grooves": {
+    "icons/art/grooves.svg": "9e8dfd064762447a3e047694dbdceb2e4d5d98325c8704aca50e438e058ba77a",
+    "icons/art/grooves.json": "0215015d26bba03f73ef1411d84354f60a9d094d5a6e3ff3214b6e23e01940f5",
+    "icons/png/grooves.png": "7beace93e85b856bef183878870c5b6f9877188ccee5815b7f43882caf34236e",
+    "proof/grooves-16.png": "6fca8739bcfd4a9f4d9a0035d7d5387d0ec10e55fbf789ac32f2d61b5da77196",
+    "proof/grooves-32.png": "7d20ea2ff1a7a3c53af3be039a97f5619785c65870d199c78371ee5c44d47180",
+    "proof/grooves-64.png": "94dbaafbfc3bae280eafdb3d79b01c18c3359ada5b58ba74536e631129ff519d",
+    "proof/grooves-128.png": "5a29058c1c8c5dc635dc4212ee78204f5541f8fd525e16887a979c25e8889ac9",
+    "proof/grooves-256.png": "6d6cbe3c02a9a200cfb223696622b29c12a3738e946e5dc64b442a7497ba925c"
+  },
+  "Hues": {
+    "icons/art/hues.svg": "0f112ea03c2685fcd65952005dbebf65b7e8359b927f3c83f25a327233c77e4b",
+    "icons/art/hues.json": "94e2ef6eaf1da5b9eb2474b3a0488df5c85917118dd4b20ef44112234aa265d4",
+    "icons/png/hues.png": "b4b1631251139c686f46087244e3dc3a56b7de866ac33e6d65bf0a1fa9fd4701",
+    "proof/hues-16.png": "7682c46cd59a70cdd86f4a980e3198d51736194504cbdf553c3bf9d03def732c",
+    "proof/hues-32.png": "1001ca788f1978eab58c0e66b6aaa87554da359cb376b1dea652916a9960d3f7",
+    "proof/hues-64.png": "451b8bb2cef5a9b5d32d69bd85546d251b0027eeaac72cf3e242156579153403",
+    "proof/hues-128.png": "dcad09dd10221b25e60077995c096834adc7f8e6e2708f16a5e616708269724c",
+    "proof/hues-256.png": "157b5cdea965e7e0ba66b9e33c00fac80df75c50551ffb42fe621e1a9a55b26c"
+  },
+  "Dashi": {
+    "icons/art/dashi.svg": "6a1368e5a3c18d52b7735023ca0701c6a66aae9163233e2700d775082ed7a048",
+    "icons/art/dashi.json": "f9536823dff360471260cfab0413ebbe7d067b06759676137b6dda333f62d410",
+    "icons/png/dashi.png": "f4eef770af533fb1cebc0183cc84a56b0aeb50c6d1270bb959ea288b164d672c",
+    "proof/dashi-16.png": "daf28ea819c0421a8f845e53f6876731d13489d018e5eff0541bbd07f94b7132",
+    "proof/dashi-32.png": "e002bbf70242b0926751dec8bc94d69b06899ba8a84c6418ee7219c03eb4581e",
+    "proof/dashi-64.png": "826a7be0beec6d49fadef353ace03b1e5f09227c9e7fd6b5f08ed6f07eaefdb4",
+    "proof/dashi-128.png": "b65fb028ec91eae118569928c38cb88104a30376335c407c45c8b4f703af24cf",
+    "proof/dashi-256.png": "2fa2bdcc6c1cd93e55f43fdffdf18b61d964b588befb7bd4ab47f89d8218b060"
+  },
+  "Toraku": {
+    "icons/art/toraku.svg": "7602edc92c46932efa651095d3882f58757317d4010133113dcd6543fe0bcded",
+    "icons/art/toraku.json": "4a74b659f5a3f04fb0444f80af79af23c88ef059bc1558d8430dcf3c379df60c",
+    "icons/png/toraku.png": "8e308523967858dc092700e44e433d0f8ed99956c7db7e0f8c06366ebad2bb0d",
+    "proof/toraku-16.png": "544432f825d96d4ecb2b59fcbbffc3562cac94c41258ad1fc71ab154efedac89",
+    "proof/toraku-32.png": "864c6d60edf95ea155e8d036f76bbb5b25ae0d7c1880a9df952c5bbee8da81aa",
+    "proof/toraku-64.png": "17052814a20e44e29f0505a56e8d1018d64fea690e753fd5f1f50dfdbf0a8ea9",
+    "proof/toraku-128.png": "234dc77b008b16fd12a4655c60c8203e2533a0615410e915573c1d5c1fe8109c",
+    "proof/toraku-256.png": "79f9a02dced8eb70953868d0f633102032529989adebda06b0b013c428b506a1"
+  },
+  "Framed": {
+    "icons/art/framed.svg": "9f79df0de867373f46b4f5ca3b490c1ac3e872c6191016c549d4102cfe4ef6a1",
+    "icons/art/framed.json": "7f0f004eb625ed9acb6d1f81e30a5202b5c1daa3135eddba41593443ef1a6b8c",
+    "icons/png/framed.png": "45834c7e82f38c6bbac0489e70026dd4f2cf12179806ee675ebbbd796fbe56ad",
+    "proof/framed-16.png": "cb4ba3cbcc78566d609d814a18ed41dd8d97433f4f13f1c0b23c3fa95881b0d4",
+    "proof/framed-32.png": "aaaeccd6abe09cc25833e6e42a685f431bbfa85ff73e76c9bc8f6c1c411bd985",
+    "proof/framed-64.png": "c2e7256ce6055d955a41b86ea2a85a6f35af36ccd4a308c3a3a16ea8864a3243",
+    "proof/framed-128.png": "2c5299ec81c2f97b468e63407255b41aadc7129c0caa472f7f58dfa241bde143",
+    "proof/framed-256.png": "24e6da90b8f0093c7c117d3162f41882f54c2f462be081e8b70c47db1314e028"
+  },
+  "GrandReveal": {
+    "icons/art/grandreveal.svg": "0d268818eb70e3116a3e07c75369e5a28f6af7874c2785a945a8b2a639fe61db",
+    "icons/art/grandreveal.json": "905ec0828ec73a850cc03ed7bf3032bc1767bfcfc09bdf54033395ff26a9ba02",
+    "icons/png/grandreveal.png": "01f6a439f77bd3143baf43f8d704d545c661f75472f8ed98a8cc588d1a80e17c",
+    "proof/grandreveal-16.png": "30eecd0df675c04c3016c11f68a5d2a8f511d49098fce87362d884622c0e7434",
+    "proof/grandreveal-32.png": "fec21be1e77056bc242ac86aac9321ee6377bbb3bcf0e3d21c6b080b313e1f23",
+    "proof/grandreveal-64.png": "293acc90019bedec96cfe7dc2d9410b0e0a5b7b150794eed927714b138818965",
+    "proof/grandreveal-128.png": "1baf0b1bf81acc15959e0aacc751fd497ebab9c6f6b0a90c02df08181d58480d",
+    "proof/grandreveal-256.png": "e3e1a736099b712500ceba02952f49b16112a0083f741f640d1f4fcd675a262b"
+  },
+  "Hai": {
+    "icons/art/hai.svg": "9959c8483df08610e545b90f740edc4b70b44f4a5c77f546696822ee5ad058c8",
+    "icons/art/hai.json": "27ff09752ff91de88f01d0fa8811636917717bafc7a48676e52084b124cbbb8a",
+    "icons/png/hai.png": "a9f427af6ce380644b0f80996ae86a4902fa3a3f0af8266cbf1caa4ccca3e82f",
+    "proof/hai-16.png": "ea6b6424502621e97c23dd1446adfaa1922e0ddebe918fa2b5f1d172df6bc383",
+    "proof/hai-32.png": "952f2144dcb623b6f1307d9ace396da0af88d95e6bc2283265a3ddfe6883f154",
+    "proof/hai-64.png": "f0fd2802cb0f648c2599cddee79b72af84c51b0eae06660a4aa4d95491a83d67",
+    "proof/hai-128.png": "9c79dc38af8ebcf8ffd82129320b204eafc0ef4157a60d4660b3d973798d3cbd",
+    "proof/hai-256.png": "0a10355a6d6f874ea6afe74ca9c0ea06c901c11e2733e42d6abf3349f37d6324"
+  },
+  "Maruko": {
+    "icons/art/maruko.svg": "f566c012183fa7aabc77ef92eb2ca5a829d65b388bc737b02dd84162fb01fa82",
+    "icons/art/maruko.json": "651811cb9168483b6c9e3c87185dfc8db6728e4d4e337f4b021c9c91e5df51e4",
+    "icons/png/maruko.png": "3e191fb45b05709ba83f70429ab2a7e19c797fd97e5906bafcd0e766c7015140",
+    "proof/maruko-16.png": "e587a4c7ae4bd59cd268d873266bfbb30ddb64d82668d04d6e5766c637c6e280",
+    "proof/maruko-32.png": "852343004feee26c38e8f92e331b29a442d6857c3361d3da92f4597ffc9e9e56",
+    "proof/maruko-64.png": "06536bc5eacbfc5032fab96d2ecef60358c2f636cd0b351a1163f148f54159b2",
+    "proof/maruko-128.png": "30f47606bb1b0e14546e536574fb0595d59e659b5a0acc51dc68d9f882794738",
+    "proof/maruko-256.png": "d6bb19aee451f3c07574f95c1e5642c9088c5d9d99cb919bf5f6da427a247432"
+  },
+  "Mermaido": {
+    "icons/art/mermaido.svg": "462c9431c9a9e3c7407f2dab6e0be9a01aacdcf076e805dcdae5ca6b7362ccdd",
+    "icons/art/mermaido.json": "8415cd27580cdacdd1f46f2fc5221a3187089305882a5d35ff04018b0323c986",
+    "icons/png/mermaido.png": "9bdf047ddeb969fcee68dcee942f3cdddb5a7ba1bf11d789546d10392e44184d",
+    "proof/mermaido-16.png": "6f67a999d69320649bcecf56fcee386c1569d35fbfb4ef453aad40f5e19c8af9",
+    "proof/mermaido-32.png": "9a5f025e692ad2df1707f2a08978af88b7a46c140ce82d2f76b151135f7294f9",
+    "proof/mermaido-64.png": "c6c3874fd488a4ceb5857726c3f2bc5250e8ad497baaaf5bf575d96aa6435611",
+    "proof/mermaido-128.png": "7e4022a0fd474fdd28188476b93b92ad8014b0abbeebc4d7cbeed214444e0db0",
+    "proof/mermaido-256.png": "16d32d085a2e949dfbff8854900b0c72af9376aa92b4ade2bc5c5fff8d582e15"
+  },
+  "Jiraiya": {
+    "icons/art/jiraiya.svg": "13e151785246bdcf804fd386d17d3b83d605946e6c5c5e195c0a30545d11855f",
+    "icons/art/jiraiya.json": "adda35a7da9f249f88cacb5ede95543ef264b2cfba1fa4ff562d20656ebd5caa",
+    "icons/png/jiraiya.png": "588b79b7c1a0e2865df84b8a2140afd882d755d046ca0f3caae2f67dde653686",
+    "proof/jiraiya-16.png": "d1c555dedda5f55df8037461e648a570129033eedb94e2d5f078a7f0f557c38d",
+    "proof/jiraiya-32.png": "2a23a010f140cf1242538ecdf9becfc62ae8a0ad442fadea0855fd85dd06b063",
+    "proof/jiraiya-64.png": "4ef278dbee8e9e51f0b420cdc86cf9b6451c120e4d920e33be2ccd910d607172",
+    "proof/jiraiya-128.png": "f6101b2f52358d53c5ec09b6434d98f56f8b7fecca6d2c3901c8cf0c1657c64d",
+    "proof/jiraiya-256.png": "e3a0e7c3ce6ca8cce38dd9b40964e42c8e098466ba9574a6e69104f4a99ca3e3"
+  },
+  "Kakashi": {
+    "icons/art/kakashi.svg": "24532628df5d3f4ce39f6644605ecbb5501ff10e20f47c47d55a865567ff87b4",
+    "icons/art/kakashi.json": "445c77d7513ef27817dbeca70283bdfa0c8a9d048763ca42eb6c4dce02efcc8a",
+    "icons/png/kakashi.png": "a005776df19f07f52f8030b3582b7b6e32f81370e8bb6538992ab332ca936836",
+    "proof/kakashi-16.png": "30a91a537e5c856b0717eb45def00ae5644a7f1fa368b9d69a39f979138d4d05",
+    "proof/kakashi-32.png": "10514852cbf4fe07502bcf67e7ddd712c0a853d377d43f55193b8b7f6f40447c",
+    "proof/kakashi-64.png": "8283c3b8a59c9534ec6507c7d35f42f29919878f9c0c835b0e868b8e2de40038",
+    "proof/kakashi-128.png": "08712e3b5377c3714557f84ca1013e4b79bada2430010af5195655690fa88030",
+    "proof/kakashi-256.png": "5859d11b525b50de8ef23895c93b67eddf072eb3e1e528c05ad3ef34028dec53"
+  }
+}

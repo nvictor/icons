@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" stroke-linecap="round" stroke-linejoin="round">
+<title>Tracemap</title>
+<defs><linearGradient id="violet" x2="0.24" y2="1"><stop offset="0" stop-color="#f0bcff"/><stop offset="0.5" stop-color="#a36bff"/><stop offset="1" stop-color="#6132df"/></linearGradient>
+<linearGradient id="steel" x2="0.24" y2="1"><stop offset="0" stop-color="#a8c6dc"/><stop offset="0.5" stop-color="#637894"/><stop offset="1" stop-color="#35425d"/></linearGradient>
+<linearGradient id="night" x2="0.24" y2="1"><stop offset="0" stop-color="#27354b"/><stop offset="0.5" stop-color="#101b2b"/><stop offset="1" stop-color="#060f20"/></linearGradient></defs>
+<g transform="" opacity="0.18">
+<rect x="9" y="11" width="110" height="111" rx="26" fill="#09132b"/>
+</g>
+<rect x="8" y="10" width="112" height="111" rx="27" fill="url(#night)"/>
+<rect x="8" y="7" width="112" height="112" rx="27" fill="url(#night)"/>
+<g transform="" opacity="0.26">
+<rect x="9" y="8" width="110" height="110" rx="26" fill="none" stroke="white" stroke-width="2"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="16" y="19" width="66" height="87" rx="14" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="17" y="20" width="64" height="85" rx="13" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="16" y="19" width="66" height="87" rx="14" fill="url(#violet)"/>
+<g transform="" opacity="0.32">
+<rect x="17" y="20" width="64" height="85" rx="13" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="87" y="19" width="25" height="51" rx="9" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="20" width="23" height="49" rx="8" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="87" y="19" width="25" height="51" rx="9" fill="url(#steel)"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="20" width="23" height="49" rx="8" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<g transform="translate(0 4)" opacity="0.32">
+<rect x="87" y="75" width="25" height="31" rx="9" fill="#070e27"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="76" width="23" height="29" rx="8" fill="none" stroke="#070e27" stroke-width="1.7"/>
+</g>
+</g>
+<rect x="87" y="75" width="25" height="31" rx="9" fill="url(#violet)"/>
+<g transform="" opacity="0.32">
+<rect x="88" y="76" width="23" height="29" rx="8" fill="none" stroke="white" stroke-width="1.7"/>
+</g>
+<path d="M32 44V81H64M32 59H64" fill="none" stroke="#ffffff" stroke-width="6"/>
+<circle cx="32" cy="41" r="8" fill="#ffffff"/>
+<circle cx="64" cy="59" r="8" fill="#ffffff"/>
+<circle cx="64" cy="81" r="8" fill="#ffffff"/></svg>
