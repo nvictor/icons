@@ -1,6 +1,6 @@
 # Framed · Instruments study 1
 
-Reconstruct Victor’s approved Instruments/Framed.png. Independent review pending. The editable master preserves the original frame and omits isolated faint specks. Only covered geometry and material modeling are inferred.
+Reconstruct Victor’s approved Instruments/Framed.png. Victor approved shadow alternative B after independent review. The editable master preserves the original frame and omits isolated faint specks. Only covered geometry and material modeling are inferred.
 
 ## Registration
 
@@ -25,9 +25,15 @@ The original and reference.png match byte for byte. SHA-256 `e8479e2ddcae2b44584
 
 A single winding path carries the entire ivory face. The opposite winding of the rectangle from (442,441) to (790,764) exposes orange enamel and the contact shadow. There is no buried crossing seam. I inferred the beveled turns at the two intersections around (394,390) and (840,815). The four rounded ends reach x=203 and 1031 and y=195 and 1025. At x=610 the top arm reads #fbead4 at y=400, turns to #f09e59 at 440, then recovers from #de3f01 at 480 to #f85604 at 600.
 
-The cast shadow is squarer inside the opening and stronger around the left terminal. The orange field is smoother and the ivory lower bevel more even. The open center survives at 16 px and the crossings stay joined at 32 px. The bright face stands out beside Bars and Grooves in the simulated Dock. Direct output shows a thin rough edge around the right terminal. The two reductions are close, with a smoother return on the 2508 pass. Use a compound contour so one light field crosses both arms.
+In the original study (`671bf16d0ba9`), the cast shadow looked square inside the opening and too strong around the left terminal. The orange field is smoother and the ivory lower bevel more even. The open center survives at 16 px and the crossings stay joined at 32 px. The bright face stands out beside Bars and Grooves in the simulated Dock. Direct output shows a thin rough edge around the right terminal. The two reductions are close, with a smoother return on the 2508 pass. Use a compound contour so one light field crosses both arms.
 
 At 128 px the half-alpha footprints are Dashi 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Toraku reads smaller and Framed larger. Defer normalization to the full collection pass. No master transforms.
+
+## Shadow review
+
+Victor selected B (`5b0dc6b2ed4d`) over A (`8a6a174168f5`) after comparing the original, reference and alternatives at 32, 64, 128, 256 and 512 px. B reduces each broad shadow layer’s opacity by 60%, vertical offset by 52% and stroke width and horizontal offset by 42%. The narrow contact shadow and ivory bevels are unchanged. The four ends sit closer to the housing and the opening stays brighter.
+
+The [original review archive](../../../build/Sculpted/Instruments/Instruments-review.zip) retains the first study and shared comparisons. The [shadow review](../../../build/Sculpted/Framed/shadow-review/Framed-shadows.zip) preserves both alternatives. The helper below renders the approved B master.
 
 ## Reproduce
 
@@ -37,7 +43,7 @@ From the icons checkout on macOS with Swift, Python 3, Pillow, jsonschema and th
 python3 concepts/Sculpted/Framed/review.py
 ```
 
-SVG SHA-256 `671bf16d0ba9f14206a7b48c3af97ed1beab51c65cedf4c80d4671a91ff8b923`. The helper checks the reference hash, viewBox, layer IDs, local links, bitmap exclusion and current icon-brief schema. It adapts scripts/render.swift in build/Sculpted/Framed/. Tested with AppKit NSImage device RGB on macOS 27.3 (26C62), Swift 6.4.4 and Pillow 11.3.0.
+SVG SHA-256 `5b0dc6b2ed4d5544bfdc27e6b09dbe44120016df2c66b2d593fd17c9ded6713a`. The helper checks the reference hash, viewBox, layer IDs, local links, bitmap exclusion and current icon-brief schema. It adapts scripts/render.swift in build/Sculpted/Framed/. Tested with AppKit NSImage device RGB on macOS 27.3 (26C62), Swift 6.4.4 and Pillow 11.3.0.
 
 Compared direct `renders/<size>.png` with `from-1254/<size>.png` and `from-2508/<size>.png` from fresh SVG renders. **Recommend AppKit 2508 × 2508 and one alpha-aware Lanczos reduction per target.** No enlargement or chained reductions. Half-alpha margins below follow the same order as above. Edge maxima are alpha out of 255 for the three paths.
 
@@ -54,4 +60,4 @@ Compared direct `renders/<size>.png` with `from-1254/<size>.png` and `from-2508/
 
 Inspected matched compositions, actual small sizes, larger render comparisons and native detail crops, including doubled 1024 details. Compared light and dark grounds, 5× absolute RGB differences over white and black, grayscale and simulated Dock neighbors. Small edge values reflect pixel coverage or Lanczos fringes. Solid contours remain inset. No open joins, detached shadow bands or conspicuous stippling in the recommended proofs. Fine source texture differs.
 
-Only static proofs are packaged. Other engines, asset catalogs, ICNS, Icon Composer appearances, Finder and the installed Dock remain unverified. No promotion.
+Only static proofs are packaged. Other engines, asset catalogs, ICNS, Icon Composer appearances, Finder and the installed Dock remain unverified. The approval covers the sculpted concept only.

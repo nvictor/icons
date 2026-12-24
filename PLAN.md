@@ -28,9 +28,9 @@ These seven concepts are Reviewed. Their status records design review only.
 | 1 · Music | Grooves | Reviewed | Four-pad drum machine with colored pads and a compact control strip. |
 | 1 · Music | Hues | Reviewed | Three luminous gradient swatches with a silver pivot. Approved Hues.png supersedes the musical glyph. |
 | 1 · Music | Bars | Reviewed | Four ascending colored bars. Check separation from generic charts and Hues. |
-| 2 · Instruments | Dashi | Awaiting review | Segmented blue gauge and dimensional needle in a navy housing. |
-| 2 · Instruments | Toraku | Awaiting review | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
-| 2 · Instruments | Framed | Awaiting review | Raised ivory crop tool on orange. Preserve crossings and rounded terminals. |
+| 2 · Instruments | Dashi | Reviewed | Segmented blue gauge and dimensional needle in a navy housing. |
+| 2 · Instruments | Toraku | Reviewed | Violet stopwatch with a legible elapsed sector. Check crown and side button. |
+| 2 · Instruments | Framed | Reviewed | Approved B with restrained contact shadow and lighter cast shadow. |
 | 3 · Objects | GrandReveal | Queued | Physical projection screen, play mark and stand. Check thin supports. |
 | 3 · Objects | Maruko | Queued | Open book and red bookmark. Check page curvature, spine and ribbon overlap. |
 | 3 · Objects | Trees | Queued | Green Commit Stack with amber center. After reference approval inspect `concepts/Trees/CommitStack/` and reuse faithful work in the new directory. Preserve the existing study. |
@@ -97,6 +97,12 @@ Append one short entry per decision with app, revision or reference checksum, ou
 - Dashi · SVG SHA-256 `a971757c6aaf` · Awaiting review. Verified [Instruments ZIP](build/Sculpted/Instruments/Instruments-review.zip). Check eight segments, pointer and brushed hub. Victor to decide after independent review.
 - Toraku · SVG SHA-256 `f7537cc67669` · Awaiting review. Verified [Instruments ZIP](build/Sculpted/Instruments/Instruments-review.zip). Check crown, pusher and elapsed sector beside Dashi in grayscale. Victor to decide after independent review.
 - Framed · SVG SHA-256 `671bf16d0ba9` · Awaiting review. Verified [Instruments ZIP](build/Sculpted/Instruments/Instruments-review.zip). Check continuous ivory crossings and orange opening. Victor to decide after independent review.
+
+- Dashi · SVG SHA-256 `a971757c6aaf` · Reviewed. Victor accepted after independent review. No revisions pending.
+- Toraku · SVG SHA-256 `f7537cc67669` · Reviewed. Victor accepted after independent review. No revisions pending.
+- Framed · SVG SHA-256 `671bf16d0ba9` · Victor requested less lift after independent review. [Shadow comparison](build/Sculpted/Framed/shadow-review/Comparison.png) with A `8a6a174168f5` and B `5b0dc6b2ed4d`. Master unchanged. Await Victor’s choice before adoption and a fresh handoff.
+
+- Framed · SVG SHA-256 `5b0dc6b2ed4d` · Reviewed. Victor approved [alternative B](build/Sculpted/Framed/shadow-review/Framed-shadows.zip) as the sculpted master. No revisions pending.
 
 At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Preserve native framing and revisit Toraku’s smaller footprint and Framed’s greater weight during final optical sizing.
 
