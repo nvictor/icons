@@ -1,0 +1,9 @@
+{
+  "order": [
+    "Alertmap", "Clustermap", "Logmap", "Tracemap", "Queries", "Bars",
+    "Grooves", "Hues", "Dashi", "Toraku", "Framed", "GrandReveal",
+    "Hai", "Maruko", "Mermaido", "Jiraiya", "Kakashi", "Trees"
+  ],
+  "defaultPercent": 100,
+  "centeredPercent": {"Hai": 90, "Jiraiya": 90, "Trees": 93}
+}

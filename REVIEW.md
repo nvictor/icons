@@ -1,4 +1,6 @@
-# Approved collection
+# MacIcons.zip review (historical)
+
+See [Sculpted](README.md) for the frozen collection.
 
 MacIcons.zip supplies every active SVG and brief. Collection.png establishes the visual direction and ordering. Historical artwork records earlier choices. The previous five experimental designs are excluded from the gallery, sources and native outputs.
 

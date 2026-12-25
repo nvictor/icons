@@ -1,6 +1,8 @@
 # Sculpted macOS icons
 
-Work in ~/Developer/icons. Read applicable AGENTS.md instructions and use $macos-icon-creator from ~/Developer/skills. This plan tracks concept review. Shipping changes require separate authorization.
+**Frozen.** Victor confirmed independent artistic approval for each of the 18 reconstructions below, the complete collection and the final optical sizing. [Production settings](production/collection.json) and [source hashes](production/sources.json) identify the canonical set. Application integration is pending separate approval. See the [pilot](PILOT.md).
+
+The following batch procedure and design notes document reconstruction history. Use the [production instructions](README.md) for exports.
 
 ## One approved batch per run
 
@@ -65,11 +67,11 @@ Report the verified archive path and a concise handoff for Victor to send to Cha
 
 ## Collection review
 
-**All 18 individual designs are Reviewed. Collection-wide review is pending.** Victor confirmed individual artistic approval for the entire set. The [audit report](build/Sculpted/CollectionAudit/Audit.md), [unadjusted sheet](build/Sculpted/CollectionAudit/light-256.png) and [review archive](build/Sculpted/CollectionAudit/Collection-review.zip) preserve native framing. Review the relative weight of Hai, Jiraiya and Trees first. No optical trials, artwork corrections or export transforms have been applied.
+**All 18 designs passed individual and collection-wide artistic review.** The [collection audit](build/Sculpted/CollectionAudit/Audit.md) records the approved native framing.
 
-## Optical sizing after all 18 are Reviewed
+## Optical sizing · Approved
 
-Run a collection-wide review on comparison copies only. Measure half-alpha solid bounds and margins. Compare perceived weight and alignment beside neighbors. Show matched before and after views at Dock sizes and report proposed scale and translation per app. Preserve master framing. Obtain Victor’s approval before applying any export transforms.
+Apply one uniform scale centered on the original canvas for Hai and Jiraiya (90%) and Trees (93%). The other 15 keep their native framing. No internal edits. The [original review](build/Sculpted/OpticalSizing/Sizing.md) is a local historical record. Run `python3 scripts/production.py` to reproduce final proofs and exports without that folder.
 
 ## Boundaries
 
@@ -128,6 +130,11 @@ At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Pr
 - Hai · SVG SHA-256 `8673cfdb6ef9` · Reviewed. Victor confirmed individual artistic approval.
 - Jiraiya · SVG SHA-256 `8bc779ecebb2` · Reviewed. Victor confirmed individual artistic approval.
 - Collection · [18 accepted revisions](build/Sculpted/CollectionAudit/sources.json) at `04d821f` · Audit complete. Pending independent collection review and Victor’s decision on any proposed sizing tests. No promotion.
+
+- Collection · Audit revisions at `04d821f` · Victor confirmed all 18 passed collection-wide artistic review.
+- Optical sizing · Hai `8673cfdb6ef9` and Jiraiya `8bc779ecebb2` at 90%, Trees `32a3cc49b241` at 93% · Verified [review ZIP](build/Sculpted/OpticalSizing/OpticalSizing-review.zip). Await independent review and Victor’s decision. Masters unchanged.
+
+- Freeze · Victor confirmed independent approval of the optical proofs. All 18 SVGs, references and study files are frozen. Export preparation authorized. Alertmap, Jiraiya and Trees await pilot approval.
 
 ## Observability family
 

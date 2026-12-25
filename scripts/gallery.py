@@ -42,7 +42,7 @@ def grid(versions, size, name, bg='#ecf1f8', labels=False, cols=5, gap=16):
     return canvas
 
 
-grid(['icon'],128,'Gallery.png',labels=True,gap=32)
+grid(['icon'],128,build/'legacy-gallery.png',labels=True,gap=32)
 grid(['original','icon'],128,build/'history.png',labels=True)
 for mode,color in [('light','#ffffff'),('dark','#171922')]:
     im=grid(['icon'],128,build/f'{mode}.png',bg=color)
