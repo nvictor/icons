@@ -1,6 +1,6 @@
 # Sculpted macOS icons
 
-**Frozen.** Victor confirmed independent artistic approval for each of the 18 reconstructions below, the complete collection and the final optical sizing. [Production settings](production/collection.json) and [source hashes](production/sources.json) identify the canonical set. Application integration is pending separate approval. See the [pilot](PILOT.md).
+**Frozen.** Victor confirmed independent artistic approval for each of the 18 reconstructions below, the complete collection and the final optical sizing. [Production settings](production/collection.json) and [source hashes](production/sources.json) identify the canonical set. All 18 apps were integrated on 24 December 2026. See the [integration record](PILOT.md).
 
 The following batch procedure and design notes document reconstruction history. Use the [production instructions](README.md) for exports.
 
@@ -135,6 +135,7 @@ At 128 px Dashi measures 109 × 109, Toraku 104 × 107 and Framed 111 × 113. Pr
 - Optical sizing · Hai `8673cfdb6ef9` and Jiraiya `8bc779ecebb2` at 90%, Trees `32a3cc49b241` at 93% · Verified [review ZIP](build/Sculpted/OpticalSizing/OpticalSizing-review.zip). Await independent review and Victor’s decision. Masters unchanged.
 
 - Freeze · Victor confirmed independent approval of the optical proofs. All 18 SVGs, references and study files are frozen. Export preparation authorized. Alertmap, Jiraiya and Trees await pilot approval.
+- Integration · All 18 app repositories received the production exports in their “New icons.” commits on 24 December 2026. Sixteen were then refitted to Apple’s icon grid. GrandReveal was refitted the same way on 25 December. Logmap already fits the grid and still matches its export. No approvals pending.
 
 ## Observability family
 

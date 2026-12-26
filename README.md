@@ -1,6 +1,6 @@
 # Sculpted macOS icons
 
-All 18 icons passed individual, collection and optical review. The artwork is frozen. [Application integration](PILOT.md) is pending.
+All 18 icons passed individual, collection and optical review. The artwork is frozen. All 18 apps use it. See the [integration record](PILOT.md).
 
 ![Approved production gallery at 256 px per icon](Gallery.png)
 

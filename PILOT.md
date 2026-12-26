@@ -1,6 +1,10 @@
 # Application integration pilot
 
-Pending approval. No app changes have been made. Paths below are relative to each app repository. The source for each replacement is `~/Developer/icons/build/Production/assets/<App>/Assets.xcassets/AppIcon.appiconset/`. Copy only this set. Keep the receiving catalog, accent colors, app settings and bundle identifier. Do not add the standalone ICNS as a competing resource.
+**Integrated.** On 24 December 2026 all 18 app repositories received the production exports, each in a commit titled “New icons.” Later that day 16 of them replaced those PNGs in “Fit the app icon to Apple's icon grid”, so their icons no longer match `build/Production` byte for byte. GrandReveal was refitted the same way on 25 December. Logmap already fits the grid and still matches. Jiraiya also removed its unused `AppIcon.icon`.
+
+The refit scales the art uniformly until its tile covers 824 × 824 px on the 1024 px canvas, centers it on the tile and clips it with one mask shared by the apps. Edge colors fill the corners where the tile is rounder than the mask. Copying from `build/Production` again would undo it.
+
+The rest of this document is the original pilot plan, kept for reference. Paths below are relative to each app repository. The source for each replacement is `~/Developer/icons/build/Production/assets/<App>/Assets.xcassets/AppIcon.appiconset/`. Copy only this set. Keep the receiving catalog, accent colors, app settings and bundle identifier. Do not add the standalone ICNS as a competing resource.
 
 ## Packaging survey
 
